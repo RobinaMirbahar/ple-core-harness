@@ -32,7 +32,7 @@ class ComputeBudget:
 
     max_usd: float = 10.0
     spent_usd: float = 0.0
-    max_steps: int = 120
+    max_steps: int = 200
     steps_used: int = 0
 
     @property

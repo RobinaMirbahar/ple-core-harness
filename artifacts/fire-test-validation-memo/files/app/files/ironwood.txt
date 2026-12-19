@@ -1,0 +1,105 @@
+--- Page 1 ---
+IRONWOOD FIRE PROTECTION ENGINEERING
+CERTIFICATION MEMORANDUM
+Document No.: IWFPE-CERT-25-0374 Date: 09/29/2025 Client: Ocotillo Additive Structures, 3175 S Palo Verde
+Rd, Tucson, AZ 85713 Attention: Trevor Buckhalter, Founder & CEO
+Subject: Certification of 1-Hour Fire-Resistance Rating — Ocotillo Additive Structures Double-Wythe 3D-Printed
+Concrete Wall Assembly
+1. Basis of Certification
+This certification is issued on the basis of one certified third-party fire-endurance test performed on the wall assembly
+identified below.
+1.1 Certified test of record. Red Butte Fire & Materials Testing, Report No. RBFMT-25-0918, test date 09/24/2025,
+report issued 09/24/2025 ("the Red Butte test report"). The report documents one vertical fire-endurance test
+performed in accordance with ASTM E119, Standard Test Methods for Fire Tests of Building Construction and
+Materials, on a 3.05 m × 3.05 m non-load-bearing specimen of the assembly.
+1.2 Assembly description. The assembly is a double-wythe 3D-printed concrete wall consisting of two printed
+concrete leaves separated by an open-air cavity and connected by continuous truss-type galvanized steel wall ties.
+The as-tested geometry, taken from Section 2 of the Red Butte test report and reproduced here as the certified
+geometry, is:
+Parameter Value
+Leaf thickness (each of two leaves) 50 mm
+Cavity width (open air, no fill, no membrane) 205 mm
+Overall specimen thickness 305 mm (50 / 205 / 50)
+Aggregate Siliceous
+Tie material Galvanized steel, truss-type (triangular zigzag),
+continuous
+Tie wire gauge / diameter 9-gauge (3.8 mm)
+Tie vertical spacing 600 mm o.c.
+Tie embedment into each leaf 25 mm
+Cavity contents Open air; no insulation, no fill, no fire-stop
+Any deviation from the tabulated geometry places the assembly outside the scope of this certification.
+1.3 Test conditions of record. Non-load-bearing configuration, standard ASTM E119 time-temperature curve
+applied to the exposed face, no applied mechanical load, no hose-stream retest contracted. Furnace deviation was
+within the ASTM E119 tolerance band for the full duration of the test.
+2. Governing Endurance Result
+ASTM E119 was applied to the specimen described in Section 1.2 above. Two thermal-transmission criteria apply to
+a non-load-bearing wall under ASTM E119, and the earlier of the two governs the reported fire endurance:
+ Average unexposed-face criterion — the nine-thermocouple mean rise shall not exceed 139 °C above initial
+ambient. Per Section 5.1 of the Red Butte test report, the average criterion was reached at 163 min after test
+start.
+ Single-point criterion — the rise at any single thermocouple on the unexposed face shall not exceed 181 °C
+above initial ambient. Per Section 5.2 of the Red Butte test report, the single-point criterion was reached at 118
+min after test start at thermocouple 6, which was positioned directly opposite a horizontal course of the 3.8 mm
+truss-type steel wall ties described in Section 1.2 above.
+ 4041 N Central Ave, Suite 900 | Phoenix, AZ 85012
+Tel: +1 (602) 555-0164 | ironwoodfpe.com
+--- Page 2 ---
+Per ASTM E119, the earlier of the two criteria governs the reported fire endurance. The single-point criterion was
+reached first, and therefore the measured fire endurance of the assembly is 118 min.
+The single-point governance at thermocouple 6 is consistent with the presence of the continuous steel tie course as a
+metallic thermal-bridge path between the exposed and unexposed leaves at that location. The average
+unexposed-face temperature rise across the remaining eight thermocouples did not approach the single-point
+criterion at the moment of governance and is a distinct and later-occurring result, as documented in Section 5 of the
+Red Butte test report.
+3. Certification
+On the basis of the certified test identified in Section 1.1 and the governing endurance result stated in Section 2,
+Ironwood Fire Protection Engineering certifies the assembly for a 1-hour fire-resistance rating (60 min).
+The measured endurance of 118 min exceeds the 60-minute rung by a healthy margin. The next higher standard rung
+is a 2-hour rating, which requires 120 min of demonstrated endurance under the governing criterion; the measured
+endurance falls short of that rung by 2 min. Because the certified rating is limited by the governing single-point result
+to the highest standard rung fully demonstrated by the certified test, the assembly is certified at 1-hour and not at any
+higher rung.
+Certification scope. This certification is limited to the specific assembly and test conditions described in Sections 1.2
+and 1.3. It is not a statement about any other assembly, any other configuration of ties, cavity contents, leaf
+thickness, or aggregate, or any other fire exposure than the standard ASTM E119 time-temperature curve.
+4. Amendments and Reissuance
+Any change to the certified rating requires a reissued test report from the testing laboratory of record and a new
+certification issued by Ironwood Fire Protection Engineering. No other party may certify or restate this rating.
+5. Limitations
+5.1 Standard exposure only. The certified rating is a comparative assembly rating derived from performance under
+the standard ASTM E119 time-temperature curve as delivered by a laboratory furnace. It is a measure of the
+thermal-transmission behavior of the specific assembly described in Section 1.2 under a standard fire exposure.
+5.2 Not a wildfire-performance statement. The ASTM E119 exposure is a standardized post-flashover
+compartment-fire curve. It is not representative of a wildland-urban-interface (WUI) wildfire exposure, which involves
+radiant and convective heat loading from an advancing vegetation fire, a distinct heat-flux history, wind-driven flame
+tilt, and firebrand deposition, among other phenomena not present in the E119 furnace test. Nothing in this
+certification should be read as a WUI wildfire survival prediction for the assembly, the structures in which the
+assembly is installed, or the occupants of those structures.
+5.3 Non-load-bearing configuration. The assembly was tested and is certified in a non-load-bearing configuration
+only. Loaded configurations require a separate load-bearing test and a separate certification.
+5.4 No hose-stream criterion. No hose-stream retest was contracted or performed. Where a jurisdiction or code
+requires a hose-stream criterion in addition to thermal transmission, that requirement is not addressed by this
+certification.
+5.5 As-built conformance. This certification presupposes that the assembly installed in the field conforms to the
+geometry and materials described in Section 1.2. Field verification of conformance is the responsibility of the design
+and construction team of record for each installation.
+Certification and Seal
+I, Marla Kettering, PE, Arizona fire-protection Professional Engineer AZ PE #45106, principal of Ironwood Fire
+Protection Engineering, hereby certify that the assembly described in Section 1.2, under the test conditions of Section
+1.3 and the governing result of Section 2, is rated at 1-hour fire-resistance under ASTM E119, subject to the
+limitations of Section 5 and the amendment procedure of Section 4.
+_________________________________________ Marla Kettering, PE Principal, Ironwood Fire Protection
+Engineering Arizona Professional Engineer, Fire Protection — AZ PE #45106 Date: 09/29/2025
+--- Page 3 ---
+Ironwood Fire Protection Engineering · 4041 N Central Ave, Suite 900 · Phoenix, AZ 85012 · +1 (602) 555-0164 ·
+ironwoodfpe.com
+End of certification memorandum IWFPE-CERT-25-0374. This document is the certification of record for the
+assembly identified in Section 1.2 as tested under Red Butte report RBFMT-25-0918.
+AZ
+P.E.
+STATE OF ARIZONA
+REGISTERED PROFESSIONAL ENGINEER
+Marla Kettering, PE
+Arizona PE # 45106
+Fire Protection Branch
+Signed: 09/29/2025

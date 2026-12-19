@@ -1,0 +1,9 @@
+=== Searching for ALN-108 and Northline in all xlsx files ===
+./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Feeder Capacity] row 13: ('ALN-097', 'Elderpine', '13.2 kV', 6.1, 'Pure Generation', '04/2024')
+./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Feeder Capacity] row 14: ('ALN-103', 'Elderpine', '13.2 kV', 5.5, 'Pure Generation', '04/2024')
+./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Feeder Capacity] row 15: ('ALN-108', 'Elderpine', '13.2 kV', 3, 'Pure Generation', '04/2024')
+./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Feeder Capacity] row 43: ('ALN-108', 'Elderpine substation. 13.2 kV feeder. Published available capacity 3.0 MW as of the publication date shown in the Title Block tab. Category: pure-generation feeder segment. Last planning study 04/2024.', None, None, None, None)
+./Queue/2025-07-14_Active_Queue_Report.xlsx [Active Queue] row 46: ('PXA-2023-0894', 'Ravenford Data Services', 'Ravenford Campus Rooftop PV', '1.1 MW', 'ALN-108', datetime.datetime(2023, 11, 20, 0, 0), 'ISA executed')
+./Queue/2025-07-14_Active_Queue_Report.xlsx [Active Queue] row 102: ('PXA-2024-0091', 'Fenwyn Industries Corp', 'Fenwyn Facility 3 Array', '690 kW', 'ALN-108', datetime.datetime(2024, 4, 3, 0, 0), 'construction')
+./Queue/2025-07-14_Active_Queue_Report.xlsx [Active Queue] row 175: ('PXA-2024-0231', 'Grantwyck Solar LLC', 'Grantwyck ALN-108 Field Solar', '1.2 MW', 'ALN-108', datetime.datetime(2024, 9, 18, 0, 0), 'system impact study')
+./Queue/2025-07-14_Active_Queue_Report.xlsx [Active Queue] row 342: ('PXA-2025-0044', 'Cindermere Renewables LLC', 'Cindermere Feeder Site A', '1.0 MW', 'ALN-108', datetime.datetime(2025, 2, 6, 0, 0), 'technical screening')

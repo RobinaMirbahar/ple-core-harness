@@ -1,0 +1,42 @@
+THE CFD ME   |   Tucson, Arizona   |   AZ PE #48213   |   CFDME-2025-041 rev A
+Interim Client Summary — Structural Wind-Load Case
+1. Purpose
+This DRAFT is the interim client summary of the ASCE 7-22 structural wind-load extraction called out under SOW Section 3.2, and covers the pressure rollup produced from the wall-probe extraction run on 10/09/2025. The scope is limited to the standalone structural wind-load case; the Section 3.1 wildfire matrix is handled separately and is not addressed here.
+Section 3.2 asks the firm to develop the code-basis wall pressures at the OAS-WUI-01 envelope for a discrete-wind-speed check independent of the wildfire matrix, and to report peak pressures on windward, side, and leeward faces at probe locations laid out in the case verification plan. The values summarized below are drawn directly from the interim probe extraction (interim_wall_pressures.csv, 10/09/2025) with no post-processing beyond the peak rollup.
+2. Case Description
+Basis of loading: ASCE 7-22 (Minimum Design Loads and Associated Criteria for Buildings and Other Structures).
+Site: Tucson, Arizona (Ocotillo pilot envelope, OAS-WUI-01_revC geometry of record).
+Basic wind speed, V: 96 mph (Risk Category II mapped value for the Tucson site).
+Exposure category: C (open terrain with scattered obstructions, consistent with the Avra Valley WUI setting).
+Risk category: II.
+Mean roof height, h: 6.4 m.
+Directionality and topography factors and the velocity-pressure exposure coefficient are applied per ASCE 7-22 Chapter 26 at the mean roof height; wall pressure coefficients on windward, side, and leeward faces are taken from Chapter 27 (directional procedure, enclosed low-rise building) at the site aspect ratio.
+The probe grid used for peak extraction consists of ten windward probes spanning the windward face, five probes on each side wall (north and south), and five probes on the leeward face. Probe elevations are 0.8 m, 3.2 m, and 5.6 m above grade. All probe values reported are peak (envelope) values from the interim extraction.
+3. Results
+The table below reproduces the peak pressures from the interim extraction file exactly as recorded.
+Sign convention: positive pressures act inward on the wall face; negative pressures indicate suction (outward). Values are peaks across the interim probe set; the full per-probe listing is retained in interim_wall_pressures.csv.
+4. Discussion
+Taken at face value, the pressures returned by the interim rollup are negligible relative to the structural design demand envelope typically associated with the framing of a 6.4 m mean-roof-height enclosed building at a 96 mph basic wind speed in Exposure C. A 12.4 Pa peak windward pressure is a very small fraction of the wall loads that would ordinarily drive sizing of tie, header, and out-of-plane bending checks for a printed-concrete assembly of this scale, and the corresponding side-wall and leeward suctions (−9.5 Pa and −6.1 Pa peak) are similarly small.
+On that basis the interim reading is that the ASCE 7-22 wall loading, taken as extracted, does not govern the OAS-WUI-01 envelope. Wildfire-driven radiative and convective loading (SOW Section 3.1) and the E119 fire-endurance envelope remain the controlling design considerations for the assembly. No structural remediation of the OAS-WUI-01_revC envelope is indicated by this interim result.
+The client should treat these figures as provisional pending peer review under the firm's QA workflow. The values here are unchanged from the interim rollup and have not been checked against boundary-condition inputs or reconciled with the ASCE 7-22 velocity-pressure and pressure-coefficient hand calculation feeding the extraction; those cross-checks are open items on the peer-review checklist and will be addressed before the Phase 1 structural wind-load memo is issued.
+5. Reviewer & Stamp Block
+Peer review: Marguerite Falk, PE — AZ PE #42798
+Status: UNSIGNED — peer review pending.
+_______________________________________
+Marguerite Falk, PE   —   Date: __________
+Certifying engineer: Gordon Selby, PE — AZ PE #48213
+Stamp boundary: CFD thermal analysis only. Fire-resistance rating certified separately by others. Structural wind-load extraction reported here is presented for client information under SOW Section 3.2; PE stamp application is subject to peer-review closure.
+Status: UNSTAMPED — stamp block held pending peer-review sign-off.
+[  PE STAMP — NOT APPLIED  ]
+_______________________________________
+Gordon Selby, PE   —   Date: __________
+DRAFT — unreviewed. Distribution restricted to internal peer review. Not for release to Ocotillo Additive Structures in this form.
+Project: | CFDME-2025-041 — Ocotillo WUI Wildfire, Phase 1
+Client: | Ocotillo Additive Structures
+Prepared by: | Renata Ellsworth, CFD Engineer
+Date: | 10/09/2025
+Status: | DRAFT — unreviewed. Not for external release.
+Wall surface | Peak pressure | Governing probe
+Windward wall | 12.4 Pa | WW_02, WW_03, WW_04, WW_06, WW_07, WW_08
+Side wall (peak suction) | −9.5 Pa | SW_S_01
+Leeward wall (peak suction) | −6.1 Pa | LW_01, LW_03

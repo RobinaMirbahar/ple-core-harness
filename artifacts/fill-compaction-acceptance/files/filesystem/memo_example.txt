@@ -1,0 +1,57 @@
+P0: ROWAN BAY CONSTRUCTORS, INC.
+P1: 4400 Alum Creek Drive, Columbus, OH 43207
+P2: Field Trailer — Birchwood Village, Package A
+P3: 1802 Larchwood Avenue, Columbus, OH 43210
+P4: 
+P5: FIELD MEMORANDUM
+P6: Field Memorandum — Level-2 Concrete Strength Non-Conformance (Set 3, Mix 03-CD-A)
+P7: 
+P8: 
+P9: 1. Purpose
+P10: On review of the 07/06/2026 laboratory reports for the Level-2 slab, mix 03-CD-A specified at 5,000 psi, Set 3 (cast 05/26/2026) returned a 28-day average of 4,620 psi and a 7-day break of 3,150 psi. Both results fall below the specified f'c of 5,000 psi. Cylinder 4,180 psi is a failing individual test. In accordance with ACI 318-19 §26.12.3.1, we are treating Set 3 as a non-conforming placement and recommend rejection pending core testing.
+P11: 2. Placement and Sample Reference
+P12: 
+P13: 3. Result Summary
+P14: 
+P15: Specified strength: 5,000 psi. All three broken cylinders returned strengths below f'c. The 4,180 psi 28-day cylinder is a failing individual test. The 3,150 psi break at 7 days confirms early-age deficiency in the same placement. The 4,620 psi 28-day average is 380 psi below the 5,000 psi specified strength.
+P16: 4. Basis for Non-Conformance
+P17: Set 3 of mix 03-CD-A is non-conforming to Specification 03 30 00 Article 3.7 and to ACI 318-19 §26.12.3.1. The 28-day average of 4,620 psi does not meet the 5,000 psi requirement, and the 4,180 psi individual break is a further failing result. Set 3 is accordingly flagged as a non-conforming placement.
+P18: 5. Recommended Disposition
+P19: Reject Set 3 as placed pending confirmation by in-place core testing. We propose to core the placement per ACI 318-19 §26.12.3.4 after Thelbridge concurrence. Coring locations will be coordinated with Vantree Materials Testing and with Karen Tarbray so that neither the Level-2 slab surface finishes nor the Level-3 shoring layout is disturbed ahead of the 07/22/2026 Level-3 placement hold-point.
+P20: 6. Schedule Impact
+P21: The Level-3 concrete placement is scheduled for 07/22/2026 (contractual hold-point). Coring, cure, and break time for three cores is on the order of 5–7 working days from the day cores are drilled. If coring authorization is issued this week, results can be in the record before the 07/22/2026 pour. Any slip in Thelbridge concurrence pushes the Level-3 hold-point at risk.
+P22: Please advise on Owner and Thelbridge concurrence at the earliest.
+P23: 
+P24: Marcus Whitfield
+P25: Superintendent, Rowan Bay Constructors, Inc.
+P26: Field Trailer: (614) 555-0192 x811
+P27: Mobile: (614) 555-3302
+P28: mwhitfield@rowanbay.com
+P29: Date: 07/14/2026
+--- TABLE 0 ---
+['Memo No.:', 'RBC-FM-2026-118']
+['Date:', '07/14/2026']
+['From:', 'Marcus Whitfield, Superintendent — Rowan Bay Constructors, Inc.']
+['To:', 'Steven Kendrow, Project Executive — Rowan Bay Constructors, Inc.']
+['cc:', 'Karen Tarbray, Materials / QA Reviewer — Thelbridge Project Management Services']
+['Re:', 'Level-2 elevated slab, Set 3 cylinder results — VMT Report VMT-BV-26-103 dated 07/06/2026']
+['Project:', 'Birchwood Village Expansion — Package A']
+--- TABLE 1 ---
+['Item', 'Value']
+['Placement Area', 'Level-2 elevated slab']
+['Placement Set', 'Set 3']
+['Sample ID', 'L2-03A (VMT Report VMT-BV-26-103)']
+['Mix Design No.', '03-CD-A']
+['Concrete Supplier', 'Haldenbrook Ready-Mix, LLC']
+["Specified f'c", '5,000 psi at 28 days']
+['Date Cast', '05/26/2026']
+['7-Day Break Date', '06/02/2026']
+['28-Day Break Date', '06/23/2026']
+['Laboratory Report Issued', '07/06/2026']
+--- TABLE 2 ---
+['Cylinder', 'Age (days)', 'Compressive Strength (psi)']
+['L2-03-7D', '7', '3,150']
+['L2-03A-1', '28', '4,180']
+['L2-03A-2', '28', '5,060']
+['L2-03A-3', 'Hold', '—']
+['28-day average (B + C)', '28', '4,620']

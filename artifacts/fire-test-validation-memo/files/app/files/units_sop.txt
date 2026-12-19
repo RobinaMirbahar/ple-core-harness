@@ -1,0 +1,167 @@
+--- Page 1 ---
+THE CFD ME | Tucson, Arizona | Units and Conversions SOP | rev 2 | Effective 04/01/2025
+Document: Units and Conversions Standard Operating Procedure Revision: rev 2 Effective Date: 04/01/2025
+Author / Owner: Marguerite Falk, PE — Technical Director & Reviewing Engineer (AZ PE #42798) Applies to: All
+engineering analyses, hand calculations, CFD case files, review checklists, memos, and reports produced by The
+CFD Mechanical Engineer, LLC. Supersedes: Units and Conversions SOP rev 1.
+1. Scope and General Principles
+This procedure governs the units in which engineering quantities are computed, recorded, exchanged, and reported
+at The CFD ME. It applies to every analyst and reviewer inside the firm, to every contracted CFD hour executed by
+third parties on our behalf, and to every artifact — case files, logs, hand-calc worksheets, memos, and client
+deliverables — that leaves any engineer's workstation.
+The governing principles are three:
+SI units shall be used internally throughout all analyses. Reports transmitted to clients working in US customary units
+shall include a conversion table in report Section 1. Every numeric value in every artifact shall carry its unit in the
+same cell or sentence — a bare number without unit is a defect.
+The three principles are jointly binding. Internal SI discipline is not satisfied by a conversion applied at report time; it is
+satisfied by keeping the analysis in SI from mesh generation through post-processing so that reviewers see a single
+coherent unit system when they audit a case. The conversion table is not optional decoration; on projects whose
+client-facing basis is US customary (ASCE 7 wind loads, ASHRAE inputs, Red Butte lab reports quoted in inches and
+pounds), the table in Section 1 is the artifact the client uses to cross-read our numbers against their own, and its
+absence is grounds for rejection at peer review. The unit-in-the-same-cell rule applies to spreadsheets, CSV column
+headers, plot axis labels, memo text, and inline references — no exception is made for "obvious" units or for context
+inherited from a section heading.
+2. Preferred Units by Quantity
+The following preferred units apply to all internal work. Deviations require written justification in the case-setup memo
+and reviewer sign-off.
+ Quantity
+Preferred Unit
+Notes
+Pressure (gauge or absolute)
+Pa
+kPa acceptable for report-scale
+summary tables; Pa always in raw
+fields.
+Temperature (absolute)
+K
+Required where a dimensional
+relation demands it (radiation,
+ideal-gas density, Arrhenius).
+Temperature (relative or
+engineering)
+°C
+Ambient conditions, surface
+temperatures, ASTM E119 rise
+criteria.
+Temperature difference
+K or °C
+Numerically identical; label
+consistently within a single artifact.
+Heat flux
+kW/m²
+W/m² acceptable for low-magnitude
+fields (< 1 kW/m²).
+Heat release rate
+MW (source total); kW/m³
+(volumetric)
+Length — global geometry
+m
+Site, domain, plume, wind fetch.
+Length — assembly detail
+mm
+Wall leaves, cavity widths, tie
+diameters, mesh spacing at
+assembly scale.
+Area
+m²
+
+--- Page 2 ---
+Quantity
+Preferred Unit
+Notes
+Volume
+m³
+Mass
+kg
+Force
+N
+Density
+kg/m³
+Specific heat
+J/(kg·K)
+Thermal conductivity
+W/(m·K)
+Velocity
+m/s
+Time
+s
+min acceptable in E119 endurance
+reporting for consistency with the
+ASTM criterion.
+Frequency
+Hz
+Angle — wind direction
+degrees
+Compass convention; north = 0°,
+clockwise positive.
+Angle — solver internals
+radians
+Rotational boundary conditions,
+mesh transforms, math functions.
+Mass flow rate
+kg/s
+Volumetric flow rate
+m³/s
+Column headers in CSV and TXT deliverables shall carry the unit in the header string (e.g., T_unexposed_max_C,
+pressure_Pa, time_min). Plot axes shall carry the unit in the axis label. Memos and report body prose shall carry
+the unit adjacent to every numeric value.
+3. Conversions in Routine Use
+The following conversions arise routinely in this office's work — ASCE 7-22 wind-load extraction, ASHRAE HVAC
+inputs, ASTM E119 lab reports, and construction-industry submittals. The values below are the firm-blessed
+conversion factors and shall be used verbatim; do not re-derive from memory at the desk.
+  1 psf = 47.88 Pa
+ 1 psi = 6895 Pa
+ 1 lb (force) = 4.448 N
+ 1 in = 25.4 mm
+ 1 ft = 0.3048 m
+ 1 BTU/hr·ft² = 3.155 W/m²
+ 1 K = 1 °C (for temperature differences only; not for absolute temperatures)
+ T[K] = T[°C] + 273.15 (for absolute temperature conversion)
+Two of the above deserve emphasis. First, the psf-to-Pa factor is 47.88, not unity — a psf value carried into a Pa field
+without applying the factor is off by nearly two orders of magnitude, which is precisely the failure mode this SOP
+exists to prevent. Second, the temperature-difference identity (1 K = 1 °C) applies only to differences; a rise of 139 °C
+is a rise of 139 K, but an absolute temperature of 139 °C is 412.15 K, not 139 K.
+Additional conversions not listed above shall be sourced from the NIST SP 811 tables and cited by page in the
+analyst's worksheet. Conversion factors quoted from web calculators, textbook back-covers, or LLM outputs shall not
+be used.
+4. Sanity Check Requirement
+
+--- Page 3 ---
+Every reported field value shall be sanity-checked against the governing boundary conditions of the load case it
+belongs to before rollup. Reviewers shall confirm this check on the peer-review checklist (item 9). A pressure reported
+at a scale inconsistent with the case boundary conditions is a defect regardless of unit label.
+The check is a scale check, not a unit check. A pressure field whose header reads "Pa" but whose values sit at a
+magnitude the boundary conditions cannot produce is defective even if the string "Pa" is technically the intended unit;
+the label alone does not vindicate the number. The check is performed at three points in the workflow: (a) by the
+case-setup engineer immediately after the first converged or first fully-transient output is produced, (b) by the rollup
+engineer at the moment values move from raw fields into summary tables, and (c) by the reviewer at peer review. The
+reviewer's confirmation is recorded against item 9 of the peer-review checklist for that project.
+Sanity checks are performed against the boundary conditions of the same load case. Cross-case checks are
+governed separately by Section 5.
+5. Cross-Case Cross-Checks
+reported from one case shall not be checked against the boundary conditions of the other.
+and their pressure fields are stored in the same case-folder hierarchy. A reviewer who reaches for the wildfire
+boundary conditions when sanity-checking a structural wind pressure — or vice versa — will incorrectly clear values
+that belong to the other case, or incorrectly flag values that were correct all along. Each case has its own boundary
+conditions and its own expected scale, and each is sanity-checked only against its own.
+Where a report presents results from both cases, the report body shall separate them under clearly labeled
+subheadings and shall not compute or narrate any ratio, difference, or combined figure that would imply a shared
+basis.
+6. Roles and Sign-Off
+ Analyst (case-setup or rollup engineer): Responsible for enforcing SI-internal discipline at the case level,
+populating unit-bearing column headers and cell labels, and performing the Section 4 sanity check at case-output
+and rollup.
+ Peer Reviewer (Technical Director or delegated PE): Responsible for confirming item 9 of the peer-review
+checklist against the artifact under review; responsible for flagging any unit-bearing defect as a report defect
+rather than an editorial comment.
+ Principal Engineer (stamp holder): Responsible for confirming, prior to stamp, that the conversion table is
+present in report Section 1 when applicable, and that no bare-number defects remain in the deliverable.
+ Technical Director: Owner of this SOP; responsible for periodic revision, incorporation of lessons learned from
+peer-review findings, and dissemination to contracted CFD hours executed on the firm's behalf.
+Deviations from this SOP require written approval from the Technical Director in advance of the deviation, recorded in
+the project folder.
+Marguerite Falk, PE Technical Director & Reviewing Engineer AZ PE #42798 The CFD Mechanical Engineer, LLC
+04/01/2025
+A structural wind-load case and a fire or plume exposure case on the same engagement are often
+distinct load cases with pressure scales that differ substantially from one another. A value
+This restriction exists because multiple load cases often coexist on the same project

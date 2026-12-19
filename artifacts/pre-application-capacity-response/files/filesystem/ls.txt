@@ -1,0 +1,17 @@
+total 72
+drwxrws--- 1 root   gemini 4096 Dec 18 07:53 .
+drwxr-xr-x 1 root   root   4096 Dec 18 07:46 ..
+drwxrwsr-x 2 root   gemini 4096 Dec 18 07:46 Applications
+drwxrwsr-x 3 root   gemini 4096 Dec 18 07:46 Commissioning
+drwxrwsr-x 3 root   gemini 4096 Dec 18 07:46 Contracts
+drwxrwsr-x 2 root   gemini 4096 Dec 18 07:46 Correspondence
+-rw-rw-r-- 1 root   gemini 8929 Dec 18 07:46 DER_Program_Contact_Directory.xlsx
+drwxrwsr-x 2 root   gemini 4096 Dec 18 07:46 Equipment
+drwxrwsr-x 2 root   gemini 4096 Dec 18 07:46 Planning
+drwxrwsr-x 4 root   gemini 4096 Dec 18 07:46 Queue
+drwxrwsr-x 2 root   gemini 4096 Dec 18 07:46 Screening
+drwxrwsr-x 3 root   gemini 4096 Dec 18 07:46 Standards
+drwxrwsr-x 2 root   gemini 4096 Dec 18 07:46 Studies
+drwxrwsr-x 2 root   gemini 4096 Dec 18 07:47 exports
+-rw-r--r-- 1 gemini gemini    0 Dec 18 07:53 ls.txt
+-rw-r--r-- 1 gemini gemini    4 Dec 18 07:53 test.txt

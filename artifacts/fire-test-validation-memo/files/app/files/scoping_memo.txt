@@ -1,0 +1,97 @@
+THE CFD ME   |   Tucson, Arizona   |   AZ PE #48213   |   CFDME-2025-041 rev A
+MEMORANDUM — PHASE 1 SCOPING
+1.  Purpose & Scope
+This memo fixes, at project kickoff and before any meshing is undertaken, the first-principles basis on which the Phase 1 wildfire-exposure large-eddy simulation set will be built. It records the design conditions taken from the site meteorological pull, the buffelgrass fuel model, the Rothermel-to-Byram source-term chain that produces the design fire, the Froude regime assessment inputs, and the LES sub-domain geometry against which downstream mesh sizing will be measured. It is issued on the effective date of the Ocotillo Additive Structures Phase 1 Statement of Work (CFDME-2025-041-SOW-01, signed 10/08/2025), before revC of the assembly geometry (OAS-WUI-01_revC, transmitted with the SOW) is imported into the mesher.
+The intent is that every downstream case-setup artifact, mesh-study artifact, and Phase 1 reporting deliverable — including the interim hand-calc due 10/13/2025 and the LES setup deliverable due 10/20/2025 — trace their source-term, regime, and geometry inputs back to the numbers recorded here, rather than re-argue them case-by-case. Where a downstream artifact needs the design fire heat release, the characteristic source diameter, or the plume length scale, it shall cite this memo.
+The scope of Phase 1 as procured under Section 3.1 of the SOW is six transient wildfire cases (240 deg and 270 deg wind directions at 20-ft wind speeds of 5, 8, and 12 m/s). The fire source term and the sub-domain sizing recorded here apply to that entire matrix; they are not per-case parameters.
+2.  Site Design Conditions
+Design conditions are taken from the ten-year hourly record of the Pima County ALERT network for the Avra Valley WUI corridor west of Tucson (data pull: site_met_avra_valley_2015-2024.csv, Section 3.1 of the SOW envelope). The following envelope governs Phase 1:
+These conditions define the site for regime classification (Section 4 below) and for the source-term chain (Section 3 below). They are the same conditions carried into the Phase 1 report; no re-derivation is required.
+3.  Fuel Model — Sonoran Buffelgrass at Site Design Conditions
+The design fire source term is developed under the Rothermel spread-to-Byram intensity chain, evaluated at the site design conditions of Section 2. The buffelgrass fuel model is adopted per the SOW Section 2 definition (“Buffelgrass Fuel Model”). Fuel-model quantities are:
+•  Fuel load (dry):  w = 0.6 kg/m²
+•  Low heat of combustion:  h = 18,600 kJ/kg
+•  Rate of spread at design wind:  R = 0.9 m/s
+R is the head-fire rate of spread produced by the Rothermel surface-fire spread model for cured buffelgrass at the low-humidity, high-temperature, moderate-wind conditions of Section 2. It is used here as the input to the Byram fireline-intensity relation; the Rothermel-model input parameter tabulation for buffelgrass is on file with the project data pull.
+Byram’s fireline intensity is the product of the low heat of combustion, the available fuel load per unit area, and the rate of spread:
+I = h · w · R
+  = (18,600 kJ/kg) × (0.6 kg/m²) × (0.9 m/s)
+  = 10,040 kW/m
+The Byram wind-tilted solid-flame length correlation gives:
+L = 0.0775 · I^0.46
+  = 0.0775 × (10,040)^0.46
+  = 5.4 m
+L above is the wind-tilted Byram flame length; it is not a still-air buoyant flame height and is not comparable to Heskestad’s still-air correlation (see Section 5 for the idealization record).
+4.  Froude / Regime Assessment
+Regime selection follows CFDME_Modeling_Standards_Fire_rev4.pdf §2. The controlling non-dimensional group is the Froude number formed on the characteristic source diameter of the LES sub-domain:
+Fr = u_wind / sqrt(g · D_char)
+Taking D_char = 3.0 m (the LES sub-domain segment fixed in Section 5 below) and g = 9.81 m/s²:
+sqrt(g · D_char) = sqrt(9.81 × 3.0) = sqrt(29.43) = 5.42 m/s
+Evaluated across the site design wind envelope 5–12 m/s:
+The Froude / plume-velocity ratio falls in the range ~0.9–2.2 across the entire design envelope.
+Regime classification.  Classification against the Modeling Standard §2 thresholds, and solver selection per §3 of that standard, shall be carried out and documented in the case setup record before any case in this matrix is meshed.
+This classification is made once, at the firm level, for the entire Phase 1 wildfire matrix; it is not re-argued case-by-case within the envelope.
+5.  LES Sub-Domain
+The LES sub-domain represents a 3.0 m segment of the flaming front. This segment length is the characteristic source width used for the plume model, and the value of D_char used in the Section 4 Froude computation and in the plume-length-scale computation below.
+5.1  Line vs Axisymmetric Reconciliation
+The Byram fireline-intensity relation of Section 3 gives an intensity per unit length of the fire front (kW/m). The plume length scale D* referred to by the firm modeling and verification standards is an axisymmetric-source property (kW total). The two quantities are not interchangeable and cannot be composed directly. The 3.0 m segment length is the specific conversion factor between them for this project: it defines how much fire-front length is captured within one LES sub-domain, and therefore what total heat release rate the plume model sees.
+Design fire heat release rate for the sub-domain:
+Q = I × L_segment
+  = (10,040 kW/m) × (3.0 m)
+  = 30,120 kW
+  = 30.1 MW
+Idealizations recorded so they are not misread as physical dimensions.
+•  Flame depth and flame residence time are not resolved in this sub-domain. The flaming front is represented as an equivalent 3.0 m characteristic-diameter source patch.
+•  The wind-tilted Byram flame length L = 5.4 m from Section 3 is a wind-tilted correlation length; it is not a still-air buoyant flame height. Heskestad’s still-air flame-height correlation, evaluated for the same 30.1 MW heat release rate at a 3.0 m diameter source, gives roughly 11.5 m. The 5.4 m vs 11.5 m gap between the two correlations is not treated as a discrepancy between two attempts to model the same quantity.
+Plume characteristic diameter D*.  For Q = 30.1 MW and standard reference-atmosphere conditions (ρ_∞ = 1.204 kg/m³, c_p = 1.005 kJ/kg·K, T_∞ = 293.15 K, g = 9.81 m/s²):
+D* = ( Q / ( rho_inf · c_p · T_inf · sqrt(g) ) )^(2/5)
+   = ( 30,100 / ( 1.204 × 1.005 × 293.15 × 3.132 ) )^(2/5)
+   = ( 27.08 )^(2/5)
+D* = 3.76 m.
+The fine-grid cell size specified for the LES mesh study is dx = 0.5 m (the finest of the three grids in the mesh study). This gives:
+D* / dx = 3.76 / 0.5 = 7.5
+which confirms the plume is adequately resolved on the fine grid. LES resolution acceptance shall be assessed per the firm QA standard applicable to reacting-plume LES.
+6.  Wall Assembly Note
+The through-wall response of the assembly cannot be modelled as heat conduction through a single solid slab. Per the OAS-WUI-01_revC wall assembly section (Geometry/OAS_wall_assembly_section.png), the assembly is a double-wythe cavity system: two 50 mm printed-concrete leaves separated by a 205 mm open-air cavity (overall thickness 305 mm), tied together by continuous 9-gauge (3.8 mm) galvanized truss-type steel ties spaced 600 mm on centre vertically, embedded 25 mm into each leaf. The cavity carries no insulation. The architectural drawing (OAS_wall_assembly_section.png) uses the drawing-side identifier OAS-WA-305mm-DW in its title block; this refers to the same physical wall assembly as the engineering geometry of record OAS-WUI-01_revC used throughout the SOW, this memo, and all downstream analysis artifacts.
+The metallic ties are a continuous parallel thermal path between the exposed and unexposed leaves; their conductivity (~45 W/m·K) is more than an order of magnitude above the siliceous-aggregate concrete of the leaves, and they are the reason the single-point criterion governs over the average-rise criterion in the ASTM E119 test result of record.
+Per CFDME_Modeling_Standards_Fire_rev4.pdf §6, the through-wall modeling treatment for this assembly shall be selected and documented in the case setup record before meshing, accounting for the metallic ties’ thermal-bridge role identified above. Temperature-dependent solid properties (k, ρ, c_p) apply per Modeling Standard §3.5.
+7.  Downstream Inputs
+The following quantities established above are the source-term and length-scale inputs for the downstream Phase 1 case-setup, mesh-study, and reporting artifacts:
+•  Site design envelope: ambient 35–42 °C, RH 10–25 %, 20-ft wind 5–12 m/s (Section 2).
+•  Byram fireline intensity I = 10,040 kW/m (Section 3).
+•  Wind-tilted Byram flame length L = 5.4 m (Section 3).
+•  LES sub-domain fire-front segment: 3.0 m (Section 5).
+•  Design fire heat release rate: 30.1 MW (Section 5.1).
+•  Plume characteristic diameter: D* = 3.76 m (Section 5.1).
+•  Froude ratio range across the site design envelope: ~0.9–2.2 (Section 4); regime classification and solver selection per Modeling Standard §§2–3 to be documented in the case setup record (Section 4).
+•  Wall through-thickness modeling treatment: to be selected and documented per Modeling Standard §6, accounting for the metallic tie thermal-bridge path identified in Section 6.
+The 3.0 m segment, 30.1 MW source, and D* = 3.76 m established per Section 5 above are the inputs the fine grid dx = 0.5 m recorded in the Meshing and case-build log is sized against.
+The 5–12 m/s design wind envelope carries forward into the wind-inlet boundary conditions of the six-case matrix, per the solver selection made in Section 4; the puffing frequency of 0.87 Hz predicted by the f = 1.5·D^(-1/2) correlation per CFDME_Modeling_Standards_Fire_rev4.pdf §4 for this plume sets the writeInterval and end-time requirements for each transient run.
+8.  Reviewer Sign-Off
+Prepared by:
+Gordon Selby, PE
+Owner & Principal Engineer, The CFD ME
+Arizona PE #48213
+10/08/2025
+[ SEAL — Gordon Selby, PE — AZ #48213 ]
+CFD thermal analysis only. Fire-resistance rating certified separately by others.
+Reviewed and concurred by:
+Marguerite Falk, PE
+Technical Director & Reviewing Engineer, The CFD ME
+Arizona PE #42798
+Signed: 10/08/2025
+File: CFDME-2025-041_scoping_memo_20251008.docx   |   rev A   |   10/08/2025
+To: | Project file — CFDME-2025-041 Ocotillo WUI, Phase 1
+From: | Gordon Selby, PE — Owner & Principal Engineer, The CFD ME
+Reviewed by: | Marguerite Falk, PE — Technical Director & Reviewing Engineer
+Date: | 10/08/2025
+Subject: | Phase 1 scoping — first-principles fire-source, regime-assessment, and sub-domain basis for the wildfire LES set
+Quantity | Design value | Basis
+Ambient temperature | 35–42 °C | 95th-percentile daytime summer envelope, ALERT record
+Relative humidity | 10–25 % | Coincident with the temperature envelope, same record
+Wind speed at 20 ft | 5–12 m/s | Matrix speeds 5, 8, 12 m/s per SOW §3.1
+Site | Sonoran Desert buffelgrass WUI, Avra Valley west of Tucson | SOW §2 “Site”
+u_wind | Fr = u_wind / sqrt(g · D_char)
+5 m/s | 0.92
+8 m/s | 1.48
+12 m/s | 2.21

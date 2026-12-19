@@ -1,0 +1,159 @@
+--- Page 1 ---
+THE CFD ME | Tucson, Arizona | QA Verification Standard — Mesh & Resolution | rev 3 | Effective 07/01/2025
+Document ID: CFDME-QA-VS-MR Revision: rev 3 Effective Date: 07/01/2025 Supersedes: rev 2 (Effective
+03/15/2023) Author of Record: Marguerite Falk, PE — Technical Director & Reviewing Engineer, AZ PE #42798
+Applies To: All CFD deliverables issued from The CFD Mechanical Engineer, LLC (The CFD ME), 4820 E River Rd,
+Suite 220, Tucson, AZ 85718
+1. Purpose & Scope
+This standard establishes the firm's minimum requirements for demonstrating that a CFD result is grid-independent
+(for steady Reynolds-averaged work) or adequately resolved (for large-eddy simulation), and specifies how the
+underlying evidence must be presented in the Verification section of every deliverable that leaves the firm.
+The standard applies to every project executed by The CFD ME staff and to every subcontracted deliverable
+prepared on the firm's behalf, including work performed by Mulshi Simulation Labs and any other external contractor
+operating under a CFD ME work order. Reviewing Engineer sign-off on the peer-review checklist requires explicit
+confirmation that the requirements of this document have been met.
+Revision 3 rewrites the LES portion of the standard. The rev 2 language treated the Roache/Richardson grid
+convergence index (GCI) as the default verification instrument for every solve regardless of turbulence treatment.
+Two internal audits and a client peer review in Q1 2025 established that the treatment is technically incorrect for
+large-eddy simulation and produces verification evidence that will not survive third-party scrutiny. The corrected
+treatment is set out in Sections 4 and 5.
+Nothing in this standard modifies the firm's Validation QA Procedure & Acceptance Criterion
+(Firm/QA/CFDME_Validation_Procedure_rev2), the firm's Modeling Standards for Fire & Buoyant Flows
+apply concurrently.
+2. Definitions
+Grid convergence index (GCI). A quantitative estimator of numerical uncertainty attributable to spatial discretisation
+error, computed from a monotonic sequence of solutions on systematically refined grids under an assumed observed
+order of accuracy. Reported as a percentage band on a selected integrated quantity of interest. The GCI is defined
+for solutions that converge to a unique grid-independent limit as the mesh is refined.
+Plume resolution index (D*/dx). The ratio of the characteristic plume diameter D* to the representative fire-region
+cell edge length dx. D* is the buoyancy-driven length scale associated with a fire heat release rate Q_dot and is
+defined as
+D* = ( Q_dot / ( rho_inf · cp · T_inf · sqrt(g) ) )^{2/5}
+where rho_inf, cp and T_inf are the ambient density, specific heat and absolute temperature respectively, and g is
+gravitational acceleration. The index D*/dx is the standard measure of how many cells span the buoyancy-dominated
+length scale of a fire plume.
+Resolved turbulent kinetic energy (k_res). The turbulent kinetic energy carried by the explicitly resolved velocity
+fluctuations in a large-eddy simulation, distinct from the sub-grid-scale contribution k_sgs modelled by the closure.
+The resolved fraction is defined as k_res / (k_res + k_sgs).
+RANS and steady work. In this document, "RANS and steady work" means Reynolds-averaged Navier-Stokes
+simulations run to steady state, whether solved with a pseudo-time or true-steady solver, including internal buoyant
+airflow of the type in the Copperline municipal HVAC envelope. Unsteady RANS (URANS) is treated as RANS for the
+purposes of Section 4.
+LES. Large-eddy simulation, including the firm's reacting-fire LES stack (fireFoam with EDC combustion and fvDOM
+radiation) and any non-reacting LES of atmospheric or building flow.
+3. General Requirements for Verification
+Every deliverable that reports a CFD result shall contain a Verification section, plainly labelled as such, appearing in
+the body of the report ahead of Validation and ahead of Results. The Verification section shall state, at minimum:
+, current revision, or the Units and Conversions SOP
+(Firm/Standards/CFDME_Units_SOP_rev2). Where the requirements of this standard intersect those documents, all of them
+--- Page 2 ---
+(a) The turbulence treatment used (RANS, URANS, or LES) and, for LES, the sub-grid-scale closure.
+(b) The representative cell edge length dx in the region of interest, and the total cell count.
+(c) The verification basis chosen from Section 4 or Section 5, together with the numerical evidence supporting that
+basis.
+(d) A single-sentence statement identifying which acceptance criterion has been met and by what margin.
+The Verification section shall not be an appendix pointer. Numerical values that support the verification claim shall
+appear in the body. Supporting figures, residual histories, and mesh-slice imagery may be relegated to an appendix
+and referenced.
+Verification is prerequisite to Validation. A deliverable whose Verification section is absent, incomplete, or
+inconsistent with this standard shall not be released for client transmission and shall not carry a Reviewing Engineer
+signature.
+4. Grid Convergence Index (GCI)
+The Roache/Richardson grid convergence index is the firm's verification instrument for RANS and steady work only.
+GCI is not valid for LES and shall not be used to verify any large-eddy result issued from this firm.
+The reason is physical. Under systematic mesh refinement, an LES does not converge to a unique grid-independent
+solution. As the filter width narrows, energy migrates from the modelled sub-grid-scale contribution into the explicitly
+resolved field; the resolved-to-modelled turbulence split changes with the mesh. A three-grid sequence of LES
+solutions therefore records a change in the physical content of the simulation between grids rather than a
+discretisation-error tail collapsing toward a limit. The Richardson extrapolation on which the GCI is built assumes that
+limit exists. It does not exist for LES, and therefore GCI values computed from an LES three-grid study are
+numerically well-formed but physically meaningless. Non-monotonic behaviour in an LES three-grid quantity of
+interest is the expected signature of the changing split, not evidence of a defective mesh study.
+For RANS and steady solves, the firm applies the standard Richardson formulation. Given three systematically
+refined grids with representative cell sizes h_1 < h_2 < h_3, refinement ratios r_21 = h_2 / h_1 and r_32 = h_3 / h_2
+each at least 1.3, and a scalar quantity of interest phi with values phi_1, phi_2, phi_3 on the three grids, the observed
+order of accuracy p is obtained from
+phi_3 − phi_2 = ( r_32^p − 1 ) / ( r_21^p − 1 ) · ( phi_2 − phi_1 )
+solved for p by fixed-point iteration. The fine-grid GCI on the finest pair is then
+GCI_fine = F_s · | ( phi_2 − phi_1 ) / phi_1 | / ( r_21^p − 1 )
+with a safety factor F_s of 1.25 when three or more grids are used. Reported GCI values shall carry the safety factor
+and the observed p, and shall state the quantity of interest to which they apply. Monotonic convergence is a
+precondition for reporting a GCI; oscillatory or divergent triples shall be flagged and the mesh study extended rather
+than reported as a GCI band.
+The requirement in this Section 4 applies without exception in the RANS envelope. Verification of a steady RANS
+solve without a reported GCI (or an equivalent Roache/Richardson estimator) is not accepted.
+5. LES Resolution Acceptance
+For large-eddy simulations, the firm accepts either of the following as sufficient evidence that the resolution is
+adequate in the fire or plume region of interest. Both are preferred; either alone is acceptable.
+5.1 Plume resolution index. The plume resolution index D*/dx, computed with D* from the definition in Section 2 and
+dx taken as the representative cell edge length across the buoyancy-dominated region, shall fall in the band 5 to 10.
+Values below 5 are insufficient to carry the buoyancy-driven length scale; values above 10 are wasteful of compute
+without corresponding gain in fidelity for the classes of fires the firm simulates. Q_dot in the D* expression is the fire
+heat release rate applied in the LES, in watts.
+5.2 Pope resolved-TKE criterion. The resolved turbulent kinetic energy shall be at least 80% of the total turbulent
+kinetic energy in the region of interest, i.e.
+k_res / ( k_res + k_sgs ) >= 0.8
+
+--- Page 3 ---
+This is Pope's criterion for a well-resolved LES. The ratio shall be computed on a time-average of a statistically
+converged solution window (typically ten or more integral time scales, or ten or more puffing cycles for a pool-fire-like
+plume). Point probes shall be located within the buoyancy-dominated flow, not on the periphery of the domain.
+Either criterion, met, is acceptable. Meeting both is preferred and is the default expectation for deliverables prepared
+for authorities-having-jurisdiction or life-safety end use. Neither criterion may be evaded by asserting engineering
+judgement in place of the numerical evidence; where a physical constraint prevents meeting either criterion, the
+constraint and its consequence shall be stated explicitly in the Verification section and the deliverable escalated to
+the Reviewing Engineer before release.
+6. Reporting
+The Verification section of every LES deliverable shall state, directly in the body of the report:
+  The fire heat release rate Q_dot used to compute D*, with units.
+ The characteristic plume diameter D*, with units.
+ The representative cell edge length dx in the region of interest, with units.
+ The plume resolution index D*/dx as a dimensionless number.
+ The Pope resolved-TKE fraction k_res / (k_res + k_sgs) as a percentage, together with the location of the probe(s)
+and the length of the averaging window.
+These values shall appear in the running text or in a table in the Verification section itself. Placement of any of these
+values in an appendix, with only a cross-reference in the Verification section, does not satisfy this standard.
+GCI values shall not appear in LES deliverables. A three-grid table copied forward from a RANS template into an
+LES report, whether or not it is accompanied by a GCI band, is a non-compliant Verification section under this
+standard. If a three-grid mesh study has been carried out on an LES case for information (for example, to
+demonstrate insensitivity of an integrated quantity), the tabulated values may be included in an appendix labelled as
+a sensitivity study, but they shall not be presented as verification evidence and no GCI shall be computed from them.
+The Verification section of a RANS or steady deliverable shall state the observed order of accuracy p, the fine-grid
+GCI on the reported quantity of interest with its safety factor, and the refinement ratios. D*/dx and Pope's criterion do
+not apply to RANS deliverables and shall not be reported there.
+7. Roles
+Project Engineer. Responsible for constructing the mesh study or resolution assessment appropriate to the
+turbulence treatment, computing the required indices, and drafting the Verification section in accordance with
+Sections 3, 4, 5 and 6.
+Reviewing Engineer. Responsible for confirming, on the peer-review checklist, that the Verification section of the
+deliverable meets the requirements of this standard. The confirmation is a specific line item on the checklist and shall
+not be a general "verification section reviewed" tick. For an LES deliverable, the Reviewing Engineer shall confirm
+that D*, dx, D*/dx, and the Pope resolved-TKE fraction appear in the body of the report and that no GCI value has
+been carried forward from a RANS template. For a RANS or steady deliverable, the Reviewing Engineer shall confirm
+the presence of the observed order p, the GCI band and its safety factor, and monotonic convergence of the
+underlying triple.
+Owner / Principal Engineer. Retains final responsibility for the stamped CFD thermal analysis and for any release of
+a deliverable in which the Reviewing Engineer has flagged a Verification-section deficiency that has not been
+resolved.
+8. References
+1. Roache, P. J. (1994). Perspective: A Method for Uniform Reporting of Grid Refinement Studies. Journal of Fluids
+Engineering, 116(3), 405–413. 2. Roache, P. J. (1997). Quantification of Uncertainty in Computational Fluid
+Dynamics. Annual Review of Fluid Mechanics, 29, 123–160. 3. Richardson, L. F. (1911). The Approximate
+Arithmetical Solution by Finite Differences of Physical Problems. Philosophical Transactions of the Royal Society A,
+210, 307–357. 4. Celik, I. B., Ghia, U., Roache, P. J., Freitas, C. J., Coleman, H., & Raad, P. E. (2008). Procedure for
+Estimation and Reporting of Uncertainty Due to Discretization in CFD Applications. Journal of Fluids Engineering,
+130(7), 078001. 5. Pope, S. B. (2000). Turbulent Flows. Cambridge University Press. (Chapter 13, resolved-TKE
+
+--- Page 4 ---
+criterion for LES adequacy.) 6. Pope, S. B. (2004). Ten questions concerning the large-eddy simulation of turbulent
+flows. New Journal of Physics, 6, 35. 7. McDermott, R., McGrattan, K., and Hostikka, S. (2008). Fire Dynamics
+Simulator (FDS) Technical Reference Guide — Verification. NIST Special Publication 1018 (definition and use of the
+plume resolution index D*/dx). 8. ASME V&V 20-2009 (R2016). Standard for Verification and Validation in
+Computational Fluid Dynamics and Heat Transfer. 9. AIAA G-077-1998 (R2002). Guide for the Verification and
+Validation of Computational Fluid Dynamics Simulations. 10. The CFD ME. CFD Modeling Standards — Fire &
+Procedure & Acceptance Criterion rev 2 (Firm/QA/CFDME_Validation_Procedure_rev2). 12. The CFD ME. External
+Issued and signed:
+Marguerite Falk, PE Technical Director & Reviewing Engineer The CFD Mechanical Engineer, LLC AZ PE #42798
+07/01/2025
+Buoyant Flows, current revision. 11. The CFD ME. Validation QA
+Standards Digest, current revision.

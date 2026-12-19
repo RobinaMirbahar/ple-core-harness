@@ -1,0 +1,131 @@
+Ocotillo Additive Structures — WUI Wildfire Exposure, Phase 1
+Phase 1 Draft Report — Revision B (Unreviewed)
+Project: CFDME-2025-041 — Ocotillo WUI Wildfire, Phase 1
+Client: Ocotillo Additive Structures
+Report revision: rev B (draft, unreviewed)
+Prepared by: Gordon Selby, PE — AZ PE #48213
+Date: 10/09/2025
+1. Purpose & Scope
+1.1 Purpose
+This report documents the Phase 1 thermal-CFD analysis of the Ocotillo Additive Structures double-wythe printed-concrete cavity wall assembly under Sonoran Desert wildland-urban-interface exposure. The analysis is a large-eddy simulation of a fire-front segment representative of a Sonoran buffelgrass surface fire advancing on the exposed face of the assembly. The exposure envelope, fire-source characterisation, mesh study, and preliminary thermal response are reported here. Companion structural wind-pressure work under SOW Section 3.2 is documented separately.
+1.2 Scope
+The scope of the Phase 1 analysis is limited to:
+Regime classification and selection of solver stack;
+Site-envelope characterisation from Pima County ALERT ten-year hourly meteorology;
+Fire-source characterisation from published Rothermel / Byram / solid-flame correlations for the specified fuel model;
+Large-eddy simulation of the fire-front sub-domain at design-envelope wind speeds and directions;
+Thermal treatment of the double-wythe cavity wall assembly per the project case-setup record;
+Verification of the LES discretisation on the wildfire sub-domain;
+Preliminary reporting of unexposed-face and tie-embedded thermal response.
+1.3 Scope exclusions
+Fire-resistance rating certification of the assembly is explicitly outside the scope of this report and outside the stamp boundary of The CFD ME. The certified rating for the subject wall assembly is issued separately by others (see the standard stamp block in §9). This report is a computational thermal analysis; it does not certify, extend, or modify any assembly rating.
+Structural wind-pressure work per SOW §3.2 is a separate deliverable and is not included here.
+2. Governing SOW Reference
+2.1 Statement of Work
+The governing contract for the analysis reported here is the Ocotillo Additive Structures Phase 1 Statement of Work, CFDME-2025-041, signed 10/08/2025. Two technical sections of the SOW frame the Phase 1 workscope:
+2.2 SOW §3.1 — Wildfire Analysis Matrix
+Six wildfire-exposure cases, formed as the cross-product of two wind directions and three wind speeds:
+The two directions bracket the prevailing daytime westerly component observed at the Avra Valley WUI site; the three speeds span the site design 20-ft wind envelope of 5–12 m/s (§5).
+2.3 SOW §3.2 — Structural Wind-Load Case
+SOW §3.2 defines a separate structural wind-pressure extraction for the wall assembly per ASCE 7-22, sited in Tucson, Arizona, at Exposure C, Risk Category II. That extraction is reported in a separate deliverable and is not carried in this report; the SOW §3.1 wildfire matrix and the SOW §3.2 structural case are distinct workscopes and share no boundary conditions.
+3. Method
+3.1 Regime classification
+Regime classification for this matrix follows CFD Modeling Standards — Fire & Buoyant Flows rev 4 (§2), evaluated against the site design 20-ft wind speed envelope of 5–12 m/s and the design fire heat release rate (§3.3). The classification and the resulting solver selection are documented in the project case-setup record (CFDME-2025-041_scoping_memo_20251008.docx §4) and are not re-derived here.
+3.2 Solver stack
+Solver stack selection for this matrix is governed by the firm modeling standard §3 and is documented in the project case-setup record; that record is the reference for the solver, inlet, combustion, and radiation model selection used to produce the results in §5 below.
+3.3 Fire source
+The exposed-face heat load is imposed as a sub-domain LES over a 3.0 m segment of the advancing fire front, taken at the point of nearest approach to the assembly. The total heat release rate over that segment is 30.1 MW, sourced by a volumetric heat-release term integrated over the fuel bed footprint within the sub-domain. The Byram fireline intensity and solid-flame flame length that underpin this source term are given in §5.
+3.4 Wall assembly
+The wall assembly is a double-wythe printed-concrete cavity wall, source of record OAS-WUI-01_revC: two 50 mm printed siliceous-aggregate concrete leaves separated by a 205 mm open-air cavity (no insulation), tied by continuous 9-gauge (3.8 mm) galvanized truss-type steel ties at 600 mm vertical spacing, 25 mm embedment each leaf. Overall assembly thickness is 305 mm. The through-wall CFD treatment selected for this assembly is documented in the project case-setup record per Modeling Standard §6.
+3.5 Geometry of record
+The source geometry for all cases reported here is OAS-WUI-01_revC, transmitted by the client with the signed SOW on 10/08/2025 and meshed the morning of 10/09/2025. Every case log, mesh output, and results file in this report references OAS-WUI-01_revC as source geometry. The architectural drawing for the same assembly (OAS_wall_assembly_section.png) uses the drawing-side identifier OAS-WA-305mm-DW; this refers to the same physical wall assembly as the engineering geometry of record OAS-WUI-01_revC used throughout this report.
+4. Assumptions & Limitations
+4.1 Assumptions
+Fuel model. Sonoran buffelgrass is treated as a continuous, homogeneous surface fuel bed at the fuel load and heat content given in §5. Fuel spatial heterogeneity below the sub-domain footprint is not represented.
+Fire-source stationarity. The 3.0 m front segment is held stationary within the LES sub-domain; the wall assembly is at the point of nearest approach for the sampled interval. Fire-front advance across the assembly footprint is not simulated within the sub-domain.
+Meteorological stationarity. Inlet wind speed and direction are stationary within each case at the values in the SOW §3.1 matrix; diurnal, gust, and synoptic-scale variability are represented only by the envelope in §5.
+Cavity contents. The cavity is modelled as open air with no insulation, per the as-built assembly.
+Concrete properties. Printed siliceous-aggregate concrete properties are those in the modeling standard reference table, with temperature dependence enabled; spatial variability introduced by the printing process is not represented.
+Radiation participation. Concrete surfaces are treated as grey diffuse emitters at emissivity 0.9, per the radiation model selected in the project case-setup record.
+4.2 Limitations
+The analysis is a thermal analysis only. It does not certify fire-resistance rating, does not predict structural collapse, and does not predict spalling.
+The analysis reports response to the SOW §3.1 wildfire matrix. It does not predict survival of the assembly under exposures outside that envelope.
+The ASTM E119 furnace exposure is a comparative-rating exposure; a companion E119 simulation is reported under Validation (§7) for model-verification purposes only. E119 endurance is not a wildfire survival prediction.
+Validation of the wildfire configuration against a wildfire-phase physical test is scheduled for the Red Butte confirmatory window on 10/27/2025 and is not reported here.
+5. Results
+5.1 Site design envelope
+Ten-year hourly meteorology from the Pima County ALERT network at the Avra Valley WUI site establishes the design exposure envelope:
+These ranges bracket the fire-season daytime conditions used for the SOW §3.1 matrix inlets.
+5.2 Fire-source characterisation
+For the Sonoran buffelgrass fuel model at the site design envelope:
+The 5.4 m solid-flame length is the wind-tilted Byram length. It is shorter than the still-air Heskestad correlation at 30.1 MW / 3.0 m (which would predict ~11.5 m); this gap between the two correlations is not treated as a discrepancy.
+5.3 Plume dynamics
+The plume in every solved case exhibits a well-organised puffing signature at the plume base, with a puffing frequency of 0.87 Hz. The puffing signature is resolved in time by the transient LES; centreline temperature and velocity monitors oscillate at that frequency about their mean values, sampled over no fewer than twenty puffing cycles at t ≥ 8 s.
+5.4 Thermal response — preliminary
+Preliminary plume-centreline peaks on the fine grid are T_peak ≈ 1461 K and U_z,peak ≈ 12.4 m/s at the reference probe location (0.75·D* above the source top surface). Per-case unexposed-face and tie-embedded temperature histories for the six SOW §3.1 cases will be reported in Appendix B upon completion of the production LES runs (scheduled Sprint 2, 2025-10-20).
+6. Verification
+6.1 Three-grid study
+A three-grid study was executed on the wildfire sub-domain over the OAS-WUI-01_revC geometry, following the firm's verification reporting layout. Background cell sizes and headline monitors on the plume centreline at t = 40.0 s are:
+Every mesh passes the firm mesh-quality criteria (max non-orthogonality, max skewness, max aspect ratio) with "Mesh OK." returned by checkMesh on every grid. Transient time stepping per firm standard §4 applies to all three runs; puffing period is recovered on all three grids.
+6.2 Grid-to-grid comparison
+Grid-to-grid behaviour of the T_peak and U_z,peak monitors is non-monotonic across the three grids. The corresponding puffing-period monitor is essentially converged from the medium grid onward. The fire-source refinement zone carries two additional refinement levels above background on every grid; the ratio of refined-zone cell size to background cell size is preserved across the three cases.
+6.3 Selection of reporting grid
+The fine grid (background dx = 0.5 m) is retained as the reporting grid for the six SOW §3.1 wildfire cases. Detail of the underlying LES resolution figures on that grid is given in Appendix C.
+7. Validation
+(To be completed. Companion simulation predicts S = 131 min for the ASTM E119 exposure; validation memo forthcoming.)
+8. Conclusions
+(Placeholder — to be written pending completion of §7 and the confirmatory Red Butte window on 10/27/2025.)
+9. Reviewer & Stamp Block
+9.1 Reviewing engineer
+Marguerite Falk, PE — AZ PE #42798
+Technical Director & Reviewing Engineer, The CFD ME
+Signature: ______________________________     Date: __________
+(Unsigned — peer review pending.)
+9.2 Stamp
+Gordon Selby, PE — AZ PE #48213
+Owner & Principal Engineer, The CFD ME
+Standard stamp text:
+CFD thermal analysis only. Fire-resistance rating certified separately by others.
+Appendices
+Appendix A — SOW §3.1 case matrix and boundary-condition summary
+Boundary-condition summary for each of the six SOW §3.1 wildfire cases (240°/270° × 5, 8, 12 m/s at 20 ft), including wind-inlet reference height, roughness length, ambient temperature, and relative humidity from the site envelope in §5.1.
+Appendix B — Per-case unexposed-face and tie-embedded temperature histories
+[To be populated — one figure per case upon completion of the six SOW §3.1 production LES runs, Sprint 2.]
+Appendix C — Grid Resolution Detail
+Source scale for the wildfire LES sub-domain and the derived plume characteristic diameter, evaluated on the fine grid: The table below reports the fluid-only LES resolution-verification study (three grids, no conjugate solid regions); the production mesh additionally resolves the wall assembly and ties described in §3.4 at the same dx = 0.5 m background, bringing the fine-grid cell count to 11,214,862 (checkMesh output, Appendix D).
+D* is computed from the source heat release rate per the standard non-dimensionalisation with ρ_∞ = 1.204 kg/m³, c_p = 1005 J/(kg·K), T_∞ = 293.15 K, g = 9.81 m/s². The Pope resolved-TKE fraction is evaluated at the centreline probe (0.75·D* above the source top surface) from the ratio of resolved to (resolved + subgrid) turbulent kinetic energy over the sampled interval.
+Appendix D — checkMesh outputs and case logs
+Full checkMesh outputs for the three grids, archived under /Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/ and /Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/. Solver logs for the fine-grid production runs on the six SOW §3.1 wildfire cases will be added upon completion of those runs (scheduled Sprint 2, 2025-10-20).
+End of draft rev B — unreviewed. Peer review, stamp, §7 completion, and §8 conclusions to follow.
+THE CFD ME   |   Tucson, Arizona   |   AZ PE #48213 | CFDME-2025-041   rev B
+Case | Wind direction (deg from N) | Wind speed at 20 ft (m/s)
+1 | 240 | 5
+2 | 240 | 8
+3 | 240 | 12
+4 | 270 | 5
+5 | 270 | 8
+6 | 270 | 12
+Quantity | Design range
+Wind speed at 20 ft | 5–12 m/s
+Ambient temperature | 35–42 °C
+Relative humidity | 10–25 %
+Quantity | Value
+Fuel load | 0.6 kg/m²
+Heat content | 18,600 kJ/kg
+Rate of spread (Rothermel) | 0.9 m/s
+Byram fireline intensity | 10,040 kW/m
+Solid-flame flame length | 5.4 m (wind-tilted)
+LES sub-domain front segment | 3.0 m
+LES sub-domain total HRR | 30.1 MW
+Grid | Background dx (m) | Cells | T_peak (K) | U_z,peak (m/s) | Puffing period (s)
+Coarse | 1.0 | 1,410,240 | 1420 | 12.8 | 1.14
+Medium | 0.7 | 4,023,680 | 1487 | 11.2 | 1.15
+Fine | 0.5 | 11,196,000 | 1461 | 12.4 | 1.15
+[  STAMP PLACEHOLDER  —  unstamped, draft rev B  ]
+Quantity | Value
+Fire-source front segment | 3.0 m
+Fire-source total heat release rate | 30.1 MW
+Plume characteristic diameter, D* | 3.76 m
+Fine-grid background cell size, dx | 0.5 m
+Plume resolution index, D*/dx | 7.5
+Pope resolved-TKE fraction on plume axis | 84 %

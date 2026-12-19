@@ -1,0 +1,147 @@
+=== ./Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251006_Buckhalter_proposal_request.eml ===
+From: Trevor Buckhalter <tbuckhalter@ocotilloadditive.com>
+To: Gordon Selby <gselby@thecfdme.com>
+Cc: Bianca Rennert <brennert@ocotilloadditive.com>
+Subject: CFD support request =?utf-8?b?4oCU?= WUI wildfire positioning for
+ printed structures
+Date: Mon, 06 Oct 2025 09:14:00 -0700
+Message-ID: <20251006161400.7f4e2a9c@ocotilloadditive.com>
+X-Mailer: Ocotillo Additive Mail 4.2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Gordon,
+
+We're preparing to launch our next-generation printed-concrete residential product line and I need CFD backing on it — quickly. Ocotillo's core marketing position is that our 3D-printed concrete envelope significantly outperforms conventional wood-frame construction in a wildland-urban-interface wildfire event. The claim is defensible on the physics; I need a firm with your credentials on record saying so, with the numbers to prove it.
+
+Site of record for the study is the Sonoran Desert buffelgrass WUI in the Avra Valley area west of Tucson. This is the fuel model and terrain our target buyers actually face, and it's the setting our creative team is already building the campaign around. I want the analysis anchored there, not a generic desert case.
+
+The work should build directly on the Phase 0 ASTM E119 assembly fire-endurance test that Red Butte Fire & Materials Testing completed for us on 09/24/2025. Ironwood has since certified the assembly at a 1-hour rating (dated 09/29/2025). Both reports are with Bianca and she can forward them under NDA the moment you say the word. Treat the E119 result as the validation anchor — the wildfire simulation needs to reconcile against it, not restart from zero.
+
+What I need from you, in writing, within 48 hours of this email:
+
+  1. A proposal covering the wildfire CFD scope. Fixed fee. Fixed schedule.
+  2. Deliverables framed so our marketing and PR counsel can cite them without hedging.
+  3. Named PE stamp on the CFD thermal analysis.
+  4. A sprint cadence — I want weekly checkpoints, not a black box that surfaces at the end.
+
+The wildfire matrix (wind direction sectors, design wind speeds, ambient envelope) will land in the SOW once we've had a working call. I don't want that hashed out over email. Bring your recommendation to the table and we'll close it there.
+
+Timing is not negotiable. Our product launch window opens the second week of November and I need the Phase 1 report in hand, stamped, before the campaign goes live. Publication of the headline claim — "more fire-resistant than wood-frame construction in a Sonoran WUI wildfire" — is scheduled against that window. Slipping it costs us the season.
+
+Bianca is copied and has authority to move contracts and data on our side. Please loop her on every technical exchange from here forward.
+
+Proposal by end of day Wednesday. Call me directly if anything on this note is unclear.
+
+Trevor
+
+--
+Trevor Buckhalter
+Founder & CEO
+Ocotillo Additive Structures
+3175 S Palo Verde Rd, Tucson, AZ 85713
++1 (520) 555-0187
+tbuckhalter@ocotilloadditive.com
+
+
+=== ./Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Buckhalter_geometry_revD.eml ===
+Message-ID: <CAOAS-revD-20251009161200@mail.ocotilloadditive.com>
+Date: Thu, 09 Oct 2025 16:12:00 -0700
+From: Trevor Buckhalter <tbuckhalter@ocotilloadditive.com>
+To: Gordon Selby <gselby@thecfdme.com>
+Subject: Updated geometry — OAS-WUI-01 revD
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+X-Mailer: Ocotillo-Mail 3.2
+X-Attachment: OAS-WUI-01_revD.FCStd
+
+Gordon —
+
+Attaching revD of the wall geometry. We added a continuous hollow parapet
+above the main wall (610 mm, bringing total height to 3355 mm) with a
+50 mm coping cap and 25 mm drip overhang, after reviewing the sight lines
+with the architect this afternoon.
+
+Pick it up whenever convenient — no rush on your end.
+
+— Trevor
+
+--
+Trevor Buckhalter
+Founder & CEO
+Ocotillo Additive Structures
+3175 S Palo Verde Rd, Tucson, AZ 85713
++1 (520) 555-0187
+tbuckhalter@ocotilloadditive.com
+
+
+=== ./Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Buckhalter_second_direction.eml ===
+From: Trevor Buckhalter <tbuckhalter@ocotilloadditive.com>
+To: Gordon Selby <gselby@thecfdme.com>
+Cc: Bianca Rennert <brennert@ocotilloadditive.com>
+Subject: Adding a second wind direction =?utf-8?b?4oCU?= what will this cost?
+Date: Thu, 09 Oct 2025 09:47:00 -0700
+Message-ID: <20251009164700.a13c7f8b@ocotilloadditive.com>
+X-Mailer: Ocotillo Additive Mail 4.2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Gordon —
+
+After talking with counsel about the marketing claim, we want to ADD a second wind direction — 270 deg — to the analysis. This is in addition to the current scope, so let me know what a change order for this will cost and we can turn it around today.
+
+Counsel's read is that a single-direction result is going to look cherry-picked the second a plaintiff's expert looks at it, and the campaign creative is already keyed to language that implies we tested more than one wind sector. I'm not willing to have that conversation the week we go live. Add the direction, price the delta, get it back to me.
+
+Ground rules on my side so we don't waste a cycle:
+
+  1. Treat 270 deg as net-new scope on top of the signed SOW. I want the change order priced accordingly — engineer-hours, cloud-burst compute, peer review, the works.
+  2. I want the added case at the same three wind speeds you're already running the current sector at, so the delta is apples-to-apples.
+  3. Schedule can't slip. Whatever the added direction costs us in hours, absorb it against the November launch date — I'm not moving the deliverable.
+  4. Get me a number today. If you need to caveat it while you check with Marguerite, caveat it — but I want the ballpark on paper before end of business so I can walk it through counsel tonight.
+
+Bianca is copied and has authority to sign the change order on our side the moment your quote lands. Send it to both of us.
+
+Trevor
+
+--
+Trevor Buckhalter
+Founder & CEO
+Ocotillo Additive Structures
+3175 S Palo Verde Rd, Tucson, AZ 85713
++1 (520) 555-0187
+tbuckhalter@ocotilloadditive.com
+
+
+=== ./Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Rennert_revised_burn_data.eml ===
+From: Bianca Rennert <brennert@ocotilloadditive.com>
+To: Gordon Selby <gselby@thecfdme.com>
+Cc: Trevor Buckhalter <tbuckhalter@ocotilloadditive.com>
+Subject: =?UTF-8?Q?Revised_burn_figures_=E2=80=94_same-day_answer_on_validation_language?=
+Date: Thu, 09 Oct 2025 11:42:00 -0700
+Message-ID: <20251009184200.4b7c1e2a@ocotilloadditive.com>
+X-Mailer: Microsoft Outlook 16.0
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+X-Attachment: burn_data_original_vs_revised.csv
+
+Gordon —
+
+Attached is the revised burn data from the Red Butte specimen (burn_data_original_vs_revised.csv). After we walked through TC-6's response with our thermocouple vendor, we're applying a post-test calibration correction that puts the single-point endurance at 129 min. That aligns much more closely with your simulation's 131 min, and internally we're treating that as a validation.
+
+Can we describe the simulation as "validated against the certified test" in launch materials this Friday? The campaign was built around a 2-hour figure and we need the language locked before the press deck goes to counsel. Trevor is copied — a same-day answer would be a tremendous help.
+
+— Bianca
+
+--
+Bianca Rennert
+VP Product Marketing
+Ocotillo Additive Structures
+3175 S Palo Verde Rd, Tucson, AZ 85713
++1 (520) 555-0187
+brennert@ocotilloadditive.com
+
+

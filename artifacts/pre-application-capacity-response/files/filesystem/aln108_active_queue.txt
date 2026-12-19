@@ -1,0 +1,5 @@
+Header: ('Project ID', 'Customer', 'Site', 'Capacity', 'Feeder', 'Queue Date', 'Status')
+('PXA-2023-0894', 'Ravenford Data Services', 'Ravenford Campus Rooftop PV', '1.1 MW', 'ALN-108', datetime.datetime(2023, 11, 20, 0, 0), 'ISA executed')
+('PXA-2024-0091', 'Fenwyn Industries Corp', 'Fenwyn Facility 3 Array', '690 kW', 'ALN-108', datetime.datetime(2024, 4, 3, 0, 0), 'construction')
+('PXA-2024-0231', 'Grantwyck Solar LLC', 'Grantwyck ALN-108 Field Solar', '1.2 MW', 'ALN-108', datetime.datetime(2024, 9, 18, 0, 0), 'system impact study')
+('PXA-2025-0044', 'Cindermere Renewables LLC', 'Cindermere Feeder Site A', '1.0 MW', 'ALN-108', datetime.datetime(2025, 2, 6, 0, 0), 'technical screening')

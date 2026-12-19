@@ -1,0 +1,3 @@
+cwd: /filesystem
+exists /filesystem: True
+dir /: ['boot', 'etc', 'var', 'mnt', 'lib', 'lib64', 'sys', 'tmp', 'opt', 'bin', 'srv', 'home', 'proc', 'usr', 'media', 'root', 'sbin', 'run', 'dev', 'filesystem', 'app', 'tests', 'logs', '.apps_data', '.dockerenv']

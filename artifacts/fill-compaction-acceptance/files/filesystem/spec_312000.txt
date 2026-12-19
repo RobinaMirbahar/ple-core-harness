@@ -1,0 +1,231 @@
+PDF: Birchwood/PackageA/03_Specifications/Spec_312000_Earth_Moving_Rev3.pdf, Pages: 6
+--- PAGE 1 ---
+SECTION 31 20 00
+EARTH MOVING
+Birchwood Village Expansion Program — Package A
+Thornbury State University
+Structural Engineer of Record: Calloway Braddock Structural Engineers, LLC
+812 East Broad Street, Columbus, OH 43205
+Revision: Rev.3  |  Issue Date: 03/06/2026  |  Supersedes: Rev.2 (issued 11/14/2025)
+PART 1    GENERAL
+1.1   SUMMARY
+A.   Section Includes:
+1.   Excavation, subgrade preparation, and grading for building foundations, mat foundations,
+pile caps, footings, and slabs-on-grade within the Package A limits of work.
+2.   Placement, moisture-conditioning, and compaction of engineered structural fill under
+building foundations and slabs-on-grade.
+3.   Backfill against foundation walls and around subsurface structures.
+4.   Field quality control by the Owner's independent testing laboratory.
+B.   Related Sections:
+1.   Section 31 23 33 — Trenching and Backfilling for utility trenches within the building
+envelope.
+2.   Section 31 50 00 — Excavation Support and Protection for delegated shoring design.
+3.   Section 03 30 00 — Cast-in-Place Concrete for placement of concrete against completed
+subgrade.
+1.2   REFERENCES
+A.   Referenced Standards. The following standards are incorporated by reference to the extent
+cited herein. The latest edition in effect at the date of Contract award shall govern.
+1.   ASTM D698 — Standard Test Methods for Laboratory Compaction Characteristics of
+Soil Using Standard Effort (Standard Proctor). Cited for historical borrow characterization
+only; not the acceptance basis for Package A structural fill.
+2.   ASTM D1557 — Standard Test Methods for Laboratory Compaction Characteristics of
+Soil Using Modified Effort (Modified Proctor). Governing laboratory reference for
+Package A structural fill.
+3.   ASTM D6938 — Standard Test Methods for In-Place Density and Water Content of Soil
+and Soil-Aggregate by Nuclear Methods (Shallow Depth). Governing field density test
+method.
+4.   ASTM D2216 — Standard Test Methods for Laboratory Determination of Water
+(Moisture) Content of Soil and Rock by Mass. Referee method for moisture content
+31 20 00 - Page 1 of 6
+Earth Moving
+--- PAGE 2 ---
+when the nuclear gauge reading is disputed.
+5.   ASTM D2937 — Standard Test Method for Density of Soil in Place by the Drive-Cylinder
+Method. Alternate field density method where permitted in writing by the Structural
+Engineer of Record.
+1.3   DEFINITIONS
+A.   Structural Fill: Imported or on-site engineered soil placed and compacted in controlled lifts
+beneath building foundations, mat foundations, pile caps, footings, or slabs-on-grade, and
+meeting the material, gradation, and compaction requirements of this Section.
+B.   Common Fill: Non-structural earth used only for site grading outside the building envelope.
+C.   Lift: A single layer of loose fill placed in preparation for compaction, not exceeding the
+maximum loose lift thickness specified in Part 3.
+D.   Test Location: A single field-density test point at which both dry density and moisture
+content are measured for compliance evaluation.
+E.   Placed Material: The specific soil material actually placed in the field at the test location,
+whose laboratory maximum dry density and optimum moisture content have been established
+by ASTM D1557 Method C laboratory testing prior to placement, as required by Article 2.1.
+1.4   QUALITY ASSURANCE
+A.   Testing Laboratory. Field and laboratory testing under this Section shall be performed by the
+Owner's independent construction materials testing laboratory (the “Laboratory”), contracted
+directly to the Owner. The Contractor shall coordinate access, sampling opportunity, and
+lift-by-lift notification with the Laboratory.
+B.   Personnel. Nuclear-gauge operators shall hold current radiation safety training and shall be
+documented as competent in ASTM D6938 direct-transmission procedures. Nuclear gauges
+shall be calibrated within the manufacturer's stated interval and standard-count checked at
+the start of each testing day.
+C.   Placed-Material Correspondence. The laboratory maximum dry density and optimum
+moisture content used as the acceptance denominators for any test location shall be those
+determined by ASTM D1557 Method C on the material actually placed at that location. Where
+the placed material differs materially from the previously characterized borrow, a new ASTM
+D1557 Method C test shall be performed on the new material before further fill placement is
+accepted.
+1.5   SUBMITTALS
+A.   Prior to structural fill placement, submit for review:
+1.   Source identification for each proposed borrow, including gradation (sieve analysis),
+Atterberg limits, and USCS classification.
+2.   Laboratory report of maximum dry density and optimum moisture content per ASTM
+D1557 Method C for each proposed source material.
+3.   Placement and compaction plan identifying lift thickness, compaction equipment, and
+passes.
+B.   During placement, submit daily:
+31 20 00 - Page 2 of 6
+Earth Moving
+--- PAGE 3 ---
+1.   Field density reports per ASTM D6938 identifying test location, lift number, elevation, dry
+density, moisture content, the ASTM D1557 Method C laboratory maximum dry density
+and optimum moisture content used as denominators, percent compaction, and moisture
+deviation from optimum.
+1.6   SEQUENCING
+A.   No structural fill shall be placed until the underlying subgrade has been proof-rolled in the
+presence of the Laboratory and accepted in writing by the Owner's Representative Engineer.
+B.   No fill placement shall proceed on any lift until the preceding lift has been tested and
+accepted per Article 3.4.
+PART 2    PRODUCTS
+2.1   STRUCTURAL FILL
+A.   Material. Well-graded granular fill classified SM or SW-SM, laboratory-tested per ASTM
+D1557 Method C (modified Proctor) prior to placement.
+B.   Gradation. Structural fill shall meet the following gradation, with no more than 12% passing
+the No. 200 sieve and a plasticity index not exceeding 6.
+C.   Deleterious Material. Structural fill shall be free of organic material, frozen soil, debris, and
+particles greater than 3 inches in largest dimension.
+D.   Laboratory Characterization. For each source and for each material change, the Laboratory
+shall determine the maximum dry density and optimum moisture content by ASTM D1557
+Method C prior to placement. The resulting laboratory values are the denominators against
+which the acceptance criteria of Article 3.4.B are evaluated.
+2.2   COMMON FILL
+A.   Common fill placed outside the building envelope shall be free of organic material, debris, and
+frozen soil, but is not subject to the acceptance criteria of Article 3.4.B.
+2.3   CAPILLARY BREAK / DRAINAGE COURSE
+A.   Clean, open-graded crushed stone, 3/4 in nominal, less than 2% passing the No. 200 sieve,
+placed as shown on the Drawings beneath slabs-on-grade.
+PART 3    EXECUTION
+3.1   EXAMINATION
+A.   Examine subgrade prior to fill placement. Do not proceed with fill placement over subgrade
+that is soft, yielding under proof roll, frozen, or otherwise unsuitable. Notify the Owner's
+Representative Engineer in writing of any unsuitable subgrade condition.
+3.2   SUBGRADE PREPARATION
+A.   Strip topsoil, organic material, and any existing uncontrolled fill from beneath the footprint of
+structural fill.
+B.   Proof-roll exposed subgrade with a loaded tandem-axle dump truck or equivalent equipment
+approved in writing by the Owner's Representative Engineer. The Laboratory shall be present
+31 20 00 - Page 3 of 6
+Earth Moving
+--- PAGE 4 ---
+to witness the proof roll.
+C.   Undercut and replace yielding areas with structural fill placed and compacted per this
+Section.
+3.3   PLACEMENT
+A.   Place structural fill in horizontal lifts not exceeding 12 inches loose thickness.
+B.   Moisture-condition each lift, by wetting or drying and mixing, so that the moisture content at
+the time of compaction is within the range specified in Article 3.4.B.
+C.   Compact each lift with equipment sized and operated to achieve the density and moisture
+requirements of Article 3.4.B throughout the full thickness of the lift.
+D.   Do not place fill on frozen subgrade or with frozen material. Do not place fill during
+precipitation that raises the placed material's moisture content above the upper limit of Article
+3.4.B.
+3.4   COMPACTION
+A.   Method Statement. The Contractor shall place structural fill in controlled lifts as specified in
+Article 3.3, moisture-conditioning each lift as necessary to bring the material within the
+moisture range required by Article 3.4.B before compaction. Compaction equipment
+(self-propelled vibratory smooth-drum rollers, pad-foot rollers, or plate compactors adjacent to
+structures) shall be operated in a pattern of overlapping passes such that every location
+within a lift receives no fewer than the number of passes established during a
+Contractor-conducted test strip witnessed by the Laboratory and the Owner's Representative
+Engineer. The test strip shall be executed at the start of production placement, using the
+placement source, moisture-conditioning method, lift thickness, and compaction equipment
+intended for production, and shall demonstrate that the criteria of Article 3.4.B are met before
+general production is authorized. Adjacent to walls, columns, and utilities, use hand-operated
+compaction equipment in lifts not exceeding 6 inches loose thickness. Do not operate heavy
+compaction equipment within 3 feet of walls prior to backfill balancing on both sides. Each lift
+shall be tested and accepted per Article 3.4.B before the next lift is placed.
+B.   Acceptance Criteria.
+Structural fill shall be placed and compacted to a dry density of not less than
+95% of the maximum dry density determined by ASTM D1557 Method C for the
+placed material, AND shall be placed at a moisture content within −1% to +2%
+of the optimum moisture content determined by the same test. Both criteria must
+be satisfied for each test location. Field density shall be measured per ASTM
+D6938 (nuclear gauge, direct-transmission mode) at a frequency of one test per
+5,000 sf per lift.
+C.   Failing Tests. Where either the density criterion or the moisture criterion of Article 3.4.B is
+not satisfied at any test location:
+1.   The affected area of the lift shall be reworked (scarified, moisture-conditioned, and
+recompacted, or removed and replaced) at the Contractor's expense.
+2.   Reworked areas shall be retested by the Laboratory. Both the density and moisture
+criteria of Article 3.4.B must be satisfied on the retest before the lift is accepted.
+31 20 00 - Page 4 of 6
+Earth Moving
+--- PAGE 5 ---
+3.   Isolated failing tests may not be averaged with adjacent passing tests to demonstrate
+compliance. Acceptance is evaluated at each test location independently.
+D.   Interpretation. No test location shall be accepted on the basis of density alone. No test
+location shall be accepted on the basis of moisture alone. Compliance requires that both the
+density criterion and the moisture criterion of Article 3.4.B be independently satisfied at that
+test location, as measured against the ASTM D1557 Method C laboratory maximum dry
+density and optimum moisture content of the material actually placed at that location.
+3.5   BACKFILL AGAINST FOUNDATION WALLS
+A.   Do not commence backfill against basement or foundation walls until the wall has attained its
+specified 28-day compressive strength, or until permanent lateral support (floor framing) is in
+place and grouted to the wall, whichever occurs first.
+B.   Place backfill on both sides of interior walls in balanced lifts not exceeding 12 inches loose
+thickness, differing by no more than one lift side-to-side.
+C.   Compact backfill to the same acceptance criteria as Article 3.4.B where the backfill supports
+structure or slabs; elsewhere, to 90% of ASTM D1557 Method C maximum dry density.
+3.6   SETTLEMENT TOLERANCE
+A.   Total and Differential Settlement. Total settlement 1.0 in maximum; differential settlement
+0.5 in maximum over 30 ft.
+B.   Application. The tolerances of Paragraph A apply to the completed foundation system as
+constructed on the accepted subgrade and structural fill delivered under this Section. Where
+predicted or monitored settlements exceed the tolerances of Paragraph A, the Structural
+Engineer of Record shall be notified in writing and no additional load shall be applied until a
+written disposition is issued.
+C.   Monitoring. Where settlement monitoring points are shown on the Drawings, readings shall
+be taken and transmitted to the Owner's Representative Engineer at the frequency indicated.
+Cumulative settlement approaching either tolerance of Paragraph A shall be reported
+immediately.
+3.7   FIELD QUALITY CONTROL
+A.   Testing frequency for structural fill:
+1.   In-place density and moisture: one ASTM D6938 test per 5,000 sf per lift, as required by
+Article 3.4.B, and not fewer than three tests per lift regardless of lift area.
+2.   Laboratory maximum dry density and optimum moisture content: one ASTM D1557
+Method C determination per source, and one additional determination for each material
+change identified by visual classification or gradation.
+B.   Reporting. The Laboratory shall issue field density reports within 24 hours of testing. Each
+report shall identify, for each test location, the ASTM D1557 Method C laboratory maximum
+dry density and optimum moisture content used as the denominators, the measured dry
+density, the measured moisture content, the percent compaction, the moisture deviation from
+optimum, and the disposition (accept or reject) against Article 3.4.B.
+C.   Non-Conforming Work. Any lift not meeting Article 3.4.B, or any lift for which the ASTM
+D1557 Method C denominators used in reporting do not correspond to the material actually
+placed, shall be reworked as required by Article 3.4.C before any additional lift is placed.
+31 20 00 - Page 5 of 6
+Earth Moving
+--- PAGE 6 ---
+3.8   PROTECTION
+A.   Protect accepted subgrade and completed structural fill from disturbance, softening by
+precipitation, freezing, and construction traffic until covered by permanent construction.
+Rework and retest, at the Contractor's expense, any area disturbed or softened prior to
+permanent cover.
+END OF SECTION 31 20 00
+Issued by: Calloway Braddock Structural Engineers, LLC
+Author: Gregory Nash, PE — OH PE #E-63421
+Rev.3 — 03/06/2026
+Revision History
+Rev Date Description
+0 04/28/2025 Initial issue for construction, Package A
+1 07/29/2025 Editorial revisions; Article 1.5 submittals expanded
+2 11/14/2025 Article 3.4 restructured; test-strip requirement added
+3 03/06/2026 Article 3.4.B acceptance criteria clarified; Article 3.6 settlement tolerances restated;
+Article 1.2 references updated
+31 20 00 - Page 6 of 6
+Earth Moving

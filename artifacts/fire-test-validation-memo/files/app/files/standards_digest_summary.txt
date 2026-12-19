@@ -1,0 +1,194 @@
+--- Page 1 ---
+THE CFD ME  |  Tucson, Arizona  |  External Standards Digest  |  rev 1  |  Effective 09/01/2025
+Firm-internal restatement of paid external standards; no proprietary text reproduced
+CFDME-FS-DIG-2025-01  |  Firm-internal  |  Not for redistribution Page 1
+External Standards Digest
+The CFD Mechanical Engineer, LLC    Tucson, Arizona    Revision 1
+Author: Marguerite Falk, PE (AZ PE #42798), Technical Director
+Document number: CFDME-FS-DIG-2025-01
+Effective: 09/01/2025
+Supersedes: none (first issue)
+Purpose
+The firm holds current single-user licenses to the standards summarized below. This digest restates in the firm’s
+own words only the provisions the firm’s procedures rely on, with a citation back to the source clause. For any
+determination outside the summarized clauses, consult the source document. This digest may not be redistributed.
+The intent is to give firm engineers a quick, unambiguous reference to the specific clauses called out in our
+procedures 
+without asking anyone to pull the full external standard for a routine check. Where a clause is quoted at all, it is
+paraphrased; no line of protected text is reproduced verbatim. Anyone needing the full text — for interpretation,
+for a determination outside the summarized clauses, or for any client-facing citation — must consult the licensed
+copy on the shared drive (see Section 5).
+1.  ASTM E119 — Standard Test Method for Fire Tests of Building Construction and
+Materials
+Scope in firm use.
+ASTM E119 is the fire-endurance test method the firm’s assembly-rating work is anchored to. It is a laboratory
+test on a representative wall (or floor, roof, etc.) assembly exposed on one face to a controlled furnace fire that
+tracks the ASTM E119 standard building time-temperature curve.
+Standard fire exposure.
+The furnace follows the standard time-temperature curve: temperature rises rapidly in the first ten minutes and
+then continues on a defined logarithmic path (approximately 538 °C / 1000 °F at 5 minutes, 704 °C / 1300 °F at
+10 minutes, 843 °C / 1550 °F at 30 minutes, 927 °C / 1700 °F at 1 hour, and so on). The curve is a comparative
+fire exposure, not a representation of any specific real fire.
+Thermal-transmission criteria on the unexposed face.
+Two thermal-transmission criteria on the unexposed face of the assembly are monitored, both measured relative
+to the initial unexposed-face temperature at the start of the test:
+(1) Average unexposed-face temperature rise: 139 °C / 250 °F, measured as the arithmetic mean of nine
+thermocouples distributed on the unexposed face in accordance with the standard’s thermocouple placement
+pattern.
+(2) Single-point unexposed-face temperature rise: 181 °C / 325 °F, measured at any single thermocouple
+on the unexposed face.
+Governing endurance.
+(Modeling Standards, Verification Standard, Validation Procedure, Units SOP),
+--- Page 2 ---
+THE CFD ME  |  Tucson, Arizona  |  External Standards Digest  |  rev 1  |  Effective 09/01/2025
+Firm-internal restatement of paid external standards; no proprietary text reproduced
+CFDME-FS-DIG-2025-01  |  Firm-internal  |  Not for redistribution Page 2
+The reported endurance for the thermal-transmission criterion is the elapsed time at which the earlier of the two
+criteria is reached. If the single-point criterion is reached before the average criterion, the single-point endurance
+governs; if the average criterion is reached first, the average governs. The reported endurance is not the later of
+the two, and is not any interpolation or average of the two.
+Practical note on cavity assemblies with metal ties.
+For a double-wythe cavity assembly with continuous metal ties (galvanized truss-type ties are typical), the tie
+forms a metallic thermal bridge between the exposed and unexposed leaves. In practice this frequently drives a
+single thermocouple sitting directly over a tie to reach the 181 °C single-point criterion before the average of the
+nine thermocouples reaches 139 °C. Engineers should expect the single-point criterion to govern in assemblies of
+that construction and should not treat that outcome as anomalous.
+Cite.
+temperature criteria).
+What E119 is not.
+E119 is an assembly rating test conducted under a comparative standard fire exposure. It is not a wildfire
+exposure. It is not a natural fire, a compartment fire, a facade fire, or a wildland-urban interface fire exposure. See
+Section 4.
+2.  ASME V&V 20 — Standard for Verification and Validation in Computational Fluid
+Dynamics and Heat Transfer
+Scope in firm use.
+ASME V&V 20 is the framework governing how the firm reports validation of a CFD model against
+experimental data. It is the basis of the firm’s 
+The validation comparison.
+Validation is reported as the model error
+E  =  S − D
+where S is the simulation prediction (the model’s value for the validation quantity of interest, produced by the
+case as run), and D is the corresponding experimental data value (produced by a certified third-party test report;
+ E is a signed number; it is not squared, not absolute-valued, and not otherwise normalized at this
+step.
+The validation uncertainty.
+The model error E is reported together with its validation uncertainty u_val. u_val is built as the
+root-sum-square of the numerical uncertainty component, the input uncertainty component, and the
+experimental uncertainty component:
+u_val  =  √( u_num² + u_in² + u_D² )
+where u_num is the numerical uncertainty (discretization, iterative, and round-off contributions from the
+simulation), u_in is the input uncertainty (uncertainty in boundary conditions, material properties, and other
+inputs propagated through the model), and u_D is the experimental uncertainty (uncertainty of the measured data
+value D as reported by the testing laboratory).
+Reporting.
+Validation QA Procedure.
+see §S6).
+ ASTM E119 §7 (furnace control, thermocouple placement) and §8 (unexposed-face
+--- Page 3 ---
+THE CFD ME  |  Tucson, Arizona  |  External Standards Digest  |  rev 1  |  Effective 09/01/2025
+Firm-internal restatement of paid external standards; no proprietary text reproduced
+CFDME-FS-DIG-2025-01  |  Firm-internal  |  Not for redistribution Page 3
+Validation is reported as the pair E ± u_val, together with the comparison against the firm’s acceptance criterion.
+The reported form is never a bare “yes / no,” “pass / fail,” “validated / not validated,” or “within tolerance.” An
+engineer who cannot write down the three uncertainty components has not yet completed the validation and must
+not report a validation outcome.
+Comparison against acceptance criterion.
+The firm’s acceptance criterion is stated as a numerical bound on |E|  for the current criterion,
+expressed as a percentage of D). The report states E, states u_val, states the criterion, and states the outcome of
+the comparison, in that order. If |E| is larger than both the criterion and u_val, the discrepancy is a resolved model
+error rather than measurement scatter, and that fact must be stated.
+Cite.
+3.  ASCE 7-22 — Minimum Design Loads and Associated Criteria for Buildings and
+Other Structures
+Scope in firm use.
+ASCE 7-22 governs the firm’s structural wind-load extraction work, including the Section 3.2 windward-wall
+pressure deliverables on projects that carry a separate structural wind case alongside a CFD scope.
+Velocity pressure.
+The velocity pressure at height z is computed as
+q_z  =  0.00256 · K_z · K_zt · K_e · V²
+with V in miles per hour and q_z in pounds per square foot (psf). The factors are:
+K_z — velocity pressure exposure coefficient, tabulated in ASCE 7-22 Table 26.10 as a function of height z
+above ground and Exposure Category (B, C, or D). For sites of the firm’s typical Sonoran Desert exposure
+(open terrain with scattered obstructions), Exposure C is applicable.
+K_zt — topographic factor from ASCE 7-22 §26.8. K_zt = 1.0 for essentially flat terrain (no isolated hill,
+ridge, or escarpment meeting the geometric thresholds of §26.8.1).
+K_e — ground elevation factor from ASCE 7-22 §26.9. ASCE 7-22 permits K_e = 1.0 to be used
+conservatively at all ground elevations; the tabulated value below unity may alternatively be used. Using
+K_e = 1.0 is conservative (higher q_z) at elevated sites.
+Note on K_d and where it is applied.
+In ASCE 7-22, the wind directionality factor K_d is applied in the design pressure equation, not in the velocity
+pressure equation. Do not multiply K_d into q_z. This is a change in equation form from earlier ASCE 7 revisions
+that some engineers may remember; check that any spreadsheet, template, or reference calculation reflects the
+7-22 placement.
+Windward wall design pressure.
+The design pressure on the windward wall is
+p_w  =  q_z · G · C_p · K_d
+where:
+G — gust-effect factor from ASCE 7-22 §26.11. G = 0.85 is the default value for rigid buildings.
+(see §S5
+ ASME V&V 20 §1 (validation framework, definitions of S, D, E) and §5 (uncertainty estimation and combination).
+--- Page 4 ---
+THE CFD ME  |  Tucson, Arizona  |  External Standards Digest  |  rev 1  |  Effective 09/01/2025
+Firm-internal restatement of paid external standards; no proprietary text reproduced
+CFDME-FS-DIG-2025-01  |  Firm-internal  |  Not for redistribution
+Page 4
+C_p — windward wall external pressure coefficient from ASCE 7-22 Figure 27.3-1. C_p = +0.8 for the
+windward wall (all L/B), by convention with the wind blowing onto the surface.
+K_d — wind directionality factor from ASCE 7-22 Table 26.6-1. K_d = 0.85 for main wind-force resisting
+systems on buildings.
+Cite. ASCE 7-22 §26.10 (velocity pressure calculation), §27.3 (external pressure coefficients for buildings, MWFRS
+Directional Procedure), and §26.6 (wind directionality factor, Table 26.6-1).
+4.  ASTM E119 vs WUI — Interpretive Note
+ E119 endurance is a comparative assembly rating under standard fire exposure. It is not a
+prediction of wildfire survival time. A validation against E119 data validates a model against
+E119, not against a wildfire performance claim.
+The distinction matters in practice because the same physical wall assembly may carry both an E119 endurance
+number (in minutes to the governing thermal-transmission criterion) and a separate CFD-derived wildfire
+exposure result (peak unexposed-face temperature under a Sonoran buffelgrass fire matrix, say). The two are
+answers to two different questions and may not be interchanged.
+Specifically:
+ An E119 furnace fire follows the standard time-temperature curve. A wildfire, wildland-urban interface, or
+facade fire does not. Their radiative fluxes on the exposed face, their gas temperatures, their duration, and
+their variability in time are all different.
+An E119 test rates the assembly against a defined standard fire; the resulting endurance number is
+comparable across assemblies tested against the same standard. It is not portable to any specific real-world
+fire.
+A validation of a CFD model against E119 data establishes that the model reproduces the assembly’s
+behaviour under the standard E119 exposure, within the reported E ± u_val. It says nothing about the model’s
+accuracy under a wildfire boundary condition, which is a different physical regime.
+Statements of the form “the assembly survives a wildfire for X minutes” or “the model is validated for wildfire
+performance” are not supported by an E119 comparison alone and must not appear in a firm deliverable on the
+basis of an E119 validation. If the firm wishes to make a wildfire-performance claim, it must be validated against
+wildfire-relevant test data under the same framework in Section 2.
+5.  License and Distribution Note
+Licenses held.
+The firm holds current single-user licenses to ASTM E119, ASME V&V 20, and ASCE 7-22. Licenses are held
+under the firm’s name (The CFD Mechanical Engineer, LLC) and renewed on an annual cycle by the Technical
+Director.
+Source documents.
+The licensed source PDFs are maintained on the firm’s shared drive at:
+ Firm/Standards/_External/
+Every engineer with need-to-access has read access to that directory. The license terms attached to each standard
+prohibit further redistribution of the source document; do not copy the source PDF into a project folder, do not
+email it to a client or subcontractor, and do not upload it to any external service.
+
+--- Page 5 ---
+THE CFD ME  |  Tucson, Arizona  |  External Standards Digest  |  rev 1  |  Effective 09/01/2025
+Firm-internal restatement of paid external standards; no proprietary text reproduced
+CFDME-FS-DIG-2025-01  |  Firm-internal  |  Not for redistribution
+Page 5
+Digest scope.
+This digest paraphrases only the specific provisions the firm’s procedures cite. It is not a substitute for the full
+external standard. Any determination that turns on a provision outside the clauses summarized here must be made
+against the licensed source document on the shared drive.
+Distribution of this digest.
+This digest is firm-internal. It may not be redistributed to clients, subcontractors, or any external party. Where a
+client-facing deliverable needs to state that the firm’s procedure follows one of these standards, cite the standard
+by number and clause; do not attach or quote from this digest.
+Issued by:
+_______________________________________
+Marguerite Falk, PE
+Technical Director, The CFD ME
+Arizona Professional Engineer   #42798
+Issued 09/01/2025   |   rev 1
+

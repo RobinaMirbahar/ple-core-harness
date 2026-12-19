@@ -1,0 +1,70 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2312                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2312 OPENFOAM=2312 version=2312
+Arch   : "LSB;label=32;scalar=64"
+Exec   : fireFoam -parallel
+Date   : Oct 09 2025
+Time   : 10:35:00
+Host   : mulshi-node-14.borrego.thecfdme.internal
+PID    : 47812
+JobID  : 41304 (borrego / SLURM)
+I/O    : uncollated
+Case   : /scratch/borrego/mulshi/CFDME-2025-041_Ocotillo_WUI/Case
+nProcs : 64
+Slaves :
+64
+(
+mulshi-node-14.borrego.thecfdme.internal.47813
+mulshi-node-14.borrego.thecfdme.internal.47814
+mulshi-node-14.borrego.thecfdme.internal.47815
+mulshi-node-15.borrego.thecfdme.internal.24101
+mulshi-node-15.borrego.thecfdme.internal.24102
+...
+)
+Pstream initialized with:
+    floatTransfer      : 0
+    nProcsSimpleSum    : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20
+...
+ak on T,
+//                  ~2.4 m/s on Uz. Residual controls loosened twice: Ux
+//                  from 1e-5 to 1e-4 at iter 500, p from 1e-6 to 1e-5 at
+//                  iter 700, and the field-averaged residuals still do
+//                  not settle inside the loosened tolerance.
+//
+// Interpretation:
+//   This is convergence stalling. The coupled U-p-h-density loop appears
+//   to be trapped in a limit cycle driven by the buoyancy-density feedback
+//   in the plume core, and is not converging to a steady fixed point.
+//
+// Recommendation:
+//   1. Reduce U under-relaxation further (0.3 -> 0.2) and retry.
+//   2. Alternately tighten pressure absolute tolerance to 1e-8 with more
+//      GAMG smoother sweeps; the plateau may be numerical noise from the
+//      pressure solve rather than a physical mode.
+//   3. If neither route breaks the plateau, loosen the outer residual
+//      controls one more step (Ux to 1e-3, p to 1e-4) and accept the
+//      cycle-averaged field as the initial condition for downstream work.
+//
+// monitors continue to oscillate -- consider longer averaging window
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+SLURM Job 41304 exit summary
+    Nodes           : mulshi-node-14, mulshi-node-15, mulshi-node-16, mulshi-node-17
+    Cores           : 64
+    Wall clock      : 6h 41m 00s
+    User CPU-hours  : 424.3
+    Peak RSS/rank   : 3.14 GiB
+    Cluster         : borrego
+    Exit code       : 0 (endTime reached)
+
+End
+

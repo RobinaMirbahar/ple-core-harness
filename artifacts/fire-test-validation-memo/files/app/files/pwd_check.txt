@@ -1,0 +1,4 @@
+Current working dir: /app/files
+Exists /app: True
+Exists /app/files: True
+/app contents: ['files']

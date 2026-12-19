@@ -1,0 +1,44 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2312                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2312 OPENFOAM=2312 version=2312
+Arch   : "LSB;label=32;scalar=64"
+Exec   : fireFoam -parallel
+Date   : Oct 09 2025
+Time   : 10:35:00
+Host   : mulshi-node-14.borrego.thecfdme.internal
+PID    : 47812
+JobID  : 41304 (borrego / SLURM)
+I/O    : uncollated
+Case   : /scratch/borrego/mulshi/CFDME-2025-041_Ocotillo_WUI/Case
+nProcs : 64
+Slaves :
+64
+(
+mulshi-node-14.borrego.thecfdme.internal.47813
+mulshi-node-14.borrego.thecfdme.internal.47814
+mulshi-node-14.borrego.thecfdme.internal.47815
+mulshi-node-15.borrego.thecfdme.internal.24101
+mulshi-node-15.borrego.thecfdme.internal.24102
+...
+)
+Pstream initialized with:
+    floatTransfer      : 0
+    nProcsSimpleSum    : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// Operator note (S. Bhatia, Mulshi Simulation Labs, sbhatia@mulshisim.in):
+// Third attempt at a steady solve for the desert-fire scoping model.
+// Attempts 1 and 2 blew up during the first hundred iterations; residual
+// under-relaxation dropped to U 0.3, p 0.2, h 0.5, k/epsilon 0.4.
+// Solver invoked in outer SIMPLE loop with pimple.nOuterCor
+...

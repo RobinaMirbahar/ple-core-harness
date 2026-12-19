@@ -77,7 +77,7 @@ RESULT_CHARS = 20_000
 MAX_FIX_ROUNDS = 2
 MAX_TURNS_BY_PHASE = {
     "plan": 8,
-    "execute": 60,
+    "execute": 100,
     "verify": 12,
     "fix": 20,
 }

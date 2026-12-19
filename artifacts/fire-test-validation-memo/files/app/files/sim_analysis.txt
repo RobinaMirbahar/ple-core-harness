@@ -1,0 +1,16 @@
+T_init = 21.0 degC
+T_avg_limit = 160.0 degC
+T_single_limit = 202.0 degC
+
+Single-point criterion:
+  Crossed between t = 130 min (T = 200.5 degC) and t = 131 min (T = 202.1 degC)
+  Exact linear crossing time = 130.937500 min
+  Nearest minute = 131 min
+  Sample that trips it = 131 min
+
+Average unexposed-face criterion:
+  Crossed between t = 176 min (T = 159.9 degC) and t = 177 min (T = 160.9 degC)
+  Exact linear crossing time = 176.100000 min
+  Nearest minute = 176 min
+  Sample that trips it = 177 min
+

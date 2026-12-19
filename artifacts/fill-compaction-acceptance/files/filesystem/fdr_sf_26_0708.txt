@@ -1,0 +1,86 @@
+PDF: Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf, Pages: 2
+--- PAGE 1 ---
+Vantree Materials Testing, LLC  ·  3210 Refugee Road, Columbus, OH 43232  ·  (614) 555-0217  ·  vantreetesting.com
+Report No. SF-26-0708Page 1 of 2
+VANTREE MATERIALS TESTING, LLCIndependent Construction Materials Testing Laboratory
+3210 Refugee Road, Columbus, OH 43232
+(614) 555-0217 · vantreetesting.com
+Report No. SF-26-0708
+Date Tested: 07/08/2026
+Date Issued: 07/09/2026
+FIELD DENSITY TEST REPORT
+In-Place Density and Moisture — Compacted Fill (ASTM D6938)
+Project Birchwood Village Expansion — Package A
+Client Thornbury State University — Office of Capital Programs
+Contractor Rowan Bay Constructors, Inc.
+Site 1802 Larchwood Avenue, Columbus, OH 43210
+Area of Work Block A slab-on-grade fill
+Weather Clear, 84 °F
+Field Technician J. Rennick
+Arrival / Departure 07:15 / 11:30
+1. Scope of Observation
+In-place dry density and moisture content testing of engineered fill placed in the Block A slab-on-grade area. Fill was placed by the
+Contractor in approximate 8-inch loose lifts and compacted with a smooth-drum vibratory roller with pneumatic follow-pass. Four (4)
+tests were performed at the elevations and locations tabulated below. Tests were performed at randomly-selected locations within
+the lift under test at the time of the Contractor's request for verification.
+Testing was performed in accordance with ASTM D6938 — Standard Test Methods for In-Place Density and Water Content of Soil
+and Soil-Aggregate by Nuclear Methods (Shallow Depth) — direct transmission mode.
+2. Equipment
+Gauge Troxler Model 3440 Surface Moisture-Density Gauge
+Serial No. 34-047162
+Calibration Date 02/06/2026 (annual factory calibration, on file)
+Standard Count (Density) 2,478
+Standard Count (Moisture) 738
+Probe Depth 6 in
+Count Time 60 seconds per test
+Gauge standardization was performed at the site on 07/08/2026 prior to the first test; results were within manufacturer tolerance of
+the recorded standard counts. Gauge calibration data is on file at the Laboratory and available upon request.
+3. Reference Proctor
+Percent compaction is reported relative to the following laboratory maximum dry density and optimum moisture content:
+Reference Method ASTM D698 Method A (standard Proctor)
+Maximum Dry Density,
+γd,max
+118.6 pcf
+Optimum Moisture
+Content, wopt
+12.1%
+Curve of Record Vantree Report VMT-2024-0403-P1B (dated 04/03/2024)
+4. Specification Requirement
+Per Contract Documents, minimum in-place dry density of the compacted fill shall be not less than 95 percent of the maximum dry
+density determined by the reference Proctor.
+5. Tabulation of Field Density Test Results (ASTM D6938)
+Test ID Elevation (ft) Test Location Lift Dry Density (pcf) Moisture (%) % Compaction Density Pass/Fail
+FD-14 748.6 Block A, Grid B-3, slab-on-grade subgrade Lift 6 124.8 6.1 105.2 PASS
+--- PAGE 2 ---
+Vantree Materials Testing, LLC  ·  3210 Refugee Road, Columbus, OH 43232  ·  (614) 555-0217  ·  vantreetesting.com
+Report No. SF-26-0708Page 2 of 2
+Test ID Elevation (ft) Test Location Lift Dry Density (pcf) Moisture (%) % Compaction Density Pass/Fail
+FD-15 748.6 Block A, Grid D-5, slab-on-grade subgrade Lift 6 123.5 9.8 104.1 PASS
+FD-16 748.6 Block A, Grid F-4, slab-on-grade subgrade Lift 6 122.9 10.4 103.6 PASS
+FD-17 748.6 Block A, Grid G-2, slab-on-grade subgrade Lift 6 126.1 5.8 106.3 PASS
+Notes to tabulation:
+ Dry density and moisture content determined by nuclear gauge, direct transmission at 6-in probe depth.
+ Percent compaction = (in-place dry density ÷ reference maximum dry density) × 100.
+6. Disposition
+All tests exceed the specified 95 percent of maximum dry density; PASS.
+The fill placement observed and tested this date is accepted for density in the area described. Results apply only to the specific test
+locations, lift, and date indicated. The Contractor was advised of the results in the field.
+7. Certification
+Testing was performed by Vantree Materials Testing, LLC personnel under the direct supervision of the undersigned professional
+engineer. All apparatus was within current calibration on the date of test.
+Prepared by J. Rennick, Field Technician
+Reviewed by K. Halbrenn, Laboratory Manager
+Sealed by Talia Brennard, PE
+Date 07/09/2026
+Signature:
+Talia Brennard, PE
+Vantree Materials Testing, LLC
+Ohio Professional Engineer
+STATE OF OHIO
+TALIA BRENNARD
+P.E.
+REGISTERED
+PROFESSIONAL ENGINEER
+Distribution: Owner (Thornbury State University — Office of Capital Programs); Owner's Representative (Thelbridge Project Management
+Services); Contractor (Rowan Bay Constructors, Inc.); Laboratory file 26-0708-A.
+End of Report SF-26-0708

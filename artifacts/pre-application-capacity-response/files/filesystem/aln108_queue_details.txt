@@ -1,0 +1,26 @@
+*** Queue/2025-07-14_Active_Queue_Report.xlsx ***
+Sheet [Totals] Header: ['Alleniom Utilities — DER Interconnection Program', None, None]
+Sheet [Active Queue] Header: ['Project ID', 'Customer', 'Site', 'Capacity', 'Feeder', 'Queue Date', 'Status']
+  Row 46: ('PXA-2023-0894', 'Ravenford Data Services', 'Ravenford Campus Rooftop PV', '1.1 MW', 'ALN-108', datetime.datetime(2023, 11, 20, 0, 0), 'ISA executed')
+  Row 102: ('PXA-2024-0091', 'Fenwyn Industries Corp', 'Fenwyn Facility 3 Array', '690 kW', 'ALN-108', datetime.datetime(2024, 4, 3, 0, 0), 'construction')
+  Row 175: ('PXA-2024-0231', 'Grantwyck Solar LLC', 'Grantwyck ALN-108 Field Solar', '1.2 MW', 'ALN-108', datetime.datetime(2024, 9, 18, 0, 0), 'system impact study')
+  Row 204: ('PXA-2024-0290', 'Ravenford Community Solar', 'Ravenford Solar Site 2', '2.6 MW', 'ALN-184', datetime.datetime(2024, 9, 21, 0, 0), 'system impact study')
+  Row 342: ('PXA-2025-0044', 'Cindermere Renewables LLC', 'Cindermere Feeder Site A', '1.0 MW', 'ALN-108', datetime.datetime(2025, 2, 6, 0, 0), 'technical screening')
+Sheet [Notes] Header: ['Notes']
+*** Queue/2025-07-14_On_Hold_Queue_Report.xlsx ***
+Sheet [Summary] Header: ['Alleniom Utilities — DER Interconnection Program', None, None]
+Sheet [Holds] Header: ['Project ID', 'Customer', 'Site', 'Capacity (kW)', 'Hold Reason', 'Hold Start Date']
+Sheet [Notes] Header: ['Notes']
+*** Screening/Existing_DER_Register_Extract.xlsx ***
+Sheet [Register] Header: ['Existing-DER Register Extract', None, None, None, None, None]
+Sheet [Notes] Header: ['Notes', None]
+*** Queue/Withdrawal_Notice_Log.xlsx ***
+Sheet [Withdrawal Notice Log] Header: ['Withdrawal Notice Log', None, None, None, None, None, None, None]
+*** Screening/Abnormality_Hold_List.xlsx ***
+Sheet [Abnormality Hold List] Header: ['Abnormality Hold List — Technical Screening', None, None, None]
+*** Screening/Standards_Conflict_Hold_List.xlsx ***
+Sheet [Hold List] Header: ['Standards Conflict Hold List', None, None, None, None, None, None, None]
+Sheet [Notes] Header: ['Notes', None]
+*** Studies/SIS_Backlog_Status_2025-07.xlsx ***
+Sheet [SIS Backlog] Header: ['System Impact Study Backlog — Status Report', None, None, None, None, None, None, None, None, None, None, None]
+  Row 50: ('SIS-2025-035', 'PXA-2024-0290', 'Ravenford Community Solar', '2.6 MW', 'ALN-184', 'SIS — medium', 'Kaisha Odell', '06/16/2025', '09/15/2025', 28)

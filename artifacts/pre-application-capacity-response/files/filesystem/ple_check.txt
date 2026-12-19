@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import ple_core; print(ple_core.__file__)
+    ^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'ple_core'

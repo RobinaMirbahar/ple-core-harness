@@ -1,0 +1,82 @@
+Length of spec: 14832
+pile caps, footings, and slabs-on-grade within the Package A limits of work.
+2.   Placement, moisture-conditioning, and compaction of engineered structural fill under
+building foundations and slabs-on-grade.
+1.   ASTM D698 — Standard Test Methods for Laboratory Compaction Characteristics of
+Soil Using Standard Effort (Standard Proctor). Cited for historical borrow characterization
+2.   ASTM D1557 — Standard Test Methods for Laboratory Compaction Characteristics of
+Soil Using Modified Effort (Modified Proctor). Governing laboratory reference for
+(Moisture) Content of Soil and Rock by Mass. Referee method for moisture content
+A.   Structural Fill: Imported or on-site engineered soil placed and compacted in controlled lifts
+beneath building foundations, mat foundations, pile caps, footings, or slabs-on-grade, and
+meeting the material, gradation, and compaction requirements of this Section.
+C.   Lift: A single layer of loose fill placed in preparation for compaction, not exceeding the
+maximum loose lift thickness specified in Part 3.
+D.   Test Location: A single field-density test point at which both dry density and moisture
+whose laboratory maximum dry density and optimum moisture content have been established
+by ASTM D1557 Method C laboratory testing prior to placement, as required by Article 2.1.
+lift-by-lift notification with the Laboratory.
+moisture content used as the acceptance denominators for any test location shall be those
+determined by ASTM D1557 Method C on the material actually placed at that location. Where
+D1557 Method C test shall be performed on the new material before further fill placement is
+2.   Laboratory report of maximum dry density and optimum moisture content per ASTM
+D1557 Method C for each proposed source material.
+3.   Placement and compaction plan identifying lift thickness, compaction equipment, and
+1.   Field density reports per ASTM D6938 identifying test location, lift number, elevation, dry
+density, moisture content, the ASTM D1557 Method C laboratory maximum dry density
+and optimum moisture content used as denominators, percent compaction, and moisture
+B.   No fill placement shall proceed on any lift until the preceding lift has been tested and
+accepted per Article 3.4.
+D1557 Method C (modified Proctor) prior to placement.
+shall determine the maximum dry density and optimum moisture content by ASTM D1557
+which the acceptance criteria of Article 3.4.B are evaluated.
+frozen soil, but is not subject to the acceptance criteria of Article 3.4.B.
+placed as shown on the Drawings beneath slabs-on-grade.
+A.   Place structural fill in horizontal lifts not exceeding 12 inches loose thickness.
+B.   Moisture-condition each lift, by wetting or drying and mixing, so that the moisture content at
+the time of compaction is within the range specified in Article 3.4.B.
+C.   Compact each lift with equipment sized and operated to achieve the density and moisture
+requirements of Article 3.4.B throughout the full thickness of the lift.
+precipitation that raises the placed material's moisture content above the upper limit of Article
+3.4.B.
+3.4   COMPACTION
+A.   Method Statement. The Contractor shall place structural fill in controlled lifts as specified in
+Article 3.3, moisture-conditioning each lift as necessary to bring the material within the
+moisture range required by Article 3.4.B before compaction. Compaction equipment
+within a lift receives no fewer than the number of passes established during a
+placement source, moisture-conditioning method, lift thickness, and compaction equipment
+intended for production, and shall demonstrate that the criteria of Article 3.4.B are met before
+compaction equipment in lifts not exceeding 6 inches loose thickness. Do not operate heavy
+compaction equipment within 3 feet of walls prior to backfill balancing on both sides. Each lift
+shall be tested and accepted per Article 3.4.B before the next lift is placed.
+95% of the maximum dry density determined by ASTM D1557 Method C for the
+placed material, AND shall be placed at a moisture content within −1% to +2%
+of the optimum moisture content determined by the same test. Both criteria must
+D6938 (nuclear gauge, direct-transmission mode) at a frequency of one test per
+5,000 sf per lift.
+C.   Failing Tests. Where either the density criterion or the moisture criterion of Article 3.4.B is
+1.   The affected area of the lift shall be reworked (scarified, moisture-conditioned, and
+2.   Reworked areas shall be retested by the Laboratory. Both the density and moisture
+criteria of Article 3.4.B must be satisfied on the retest before the lift is accepted.
+location shall be accepted on the basis of moisture alone. Compliance requires that both the
+density criterion and the moisture criterion of Article 3.4.B be independently satisfied at that
+test location, as measured against the ASTM D1557 Method C laboratory maximum dry
+density and optimum moisture content of the material actually placed at that location.
+B.   Place backfill on both sides of interior walls in balanced lifts not exceeding 12 inches loose
+thickness, differing by no more than one lift side-to-side.
+C.   Compact backfill to the same acceptance criteria as Article 3.4.B where the backfill supports
+structure or slabs; elsewhere, to 90% of ASTM D1557 Method C maximum dry density.
+be taken and transmitted to the Owner's Representative Engineer at the frequency indicated.
+A.   Testing frequency for structural fill:
+1.   In-place density and moisture: one ASTM D6938 test per 5,000 sf per lift, as required by
+Article 3.4.B, and not fewer than three tests per lift regardless of lift area.
+2.   Laboratory maximum dry density and optimum moisture content: one ASTM D1557
+report shall identify, for each test location, the ASTM D1557 Method C laboratory maximum
+dry density and optimum moisture content used as the denominators, the measured dry
+density, the measured moisture content, the percent compaction, the moisture deviation from
+optimum, and the disposition (accept or reject) against Article 3.4.B.
+C.   Non-Conforming Work. Any lift not meeting Article 3.4.B, or any lift for which the ASTM
+D1557 Method C denominators used in reporting do not correspond to the material actually
+placed, shall be reworked as required by Article 3.4.C before any additional lift is placed.
+2 11/14/2025 Article 3.4 restructured; test-strip requirement added
+3 03/06/2026 Article 3.4.B acceptance criteria clarified; Article 3.6 settlement tolerances restated;

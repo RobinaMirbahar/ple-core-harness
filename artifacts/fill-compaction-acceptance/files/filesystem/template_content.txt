@@ -1,0 +1,27 @@
+P: THELBRIDGE PROJECT MANAGEMENT SERVICES
+P: 500 South High Street, Suite 720, Columbus, OH 43215  |  (614) 555-0125  |  thelbridgepm.com
+P: MATERIALS ACCEPTANCE RECORD
+P: To:	
+P: From:
+P: Date:
+P: Subject:
+P: 1.  PURPOSE
+P: State the verification register item this record closes and what is being determined.
+P: 
+P: 2.  DOCUMENTS REVIEWED
+P: List each document relied on by title and date.
+P: 
+P: 3.  BASIS OF REVIEW
+P: Cite the governing specification articles by number and state the basis of acceptance applied.
+P: 
+P: 4.  FINDINGS
+P: Number each finding. Each finding cites the document and page it rests on.
+P: 
+P: 5.  CONCLUSION AND RECOMMENDATION
+P: State the determination using ACCEPTED or REJECTED and the action required.
+P: 
+P: 
+P: Name
+P: Title
+P: Thelbridge Project Management Services - Owner's Representative
+P: Date

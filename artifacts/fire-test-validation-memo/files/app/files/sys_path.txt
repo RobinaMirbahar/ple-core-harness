@@ -1,0 +1,5 @@
+
+/usr/local/lib/python311.zip
+/usr/local/lib/python3.11
+/usr/local/lib/python3.11/lib-dynload
+/usr/local/lib/python3.11/site-packages

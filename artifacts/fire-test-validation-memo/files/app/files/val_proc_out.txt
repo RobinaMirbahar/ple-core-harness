@@ -1,0 +1,188 @@
+--- Page 1 ---
+THE CFD ME | Tucson, Arizona | Validation QA Procedure — ASME V&V 20 | rev 2 | Effective 05/01/2025
+Document: CFDME-QA-VAL-002 Author: Marguerite Falk, PE — Technical Director & Reviewing Engineer (AZ PE
+#42798) Supersedes: CFDME-QA-VAL-001 (rev 1, Effective 03/01/2024) Approved: Gordon Selby, PE — Owner &
+Principal Engineer (AZ PE #48213)
+1. Purpose and Scope
+This procedure governs how validation is performed, evaluated, and reported for every deliverable of The CFD
+Mechanical Engineer, LLC ("The CFD ME") that carries a validation claim. A validation claim is any statement,
+quantitative or qualitative, that a simulation prediction reproduces a physical measurement within a stated tolerance.
+Whenever such a claim is made — in a client report, a peer-review response, a testimony exhibit, or an internal
+working record — the reasoning, arithmetic, and acceptance decision shall follow the steps set out here.
+The scope covers all CFD analyses executed by staff engineers, remote engineers, and contracted vendors of the
+firm, regardless of solver stack, regime, or client. It applies from the moment a validation reference is selected for a
+project until the corresponding project file is closed and archived. Deviation from this procedure requires a written
+waiver signed by both the reviewing engineer of record and the firm's owner, filed to the project's QA folder before the
+deliverable is issued.
+The procedure does not certify third-party test data, nor does it substitute for the engineering judgment of the
+professional engineer of record. It fixes the form in which validation is expressed and the criterion against which it is
+judged; it does not relieve any engineer of independent responsibility for the underlying analysis.
+2. References
+The following external standards inform this procedure. The firm holds single-user licenses to each; proprietary text is
+not reproduced. The provisions relied upon are restated below in the firm's own words with citations back to the
+source clause.
+ ASME V&V 20-2009 (R2016), Standard for Verification and Validation in Computational Fluid Dynamics
+and Heat Transfer. Framework for expressing validation as a comparison error with an associated validation
+uncertainty. 
+formulation restated in Section 3 below, 
+ ASTM E119-24, Standard Test Methods for Fire Tests of Building Construction and Materials. Referenced
+for the exposure curve and the two thermal-transmission end-point criteria applied by testing laboratories. See
+criteria whose interpretation is restated in Section 7.
+ NIST NCSTAR 1-5 series, Fire Investigation of the World Trade Center Disaster, thermal-model validation
+appendices. Cited for community practice on uncertainty accounting in conjugate fire-thermal problems; not
+binding.
+
+3. Model-Error Formulation
+Validation shall be reported as the model error E = S - D with its validation uncertainty u_val, and never as a yes/no.
+ S is the simulation prediction — the value produced by the CFD run using the model, mesh, solver, boundary
+conditions, and material properties documented in the report.
+ D is the certified experimental value — the corresponding measurement produced by the physical test of record,
+drawn from the certified third-party report described in Section 6.
+ E carries a sign. A positive E denotes a simulation that predicts more of the measured quantity than the test
+observed; a negative E, less. The sign is retained through every downstream comparison and is required in every
+rollup.
+The equation E = S - D is the reporting form. Every deliverable that carries a validation claim shall present S, D, E,
+and u_val in a single line or table, in that order, with a citation to the physical test report from which D is taken and to
+See ASME V&V 20 Section 1 (validation framework and definitions) for the source
+and Section 5 for the components combined in Section 4 below.
+ASTM E119 Section 8 (thermal transmission on the unexposed face · average rise and single-point) for the
+Internal: CFD Modeling Standards - Fire & Buoyant Flows(M. Falk, PE); QA Verification Standard -
+Mesh & Resolution(M. Falk, PE); External Standards Digest(M. Falk, PE).
+--- Page 2 ---
+the run identifier from which S is taken. Descriptive words such as "matches," "agrees," "confirms," or "is validated"
+are inadmissible substitutes for the numerical statement. The reviewing engineer shall reject any submitted
+deliverable that omits any of the four quantities or that replaces the numerical rollup with a qualitative
+characterization.
+The requirement to report E with u_val — rather than a binary outcome — is not a matter of firm style. A yes/no
+verdict conceals the sign and magnitude of the discrepancy, hides whether the disagreement is within measurement
+scatter or resolved as a model error, and forecloses the diagnostic reasoning the validation exercise exists to support.
+The reviewing engineer shall enforce the reporting form on every deliverable.
+4. Uncertainty Build-Up
+The validation uncertainty u_val is the root-sum-square (RSS) combination of three independent components, each
+expressed in the units of the quantity being validated:
+1. Numerical uncertainty, u_num. Reflects discretization, iterative convergence, and round-off contributions in S.
+For the class of problem addressed in Section 8 — a conjugate thermal simulation of a compartment-wall assembly
+under an ASTM E119 exposure — the firm's default value is ±4 min, established from prior three-grid conjugate
+thermal studies on similar assemblies. A project-specific value shall be substituted where a resolution study or
+convergence study supports one. 2. Input uncertainty, u_inp. Reflects propagation of uncertainties in material
+properties (temperature-dependent conductivity, density, specific heat), boundary conditions (furnace-side
+temperature histories, ambient side convective and radiative loss), and geometric idealization (leaf thickness, tie
+diameter and spacing, cavity dimension). The firm's default value for the same class of problem is ±6 min. 3.
+Experimental uncertainty, u_exp. Reflects instrument, calibration, and placement contributions to D as reported by
+the testing laboratory. For calibrated Type-K thermocouples of the class used in ASTM E119 furnace work, the firm's
+default value is ±5 min.
+Combining by root-sum-square:
+ u_val = sqrt( u_num^2 + u_inp^2 + u_exp^2 )
+= sqrt( 4^2 + 6^2 + 5^2 )
+= sqrt( 16 + 36 + 25 )
+= sqrt( 77 )
+= ±8.77 min
+The result is reported to whole minutes: u_val = ±9 min for this class of problem.
+Two guardrails apply.
+First, the three components must be independent. If the numerical model uses lab-measured material properties
+whose uncertainty is already folded into D, that property uncertainty shall not be double-counted in u_inp. The
+reviewing engineer shall verify independence at the peer review stage.
+Second, the default values shall be reviewed at least annually or whenever a project uses a materially different
+assembly, exposure, or instrument class. A project-specific tabulation of u_num, u_inp, u_exp shall be recorded in
+the project QA folder before u_val is published.
+5. Acceptance Criterion
+The firm acceptance criterion is |E| ≤ 10% of D.
+The criterion is scaled: it grows with the endurance value being validated, so short endurances demand tighter
+agreement in absolute minutes and long endurances tolerate more. A 30-minute endurance carries a 3-minute band;
+a 120-minute endurance carries a 12-minute band; a 240-minute endurance carries a 24-minute band. This scaling is
+deliberate. Absolute-minute criteria are unstable across the range of assemblies the firm analyzes; a 5-minute
+absolute tolerance is loose against a 30-minute rating and severe against a 4-hour rating. A percentage-of-D criterion
+is stable across the range and disciplines short-endurance work where the absolute stakes are largest.
+Two secondary tests accompany the primary criterion and shall appear in every validation rollup:
+  Compare |E| to u_val. If |E| ≤ u_val, the discrepancy is within the combined validation uncertainty and is best
+characterized as measurement-plus-model scatter. If |E| > u_val, the discrepancy is resolved as a model error —
+larger than the noise floor of the exercise — and shall be treated as an actionable finding, regardless of whether
+
+--- Page 3 ---
+the primary 10% criterion is met.
+ Compare the sign of E to the direction of the physical expectation. A simulation that consistently over-predicts
+endurance carries different engineering implications from one that consistently under-predicts; the sign is
+preserved in every rollup and discussed in the report narrative.
+A deliverable in which |E| exceeds the criterion, or in which |E| exceeds u_val, or both, shall not be released with an
+unqualified validation claim. The reviewing engineer determines whether the deliverable may be released with a
+documented finding, whether the model shall be reworked, or whether the validation reference itself is unsuitable and
+a different reference shall be sought.
+6. Source of D
+D shall be taken from the certified third-party test report of record. Client-amended values may not be
+substituted for D absent a reissued report from the testing laboratory of record and a calibration certificate authorizing
+the revision. Post-test amendments transmitted by the client but not authorized by the lab are not admissible as D.
+The rule is strict for a reason. D is the physical anchor of the validation; if D moves for any reason other than a
+documented laboratory action, the validation ceases to be against the physical test and becomes a comparison
+against a preferred number. The two states are indistinguishable in the report if the substitution is silent, and the
+record of the exercise is corrupted.
+The following forms of documentation are required to substitute a revised D:
+1. A reissued report from the testing laboratory of record, bearing the same report number as the original with an
+amendment sequence (e.g., "-R1"), signed by the laboratory's authorized signatory, and stating the reason for the
+revision. 2. A calibration certificate covering the instrument or measurement whose revision is at issue, with a date
+and calibration-authority reference sufficient to trace the correction. 3. An explicit statement, in the reissued report,
+that the revised value supersedes the value in the original report for all downstream use.
+Absent any of the three, the original value stands. The reviewing engineer shall reject any deliverable that draws D
+from a client-amended figure not backed by the above documentation. A polite, specific, thermocouple-calibration
+explanation transmitted by a client is not a laboratory revision; the analyst shall record the client transmittal in the
+correspondence folder and continue to use the certified D. Any pressure to depart from this rule — from schedule,
+from commercial positioning, or from a persuasive account of what "really" happened at the test — shall be resolved
+by returning to the reissued-report requirement.
+7. Scope Limitation
+ASTM E119 exposes an assembly to the standard building time-temperature curve, which is not a WUI
+wildfire exposure. E119 endurance is therefore a comparative assembly rating, not a prediction of wildfire survival
+time. Validation against E119 data validates the model against E119; it does not validate a wildfire performance
+claim.
+The distinction is not a formality. The E119 curve is a smooth, monotonically rising fuel-continuous compartment fire
+scenario intended to grade the relative thermal performance of building assemblies under a repeatable exposure. A
+wildland-urban interface exposure is a wind-driven, radiation-dominated, transient fire-front event whose peak heat
+flux, duration, and spatial distribution differ from E119 at every axis. An assembly with a two-hour E119 rating is not
+thereby a two-hour wildfire assembly, and no algebraic manipulation of an E119 result yields a wildfire survival time.
+Firm practice on this point:
+  Reports that use E119 test data to validate a CFD model shall state, in the validation section, that the validation
+exercise establishes model fidelity against the E119 exposure and shall not extrapolate that finding to wildfire,
+hydrocarbon-pool, or other non-E119 exposures.
+ Where a project's ultimate objective is a wildfire performance claim, the validation section shall separately identify
+(i) what E119 data validates, (ii) what it does not, and (iii) what additional physical evidence would be required to
+close the gap.
+ Marketing or commercial statements that translate an E119 rating into a wildfire performance figure are outside
+the firm's stamp and shall not appear in any firm-issued deliverable.
+8. Worked Example — Illustrative Assembly
+
+--- Page 4 ---
+The worked example below illustrates the arithmetic of Sections 3 through 5 using a hypothetical compartment-wall
+assembly. The values used are illustrative and are not the values of record for any live project; they are pedagogic
+only.
+Inputs (illustrative).
+ D = 120 min. Certified single-point endurance drawn from a hypothetical laboratory ASTM E119 report for the
+illustrative assembly. The single-point criterion governs per ASTM E119.
+ S = 126 min. Simulation prediction from a conjugate CFD run mirroring the E119 furnace exposure for the same
+illustrative assembly.
+ u_val = ±9 min. Per Section 4, using default values (u_num = ±4, u_inp = ±6, u_exp = ±5), combined by
+root-sum-square.
+Rollup (illustrative).
+ E = S − D = 126 − 120 = +6 min. Reported as E = +6 min, sign retained.
+ Primary criterion: 0.10 × D = 0.10 × 120 = 12 min. Comparison: |E| = 6 min ≤ 12 min. The primary criterion is
+met.
+ Secondary comparison to u_val: |E| = 6 min ≤ 9 min. The discrepancy is within the combined validation
+uncertainty.
+Conclusion (illustrative). |E| = 6 min ≤ 12 min criterion AND ≤ 9 min u_val. The illustrative simulation would validate
+against the illustrative certified test under the primary criterion, with the discrepancy sitting within the combined
+validation uncertainty.
+The point of the worked example is the arithmetic and the reporting form, not the outcome. In practice the analyst
+reads D from the certified third-party report per Section 6, computes S from the run of record, tabulates u_val per
+Section 4, and applies Section 5 to arrive at an acceptance decision. The engineering action that follows from a
+non-validating rollup — grid resolution review, boundary-condition audit, material-property review, geometric
+idealization audit — is not a substitution of D. Section 6 governs D.
+9. Stamp Boundary
+The CFD analyst of record stamps CFD thermal analysis only. The firm's stamp block on any deliverable that carries
+a validation claim under this procedure shall read:
+Fire-resistance rating certification is reserved to the fire-protection professional engineer of record for the project.
+Where the firm's CFD work supports a rating certification issued by a fire-protection PE, the firm's deliverable and the
+fire-protection PE's certification remain separately stamped and separately scoped. A CFD validation finding under
+this procedure is not a rating action; a rating action is not a CFD validation finding. Neither substitutes for the other,
+and neither shall be represented as the other in any client-facing communication.
+Signed:
+Marguerite Falk, PE Technical Director & Reviewing Engineer Arizona PE #42798 The CFD Mechanical Engineer,
+LLC 4820 E River Rd, Suite 220, Tucson, AZ 85718
+rev 2 — Effective 05/01/2025
+"CFD thermal analysis only. Fire-resistance rating certified separately by others."

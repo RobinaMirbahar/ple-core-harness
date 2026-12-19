@@ -1,0 +1,25 @@
+The ASTM E119 furnace exposure is a comparative-rating exposure; a companion E119 simulation is reported under Validation (§7) for model-verification purposes only. E119 endurance is not a wildfire survival prediction.
+Validation of the wildfire configuration against a wildfire-phase physical test is scheduled for the Red Butte confirmatory window on 10/27/2025 and is not reported here.
+5. Results
+5.1 Site design envelope
+Ten-year hourly meteorology from the Pima County ALERT network at the Avra Valley WUI site establishes the design exposure envelope:
+These ranges bracket the fire-season daytime conditions used for the SOW §3.1 matrix inlets.
+5.2 Fire-source characterisation
+For the Sonoran buffelgrass fuel model at the site design envelope:
+The 5.4 m solid-flame length is the wind-tilted Byram length. It is shorter than the still-air Heskestad correlation at 30.1 MW / 3.0 m (which would predict ~11.5 m); this gap between the two correlations is not treated as a discrepancy.
+5.3 Plume dynamics
+The plume in every solved case exhibits a well-organised puffing signature at the plume base, with a puffing frequency of 0.87 Hz. The puffing signature is resolved in time by the transient LES; centreline temperature and velocity monitors oscillate at that frequency about their mean values, sampled over no fewer than twenty puffing cycles at t ≥ 8 s.
+5.4 Thermal response — preliminary
+Preliminary plume-centreline peaks on the fine grid are T_peak ≈ 1461 K and U_z,peak ≈ 12.4 m/s at the reference probe location (0.75·D* above the source top surface). Per-case unexposed-face and tie-embedded temperature histories for the six SOW §3.1 cases will be reported in Appendix B upon completion of the production LES runs (scheduled Sprint 2, 2025-10-20).
+6. Verification
+6.1 Three-grid study
+A three-grid study was executed on the wildfire sub-domain over the OAS-WUI-01_revC geometry, following the firm's verification reporting layout. Background cell sizes and headline monitors on the plume centreline at t = 40.0 s are:
+Every mesh passes the firm mesh-quality criteria (max non-orthogonality, max skewness, max aspect ratio) with "Mesh OK." returned by checkMesh on every grid. Transient time stepping per firm standard §4 applies to all three runs; puffing period is recovered on all three grids.
+6.2 Grid-to-grid comparison
+Grid-to-grid behaviour of the T_peak and U_z,peak monitors is non-monotonic across the three grids. The corresponding puffing-period monitor is essentially converged from the medium grid onward. The fire-source refinement zone carries two additional refinement levels above background on every grid; the ratio of refined-zone cell size to background cell size is preserved across the three cases.
+6.3 Selection of reporting grid
+The fine grid (background dx = 0.5 m) is retained as the reporting grid for the six SOW §3.1 wildfire cases. Detail of the underlying LES resolution figures on that grid is given in Appendix C.
+7. Validation
+(To be completed. Companion simulation predicts S = 131 min for the ASTM E119 exposure; validation memo forthcoming.)
+Plume resolution index, D*/dx | 7.5
+Pope resolved-TKE fraction on plume axis | 84 %

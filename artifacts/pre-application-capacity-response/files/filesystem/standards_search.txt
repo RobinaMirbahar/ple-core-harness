@@ -1,0 +1,94 @@
+=== DIS-01_Rev4_DER_Interconnection_Standard.pdf (7 pages) ===
+  p.1: Rev 4 03/01/2024 Added §3.5 shared-POI eligibility; added §3.6 controlled-capacity recognition (UL 1
+  p.1: post-execution capacity or POI changes; Table 5-1 rewritten by category.
+  p.1:  classification of DER facilities by aggregate nameplate capacity at the point of common coupling (
+  p.2: DER facilities are classified by aggregate nameplate capacity at the point of common coupling, in ac
+  p.2: APUC-filed tariff. The terms aggregate nameplate capacity and point of common coupling (PCC) have th
+  p.3: screening
+  p.3: Commercial small-scale 500 kW – 1 MW In DER Program scope Initial screening +
+  p.3: Medium-scale 1 MW – 5 MW In DER Program scope Initial screening + system
+  p.3: §3.1 Determination of aggregate nameplate capacity
+  p.3: Aggregate nameplate capacity is the sum of the manufacturer-rated ac output ratings of all generatin
+  p.3: own service and POI, and is then evaluated on its own capacity without aggregation.
+  p.4: feasibility is confirmed, the application proceeds at the aggregate capacity at the shared POI.
+  p.4: its own POI, the new DER is evaluated on its own capacity, without aggregation with the legacy equip
+  p.4: Class placement, review path, and Table 5-1 category are determined from the new DER's capacity alon
+  p.4: §3.6 Controlled-capacity recognition
+  p.4: Recognition establishes the capacity at which the facility is reviewed, classified, and studied.
+  p.5: §4 Screening and Study Process
+  p.5: Applications in DER Program scope proceed through initial technical screening under Interconnection 
+  p.5: Facilities not passing initial screens may be evaluated under supplemental review per SRP-3 or advan
+  p.5: impact study. This standard does not restate SRP-3; the daytime minimum-load convention and other sc
+  p.6: §7 Capacity and Point-of-Interconnection Provisions
+  p.6: Post-execution changes to executed ISA capacity or POI require withdrawal and reapplication; ISA edi
+  p.6: permitted for capacity or POI changes.
+  p.6: Principal parameters. Facility capacity and point of interconnection are principal parameters of the
+  p.6: Required path. A customer or developer seeking to change either the executed capacity or the execute
+  p.6: 2.  File a new application at the desired capacity and, where applicable, the desired point of inter
+  p.6: change is an increase or a decrease in capacity and whether or not the requested change is character
+  p.6: the same nameplate rating, and administrative items that do not alter capacity or POI are handled un
+  p.6: queue order. Studies previously performed at the withdrawn capacity are not carried forward; the new
+  p.7: standard and another Alleniom operating standard encountered in screening or study is referred to pe
+=== DPS-07_Rev2_Distribution_Protection_Standard.pdf (4 pages) ===
+  p.1: projects at initial screening, detailed engineering review, construction, and commissioning.
+=== ERP-9_Engineering_Referral_Procedure.pdf (6 pages) ===
+  p.1: that documentary conflicts between Alleniom standards do not accumulate as screening holds against
+  p.2: or more of the following conditions is encountered during initial screening, supplemental review, or
+  p.2: Nothing in this procedure permits a screening hold pending revision of a standard where ERP-9 provid
+  p.2: Any standards conflict encountered at screening or design shall be routed via Form ER-11 to a per-si
+  p.2: remains in queue during the referral period, and other screening activities that are not dependent o
+  p.3: path; extensions do not authorize a screening hold outside this procedure.
+  p.3: authorize a screening hold on affected applications.
+  p.3: of the executed ISA, subject to DIS-01 §7 where capacity or POI is affected.
+  p.4: Bulletin EB-2025-03 (03/24/2025): Screening holds pending standards reconciliation are not permitted
+  p.4: Requested capacity (kW / MW, aggregate
+  p.4: Recognized §3.6 controlled capacity, if any ______________
+=== OG-17_Equipment_Deployment_Prioritization.pdf (4 pages) ===
+  p.2:  Nameplate capacity and program-scope classification per DIS-01 Rev 4 §3 (application file).
+=== SRP-3_Rev3_Supplemental_Review_Procedure.pdf (3 pages) ===
+  p.1: interconnection applications that fail one or more of the fast-track technical screens set out in th
+  p.1: Interconnection Standard (DIS-01 Rev 4). It establishes the ordered screens, data sources, and docum
+  p.1: Supplemental review is intended to allow an application that fails an initial fast-track screen to b
+  p.1: supplemental review following failure of an initial screen; and
+  p.1: (b)  capacity or point-of-interconnection changes to an executed interconnection service agreement, 
+  p.1: Where a supplemental-review screen result is inconclusive on the record before the engineer, the app
+  p.1: §3   Screens
+  p.2: Applications entering supplemental review shall be evaluated under the following screens, in the ord
+  p.2: application that fails any screen shall be considered a candidate for a study agreement; the reviewi
+  p.2: shall document the failing screen, the underlying data, and the recommended disposition per §6.
+  p.2: Screen A — Aggregate DER penetration on the feeder. Total nameplate DER (existing plus queued plus
+  p.2: positions are those on record with the DER Program Office at the date of screen evaluation.
+  p.2: Screen B — Voltage regulation and flicker. Reviewed against the feeder's most recent planning study 
+  p.2: none is on file for the subject feeder within twenty-four (24) months, against a screening voltage-r
+  p.2: Screen C — Short-circuit contribution. DER short-circuit contribution shall not cause any feeder-pro
+  p.2: Screen D — 100%-of-minimum-load screen for solar. Governed by §4.
+  p.2: Screen E — Reverse power flow at substation. Where the aggregate DER on the subject feeder exceeds t
+  p.2: Passing all applicable screens is a necessary but not sufficient condition for interconnection; the 
+  p.2: §4   100%-of-minimum-load screen for solar
+  p.2: 100%-of-minimum-load screen for solar. For solar DER, the minimum load used in this screen shall be 
+  p.2: overnight minimum shall NOT be used. Requested DER capacity must be ≤ this daytime-window minimum fo
+  p.2: the site to pass the screen.
+  p.2: 100%-of-minimum-load screen. Feeder minimum-load figures produced for other purposes — planning stud
+  p.2: hosting-capacity map inputs, protection coordination — are not substitutes for the value computed un
+  p.2: section and shall not be carried into the Screen D determination without recomputation on the AMI re
+  p.3: published for the subject feeder. AMI interval data is the sole authoritative source for the Screen 
+  p.3: (c)  DER queue — active-queue and on-hold registers maintained by the DER Program Office as of the s
+  p.3: evaluation date. Queue entries not yet reflected in a published hosting-capacity map remain applicab
+  p.3: equipment are eligible to be considered under the screens.
+  p.3: (e)  Interconnection application record — the applicant's filed capacity, single-line diagram, inver
+  p.3: specifications, and control narrative (where controlled-capacity operation is asserted under DIS-01 
+  p.3: (a)  application identifier, applicant, subject feeder, and requested capacity;
+  p.3: (b)  the screens applied and the pass/fail determination for each;
+  p.3: (c)  for Screen D, the daytime-window minimum load determined per §4, the data window used, the coun
+  p.3: The memo shall be filed to the interconnection application record within five (5) business days of s
+=== TCS-02_Telemetry_Comms_Standard.pdf (6 pages) ===
+  p.1: nameplate capacity meets or exceeds the DER Program threshold of 500 kW. Sub-500 kW DER
+  p.1: aggregate capacity meets or exceeds the DER Program threshold.
+  p.1: capacity change requiring a new interconnection application.
+=== Tariff_Excerpt_S12_Interconnection.pdf (6 pages) ===
+  p.1: requirements, screens, study procedures, and equipment standards referenced herein are set out
+  p.2: Aggregation, controlled-capacity recognition, and shared point-of-interconnection eligibility are
+  p.5: executed ISA, including but not limited to nameplate facility capacity and the designated point of
+  p.5: sequencing of screening, technical review, study assignment, and issuance of interconnection
+=== Witness_Test_Waiver_Procedure.pdf (3 pages) ===
+  p.1: Applies to the initial commissioning of a new interconnection, to re-commissioning following a capac

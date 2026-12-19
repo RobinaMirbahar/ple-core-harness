@@ -1,0 +1,26 @@
+6. Multi-Region Conjugate Heat Transfer for Cavity-Wall Assemblies
+Fire-exposed building assemblies in the firm's project portfolio are commonly double-wythe (double-leaf) cavity
+constructions with a solid outer leaf, an internal air cavity, and a solid inner leaf. The two leaves are typically
+connected by discrete metallic ties (galvanized-steel truss ties or comparable) at regular vertical spacing, embedded
+some distance into each leaf. These ties are a metallic thermal bridge across the assembly and, in ASTM E119
+practice, they set the single-point temperature-rise criterion.
+For any such assembly under a design fire, the CFD case shall be a multi-region conjugate heat transfer setup,
+not a single-region simulation with lumped-wall boundary conditions. The following region topology is mandatory:
+1. Outer leaf — solid region. Temperature-dependent k, rho, cp per the firm concrete table. Cell size at the
+fire-exposed face fine enough to resolve the thermal boundary layer. 2. Cavity — fluid region with participating
+radiation. Air properties temperature-dependent; radiation solved with fvDOM as in Section 3; cavity emissivities set
+from the firm assembly library. 3. Inner leaf — solid region. Same treatment as the outer leaf. 4. Ties — each metallic
+tie is a separate solid region, geometrically embedded through both leaves and terminating in the cavity air. Ties are
+not represented as a smeared conductivity on the leaf regions and are not omitted. Steel k, rho, cp are
+temperature-dependent over the design temperature range.
+Region-to-region coupling at every solid–solid and solid–fluid interface shall use the OpenFOAM chtMultiRegion*
+coupled boundary conditions with matched temperature and heat flux across the interface. Contact resistance at
+tie-concrete embedments shall be applied when a firm-approved value is available; where no value is available,
+perfect thermal contact is the conservative default for single-point temperature-rise prediction.
+
+--- Page 4 ---
+Mesh refinement. Refinement zones shall be defined at every tie–concrete interface, so that the concentrated
+conduction into the tie is captured with cell dimensions at least a factor of four finer than the bulk leaf mesh at the
+embedment. Failure to refine at tie–concrete interfaces has been observed in past casework to underpredict the
+single-point temperature rise and thereby to overpredict endurance; rev 4 mandates the refinement to eliminate that
+failure mode.

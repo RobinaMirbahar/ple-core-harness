@@ -1,0 +1,111 @@
+PDF: Birchwood/PackageA/04_Materials/Proctor_D698_Phase1_Borrow.pdf, Pages: 3
+--- PAGE 1 ---
+Vantree Materials Testing, LLC   |   3210 Refugee Road, Columbus, OH 43232   |   (614) 555-0217   |   vantreetesting.com
+Report No. VMT-2024-0403-P1B      Laboratory File 24-0325-138      Page 1 of 3
+VANTREE MATERIALS TESTING, LLC
+Independent Construction Materials Testing Laboratory
+3210 Refugee Road, Columbus, OH 43232   ·   (614) 555-0217  ·  vantreetesting.com
+LABORATORY COMPACTION CHARACTERISTICS OF SOIL
+Standard Proctor Compaction Curve — ASTM D698 Method A
+Report No. VMT-2024-0403-P1B Sample Received 03/25/2024
+Report Date 04/03/2024 Testing Period 03/26/2024 – 04/02/2024
+Project Birchwood Village Expansion — Phase 1 borrow qualification Laboratory File 24-0325-138
+Client Thornbury State University — Office of Capital Programs
+1.  Sample Identification
+Sample ID VMT-24-0325-138
+Sample Source Wexford Ridge Borrow — Phase 1 source (off-site borrow)
+Sampled By Vantree field technician
+Sample Method Bulk sample, ASTM D75
+Sample Depth 2.5 – 6.0 ft below existing grade
+Quantity Submitted Approximately 75 lb, moist
+Storage Sealed polyethylene bag; laboratory ambient prior to testing
+2.  Material Description
+Reddish-brown silty clay of low plasticity, trace fine sand, non-organic, no visible cobbles or oversize particles. Moist,
+medium stiff in original state.
+Index Property Result Method
+Liquid Limit (LL) 32 ASTM D4318
+Plastic Limit (PL) 21 ASTM D4318
+Plasticity Index (PI) 11 ASTM D4318
+Passing No. 200 Sieve 68% ASTM D1140
+Specific Gravity, Gs 2.71 ASTM D854
+USCS Classification CL-ML — silty clay of low plasticity ASTM D2487
+AASHTO Classification A-6 (7) ASTM D3282
+Material contains no particles retained on the ¾-in sieve; Method A of ASTM D698 is applicable without correction under
+Section 1.2 of the standard.
+3.  Test Method and Equipment
+Test Standard ASTM D698 — Standard Test Methods for Laboratory Compaction Characteristics of Soil Using Standard Effort
+Method Method A
+Compactive Energy 12,375 ft-lbf/ft³
+Mold 4.000 in inside diameter; volume 1/30 ft³ (943.9 cm³)
+Rammer 5.5 lb, 12.0 in drop
+Layers 3
+--- PAGE 2 ---
+Vantree Materials Testing, LLC   |   3210 Refugee Road, Columbus, OH 43232   |   (614) 555-0217   |   vantreetesting.com
+Report No. VMT-2024-0403-P1B      Laboratory File 24-0325-138      Page 2 of 3
+Blows per Layer 25
+Preparation Moist preparation (per D698 §10.1)
+Reuse of Soil No — separate specimen at each moisture point
+Oversize Correction Not applicable (0% retained on ¾-in)
+Balance 0.01 g resolution, calibrated 01/18/2024
+Oven 110 ± 5 °C, calibrated 02/12/2024
+4.  Moisture–Density Test Data
+Five specimens compacted at bracketing moisture contents. Each moist unit weight measured directly; dry unit weight and
+moisture content determined by oven drying per ASTM D2216.
+Point Water Added Moisture Content, w (%) Wet Density, γt (pcf) Dry Density, γ_d (pcf)
+1 Low 8.5 122.8 113.2
+2 — 10.0 128.5 116.8
+3 (near optimum) 12.1 133.0 118.6
+4 — 14.0 132.7 116.4
+5 High 16.0 131.1 113.0
+Zero-Air-Voids curve computed using Gs = 2.71 for reference (plotted, not tabulated).
+5.  Compaction Curve
+7 8 9 10 11 12 13 14 15 16 17
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+Moisture Content, w (%)
+Dry Density, γ_d (pcf)
+Peak: (12.1%, 118.6 pcf)
+Compaction curve
+ZAV (Gs = 2.71)
+Curve fit: parabolic through the five plotted points; peak located by inspection. Zero-Air-Voids reference plotted at Gs = 2.71 lies to
+the right of the wet branch.
+6.  Results
+Maximum Dry Density (γ_d,max) 118.6 pcf
+Optimum Moisture Content (w_opt) 12.1%
+Curve Fit Parabolic through five points; peak inspection confirmed
+Zero-Air-Voids at w_opt 127.3 pcf (Gs = 2.71)
+Degree of Saturation at Optimum Approx. 77%
+--- PAGE 3 ---
+Vantree Materials Testing, LLC   |   3210 Refugee Road, Columbus, OH 43232   |   (614) 555-0217   |   vantreetesting.com
+Report No. VMT-2024-0403-P1B      Laboratory File 24-0325-138      Page 3 of 3
+The maximum dry density of the Wexford Ridge Borrow — Phase 1 source is 118.6 pcf occurring at an optimum moisture
+content of 12.1%, determined in accordance with ASTM D698 Method A (standard effort, 12,375 ft-lbf/ft³).
+7.  Certification
+Testing was performed by Vantree Materials Testing, LLC personnel under the direct supervision of the undersigned
+professional engineer. All apparatus was within current calibration on the date of test. Results apply only to the sample as
+received and identified above.
+Prepared by J. Rennick, Soils Laboratory Technician
+Reviewed by K. Halbrenn, Laboratory Manager
+Sealed by Talia Brennard, PE
+Date 04/03/2024
+Talia Brennard, PE
+Vantree Materials Testing, LLC
+Ohio Professional Engineer
+STATE OF OHIO
+REGISTERED
+PROFESSIONAL
+ENGINEER
+TALIA BRENNARD, P.E.
+(SEAL AFFIXED)
+Note.  Testing performed for Phase 1 off-site borrow source characterization. 
+— End of Report VMT-2024-0403-P1B —
+Signature:   /s/ Talia Brennard, PE

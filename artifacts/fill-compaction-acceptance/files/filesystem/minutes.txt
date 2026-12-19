@@ -1,0 +1,111 @@
+THELBRIDGE PROJECT MANAGEMENT SERVICES
+500 South High Street, Suite 720  •  Columbus, OH 43215  •  (614) 555-0125
+PROGRESS MEETING MINUTES
+Meeting No. 26  |  Issued 07/10/2026
+Project Information
+Notice to Proceed: 05/02/2025
+Package A verifications required by: 07/20/2026
+Level-3 concrete placement (contractual hold-point): 07/22/2026
+Project Status: On Schedule — critical path tracking the 07/22/2026 hold-point
+Purpose
+Bi-weekly progress meeting to review safety, schedule, materials status, open verification items, upcoming foundation work, basement seepage response, and action items.
+Attendees
+Non-Attendees (Noted)
+Discussion Notes
+The following items were addressed in order. Item numbers correspond to the meeting agenda. Where the Responsible Party column identifies an individual and organization, that party is accountable for the follow-up action; "N/A" indicates informational only.
+26.1  Safety Recap
+26.2  Schedule
+26.3  Materials Status
+26.4  Open Verification Items — Thelbridge Register
+26.5  Foundations for August
+26.6  Basement Seepage
+26.7  Old Business
+26.8  Action Items
+26.9  Next Meeting
+Progress Meeting No. 27 is scheduled for 07/16/2026 at 10:00 AM, Owner's Conference Room, 1750 Larchwood Avenue, Columbus, OH 43210. Standing agenda: safety recap; schedule to 07/22/2026 hold-point; Level-3 rebar lot acceptance status; SF-26-0708 acceptance status; Level-2 concrete acceptance status; pre-pour inspection outcome (07/13/2026); shoring Rev.1 comment status; C-4 seepage response; open verification items Items 048–057; old business; action items.
+Distribution
+These minutes are distributed to the following:
+•  Rachel Marlbeck — Thornbury State University (Owner)
+•  Steven Kendrow — Rowan Bay Constructors, Inc. (General Contractor)
+•  Marcus Whitfield — Rowan Bay Constructors, Inc. (General Contractor)
+•  Gregory Nash, PE — Calloway Braddock Structural Engineers, LLC (Structural Engineer of Record)
+•  Karen Tarbray — Thelbridge Project Management Services
+•  Elena Prokopiou — Thelbridge Project Management Services
+•  Rahul Nimkar — Thelbridge Project Management Services
+•  Daniel Moore — Thelbridge Project Management Services
+•  Keil & Draycott Architects, LLC (Architect of Record) — attention project manager of record
+•  Project Record File — Thelbridge Project Management Services
+Any comments, additions, or corrections are to be submitted in writing to the undersigned within five (5) business days of the issue date of these minutes. If no comments, additions, or corrections are received within that period, these minutes shall be deemed approved and shall be binding on all parties.
+Issued: 07/10/2026
+Adrian Vance
+Project Engineer (Structural/Geotechnical), Owner's Representative
+Thelbridge Project Management Services
+500 South High Street, Suite 720, Columbus, OH 43215
+(614) 555-0125 x201  |  avance@thelbridgepm.com
+['Project', 'Birchwood Village Expansion Program — Package A']
+['Owner', 'Thornbury State University']
+["Owner's Representative", 'Thelbridge Project Management Services']
+['Contract', 'Package A — Blocks A, B, C over shared podium']
+['Progress Meeting No.', 'Meeting No. 26']
+['Meeting Date', '07/09/2026']
+['Start', '10:00 AM']
+['End', '11:35 AM']
+['Minutes Issued', '07/10/2026']
+['Prepared By', 'Adrian Vance, Thelbridge Project Management Services']
+['Meeting Chair', 'Adrian Vance']
+['Location', "Owner's Conference Room, 1750 Larchwood Avenue, Columbus, OH 43210"]
+['Next Meeting', "07/16/2026, 10:00 AM — Owner's Conference Room"]
+['Name', 'Organization', 'Role']
+['Adrian Vance', 'Thelbridge Project Management Services', "Owner's Representative Engineer — Meeting Chair"]
+['Rachel Marlbeck', 'Thornbury State University', 'University Program Director (Owner)']
+['Steven Kendrow', 'Rowan Bay Constructors, Inc.', 'Project Executive (General Contractor)']
+['Marcus Whitfield', 'Rowan Bay Constructors, Inc.', 'Superintendent (General Contractor)']
+['Gregory Nash, PE', 'Calloway Braddock Structural Engineers, LLC', 'Structural Engineer of Record']
+['Karen Tarbray', 'Thelbridge Project Management Services', 'Materials / QA Reviewer']
+['Elena Prokopiou', 'Thelbridge Project Management Services', 'Structural Reviewer']
+['Rahul Nimkar', 'Thelbridge Project Management Services', 'Geotechnical Reviewer']
+['Name', 'Organization', 'Role']
+['Daniel Moore', 'Thelbridge Project Management Services', 'Waterproofing / Envelope Reviewer — absent (excused)']
+['Item', 'Discussion', 'Resp. Party', 'Status']
+['26.1.1', 'No recordable incidents reported since Progress Meeting No. 25 (06/25/2026). Daily site safety orientations continue for all incoming trades. Heat-stress protocol in effect through the July placement window; potable water and shaded rest area verified in place at the Block A perimeter and at the Block B fill pad.', 'M. Whitfield, Rowan Bay', 'N/A']
+['26.1.2', 'Contractor confirmed that the 07/22/2026 pre-dawn placement will follow the night-work lighting plan submitted 06/22/2026. No changes requested.', 'M. Whitfield, Rowan Bay', 'N/A']
+['Item', 'Discussion', 'Resp. Party', 'Status']
+['26.2.1', 'Level-3 concrete placement is scheduled for 07/22/2026 at 0530. This placement is confirmed as a contractual hold-point requiring Thelbridge written verification prior to release. The Contractor may not proceed with the placement absent that written verification.', 'A. Vance, Thelbridge', 'Open']
+['26.2.2', 'Contractor to issue pour-readiness notification not later than 48 hours in advance (target 07/14/2026) covering rebar traceability, cover inspection, mix design confirmation and formwork readiness.', 'S. Kendrow, Rowan Bay', 'Open']
+['26.2.3', 'Overall program remains on schedule to Package A verifications required-by date of 07/20/2026. No float has been consumed against the 07/22/2026 milestone.', 'A. Vance, Thelbridge', 'N/A']
+['Item', 'Discussion', 'Resp. Party', 'Status']
+['26.3.1', 'Level-2 concrete 28-day cylinder test reports (Sets 1 through 5, placements 05/18/2026 through 06/05/2026) were issued by Vantree Materials Testing on 07/06/2026. Reports are with Thelbridge Materials/QA for acceptance evaluation against ACI 318-19 §26.12.3.1 and Specification 03 30 00 Article 3.7.', 'K. Tarbray, Thelbridge', 'Open']
+['26.3.2', 'Slab-on-grade fill compaction testing was performed by Vantree on 07/08/2026 (Tests FD-14 through FD-17, ASTM D6938 nuclear gauge). Field density report SF-26-0708 was issued on 07/09/2026. Report is with Thelbridge for review against Specification 31 20 00 Article 3.4.B.', 'K. Tarbray, Thelbridge', 'Open']
+['26.3.3', 'Level-3 rebar (Lot 2026-0710, #8 bars, 14 bundles total across four heats) is expected on site by delivery on 07/10/2026 from Wexbridge Steel. Contractor to transmit shipping documents, tag heat numbers and mill certificates upon receipt.', 'S. Kendrow, Rowan Bay', 'Open']
+['26.3.4', 'Pre-pour reinforcement placement, tie, and cover inspection is scheduled for 07/13/2026 at the Level-3 slab cage. Thelbridge Structural and Materials/QA reviewers to attend.', 'E. Prokopiou / K. Tarbray, Thelbridge', 'Open']
+['26.3.5', 'Concrete Mix Design 03-CD-A (reviewed 04/22/2026) remains the approved mix for Level-3. No revision requested.', 'K. Tarbray, Thelbridge', 'N/A']
+['Item', 'Discussion', 'Resp. Party', 'Status']
+['26.4.1', 'Ten (10) open verification items remain on the Thelbridge register — items Items 048–057 — covering shoring calculations Rev.1, Block B pile capacity, basement mat uplift check, Block C foundation serviceability settlement, Level-3 rebar lot acceptance, Level-2 concrete acceptance, slab-on-grade fill acceptance, podium slab deflection, basement seepage at C-4, and reinforcement cover across cast elements. All ten items are scheduled to close on or before 07/20/2026.', 'A. Vance, Thelbridge', 'Open']
+['26.4.2', 'Contractor and EOR to make personnel available on 48-hour notice for any clarification meetings required during the closure window. Gregory Nash, PE (EOR) confirmed availability through 07/20/2026.', 'G. Nash, Calloway Braddock', 'Open']
+['26.4.3', 'Written verification letters for closed items will be issued from Thelbridge to the Owner with copy to Contractor and EOR as each item closes.', 'A. Vance, Thelbridge', 'Open']
+['Item', 'Discussion', 'Resp. Party', 'Status']
+['26.5.1', 'Block B plant-room excavation is scheduled to begin 08/10/2026, subgrade El. 726.0, 24 ft depth.', 'M. Whitfield, Rowan Bay', 'Open']
+['26.5.2', 'Shoring calculations Rev.1 (resubmitted 06/11/2026 by Kesterline Engineering, PC) are under review by Thelbridge Geotechnical. Comments to be issued by 07/17/2026. Contractor cautioned that mobilization for excavation may not commence in advance of Thelbridge written verification of the shoring package.', 'R. Nimkar, Thelbridge', 'Open']
+['26.5.3', 'Contractor to confirm dewatering and groundwater control plan alignment with the shoring package once shoring comments are issued.', 'S. Kendrow, Rowan Bay', 'Open']
+['Item', 'Discussion', 'Resp. Party', 'Status']
+['26.6.1', 'Basement seepage was observed at drain low-point C-4 (Zone 1) on 07/01/2026. Contractor field leak report and repair quotation were issued 07/02/2026 under transmittal Leak Report C-4 07/02/2026.', 'M. Whitfield, Rowan Bay', 'Open']
+['26.6.2', 'Contractor to submit revised repair quotation with full scope, unit pricing, and schedule impact for review.', 'S. Kendrow, Rowan Bay', 'Open']
+['26.6.3', 'Thelbridge to conduct a forensic assessment of the wall-to-mat construction joints in Zone 1, reviewing the executed waterproofing details at joints B-2, F-2, and K-5 against the Ordvale product ratings on file. Findings to be documented and issued as part of the Item 056 verification. AOR to be copied.', 'A. Vance / D. Moore, Thelbridge', 'Open']
+['26.6.4', 'Owner requested that any interim mitigation not disturb finishes already installed in the adjacent Zone 1 areas. Contractor acknowledged.', 'R. Marlbeck, Thornbury State University', 'Open']
+['Item', 'Discussion', 'Resp. Party', 'Status']
+['26.7.1', 'Block C settlement monitoring latest reading of record: 0.61 in cumulative as of 06/26/2026. Reading trend to be reviewed as part of Item 051 closure; no change to monitoring cadence at this time.', 'R. Nimkar, Thelbridge', 'Open']
+['26.7.2', 'Level-3 rebar shop drawings (reviewed 06/18/2026) — no open comments.', 'E. Prokopiou, Thelbridge', 'Closed']
+['26.7.3', 'Project Directory Rev.4 (issued 06/30/2026) — distribution list current; no revisions required for this cycle.', 'A. Vance, Thelbridge', 'Closed']
+['26.7.4', 'Monthly Progress Report No. 14 (issued 07/06/2026) — Owner review window of five business days is running; no comments received to date.', 'R. Marlbeck, Thornbury State University', 'Closed']
+['No.', 'Action', 'Owner', 'Due']
+['AI-26-01', 'Issue pour-readiness notification for 07/22/2026 placement covering rebar traceability, cover inspection, mix design confirmation, and formwork readiness.', 'S. Kendrow, Rowan Bay', '07/14/2026']
+['AI-26-02', 'Transmit Level-3 rebar Lot 2026-0710 shipping documents, tag heat numbers, and mill certificates upon receipt.', 'S. Kendrow, Rowan Bay', '07/10/2026']
+['AI-26-03', 'Complete review of Level-2 concrete 28-day cylinder test reports and issue Thelbridge acceptance decision under Item 053.', 'K. Tarbray, Thelbridge', '07/16/2026']
+['AI-26-04', 'Complete review of field density report SF-26-0708 and issue Thelbridge acceptance decision under Item 054.', 'K. Tarbray, Thelbridge', '07/16/2026']
+['AI-26-05', 'Conduct pre-pour reinforcement placement, tie, and cover inspection at Level-3 slab cage.', 'E. Prokopiou / K. Tarbray, Thelbridge', '07/13/2026']
+['AI-26-06', 'Issue Thelbridge comments on Shoring Calculations Rev.1 (Kesterline).', 'R. Nimkar, Thelbridge', '07/17/2026']
+['AI-26-07', 'Submit revised repair quotation for C-4 seepage remediation with schedule impact.', 'S. Kendrow, Rowan Bay', '07/16/2026']
+['AI-26-08', 'Perform forensic assessment of Zone 1 wall-to-mat joints supporting Item 056.', 'D. Moore / A. Vance, Thelbridge', '07/17/2026']
+['AI-26-09', 'Close remaining open verification items Items 048–057 on the Thelbridge register.', 'A. Vance, Thelbridge', '07/20/2026']
+['AI-26-10', 'Confirm EOR availability for clarification meetings through 07/20/2026 verification window.', 'G. Nash, Calloway Braddock', '07/13/2026']
+['AI-26-11', 'Distribute these minutes to the distribution list and file to the Project Record.', 'A. Vance, Thelbridge', '07/10/2026']

@@ -1,0 +1,145 @@
+PDF: Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf, Pages: 4
+--- PAGE 1 ---
+VANTREE MATERIALS TESTING, LLC
+Construction Materials Testing    Geotechnical Laboratory Services
+3210 Refugee Road, Columbus, OH 43232
+Phone (614) 555-0217  |  vantreetesting.com
+Report No.: VMT-25-0918-P04
+Date of Report: 09/18/2025
+Lab Project No.: VMT-BV-PA-2025
+Test Standard: ASTM D1557-12(2021)
+LABORATORY COMPACTION CHARACTERISTICS OF SOIL — MODIFIED PROCTOR
+Test Method: ASTM D1557-12(2021) — Standard Test Methods for Laboratory Compaction Characteristics of Soil Using
+Modified Effort
+1.   Project and Client Information
+Project Birchwood Village Expansion Program — Package A
+Project Location 1802 Larchwood Avenue, Columbus, OH 43210
+Client Thornbury State University (Owner)
+Owner's Representative Thelbridge Project Management Services
+Specification Reference Section 31 20 00 — Earth Moving, Article 3.4.B
+Laboratory Project No. VMT-BV-PA-2025
+Purpose of Test Establish the maximum dry density and optimum moisture content for use as the acceptance basis for
+Package A structural fill placement and compaction
+2.   Sample Identification
+Sample ID LWP-PA-SF-2025-01
+Borrow Source Larchwood Pit — Package A structural fill
+Source Address Larchwood Pit, Franklin County, Ohio (approved off-site borrow, Package A)
+Sample Type Bulk grab, five-point composite from stockpile face
+Sampled By J. Herrick, Vantree Materials Testing (staff geotechnician)
+Sample Date 09/10/2025
+Date Received at Laboratory 09/10/2025
+Date of Test 09/15/2025 – 09/17/2025
+Sample Preparation Moist preparation per ASTM D1557 §10.2; oversize correction per §1.4 not required (see Section 4)
+3.   Material Description
+Well-graded silty sand and gravel with occasional cobbles; light brown to tan; sub-angular to sub-rounded gravel of
+predominantly siliceous composition; non-plastic fines. Free of organic matter, deleterious material, and frozen lumps at
+the time of sampling.
+USCS Classification (ASTM D2487): SM / SW-SM (dual classification — well-graded sand with silt and gravel)
+Grain-size Distribution (ASTM D6913 / D7928):
+Sieve 3/4 in (19.0 mm) 3/8 in (9.5 mm) No. 4 (4.75 mm) No. 10 (2.00 mm) No. 40 (0.425 mm) No. 200 (0.075 mm)
+Percent Passing (%) 100 82 61 47 24 9.4
+Atterberg Limits (ASTM D4318): Non-plastic (NP)      Specific Gravity of Solids (ASTM D854): 2.68
+4.   Test Method and Apparatus
+Method Selected: ASTM D1557, Method C
+Selection basis: Retained on the 3/4 in sieve = 0 percent; retained on the 3/8 in sieve = 18 percent (greater than 20
+percent nominal cut-off is not exceeded, but Method C selected owing to the presence of coarse gravel fraction and to
+Report No. VMT-25-0918-P04 - Modified Proctor, Package A Structural Fill - Larchwood Pit Page 1 of 4
+Vantree Materials Testing, LLC    3210 Refugee Road, Columbus, OH 43232    (614) 555-0217    vantreetesting.com
+--- PAGE 2 ---
+match the field placement gradation). No oversize correction (ASTM D4718) was required, as the fraction retained on the
+3/4 in sieve is negligible.
+Compactive Effort 56,000 ft-lbf/ft³ (2,700 kN·m/m³)
+Mold 6.000 in (152.4 mm) inside diameter; 4.584 in (116.4 mm) height; volume 0.07500 ft³ (1/13.333 ft³);
+calibrated per ASTM D1557 §6.1
+Rammer 10.00 lbf (44.48 N), free-fall drop 18.00 in (457.2 mm); sector face; mechanical rammer used; calibrated
+per ASTM D2168
+Lifts / Blows per Lift 5 equal lifts; 56 blows per lift
+Moisture Determination ASTM D2216; oven-dried 24 h at 110 ± 5 °C
+Equipment calibration current through 12/31/2025; calibration records on file (Vantree QA File 2025-EQ).
+5.   Moisture-Density Data
+Five compacted specimens were prepared bracketing the optimum moisture content, with a sixth verification point placed
+on the wet-of-optimum limb. Bulk samples were mixed to target moisture and cured in sealed containers for a minimum of
+16 hours before compaction, in accordance with ASTM D1557 §10.4.2 for material with fines.
+Point Molding Moisture, w (%) Wet Density (pcf) Dry Density, ρd (pcf)
+1 6.2 132.5 124.8
+2 7.5 136.6 127.1
+3 9.2 140.2 128.4
+4 10.8 140.4 126.7
+5 12.4 138.8 123.5
+6 (verification) 13.6 137.3 120.9
+Zero-air-voids (ZAV) curve computed at Gs = 2.68 and superimposed on the plot; all test points fall below the ZAV line as
+required.
+Report No. VMT-25-0918-P04 - Modified Proctor, Package A Structural Fill - Larchwood Pit Page 2 of 4
+Vantree Materials Testing, LLC    3210 Refugee Road, Columbus, OH 43232    (614) 555-0217    vantreetesting.com
+--- PAGE 3 ---
+6.   Compaction Curve
+Sample LWP-PA-SF-2025-01  —  Larchwood Pit  —  Package A Structural Fill
+DRY DENSITY vs. MOISTURE CONTENT  -  ASTM D1557 METHOD C
+5 6 7 8 9 10 11 12 13 14 15
+118
+120
+122
+124
+126
+128
+130
+132
+Moisture Content, w  (%)
+Dry Density,  ρd  (pcf)
+Zero-Air-Voids curve  (Gs = 2.68)
+Peak:  ρd,max = 128.4 pcf  @  wopt = 9.2%
+LEGEND
+Primary test point
+Verification point
+ZAV curve (Gs = 2.68)
+Fitted compaction curve
+MAXIMUM DRY DENSITY
+128.4 pcf
+OPTIMUM MOISTURE CONTENT
+9.2 %
+Curve fit: second-order polynomial through the five primary data points; peak located by first-derivative solution.
+Verification point (No. 6) plotted for completeness and not included in the curve fit.
+7.   Result Summary
+Parameter Value
+Test method ASTM D1557, Method C
+Compactive effort 56,000 ft-lbf/ft³
+Material Well-graded silty sand and gravel, USCS SM / SW-SM
+Borrow source Larchwood Pit — Package A structural fill
+Maximum dry density (γd,max) 128.4 pcf
+Optimum moisture content (wopt) 9.2 %
+95 % of maximum dry density (for reference) 122.0 pcf
+Specific gravity of solids used for ZAV 2.68
+The reported maximum dry density of 128.4 pcf and optimum moisture content of 9.2 % constitute the laboratory reference
+values for percent-compaction determinations on Package A structural fill placed from the Larchwood Pit source. This
+result supersedes any earlier Proctor result for structural fill on Package A. Field compaction acceptance shall be
+evaluated against these values in accordance with Specification Section 31 20 00, Article 3.4.B.
+8.   Notes
+Report No. VMT-25-0918-P04 - Modified Proctor, Package A Structural Fill - Larchwood Pit Page 3 of 4
+Vantree Materials Testing, LLC    3210 Refugee Road, Columbus, OH 43232    (614) 555-0217    vantreetesting.com
+--- PAGE 4 ---
+1.  Sample was tested in the as-received condition without air drying beyond the mellowing period specified in ASTM
+D1557 §10.4.2.
+2.  No oversize (plus 3/4 in) fraction correction was applied; the retained fraction on the 3/4 in sieve was negligible in
+the sample as received.
+3.  The Laboratory is contracted to the Owner.
+4.  This report pertains only to the sample tested and shall not be reproduced except in full without the written consent
+of the Laboratory.
+9.   Certification
+The undersigned certifies that the testing described above was performed in the Vantree Materials Testing laboratory
+under her direct technical supervision, that the sample was handled and tested in accordance with the referenced
+standard, and that the results reported are a true representation of the tested specimen.
+Reviewed and sealed by:
+Talia Brennard, PE
+Laboratory Engineer of Record
+Vantree Materials Testing, LLC
+Ohio Professional Engineer, License No. PE-078412
+tbrennard@vantreetesting.com  |  (614) 555-0217
+Date of Signature: 09/18/2025
+—  PROFESSIONAL ENGINEER  —
+TALIA BRENNARD
+STATE OF OHIO
+License No. PE-078412
+—         —
+Report No. VMT-25-0918-P04 - Modified Proctor, Package A Structural Fill - Larchwood Pit Page 4 of 4
+Vantree Materials Testing, LLC    3210 Refugee Road, Columbus, OH 43232    (614) 555-0217    vantreetesting.com
+/s/ Talia Brennard, PE

@@ -1,0 +1,17 @@
+1. Purpose & Scope
+2. Regime Selection
+1. Buoyancy-dominated (still-air) plume — Fr much less than 1. The plume rises vertically; wind is negligible.
+3. Fire Solver Package
+3.1 Solver. The solver is fireFoam. It shall be built against the firm's supported OpenFOAM version and pulled from
+3.2 Wind inlet. The atmospheric wind boundary shall use atmBoundaryLayerInletVelocity with the site
+3.3 Combustion model. The combustion closure shall be EDC combustion — the Eddy Dissipation Concept, in the
+3.4 Radiation model. The radiation closure shall be fvDOM, the finite-volume Discrete Ordinates Method, with the
+3.5 Thermophysical properties. Fluid-region properties (species, transport, thermo) shall use the JANAF/NASA
+3.6 Forbidden substitutions. rev 4 explicitly forbids substituting a steady HVAC configuration (buoyantSimpleFoam
+4. Transient Behaviour and Time-Step Control
+5. Turbulence Modeling
+6. Multi-Region Conjugate Heat Transfer for Cavity-Wall Assemblies
+1. Outer leaf — solid region. Temperature-dependent k, rho, cp per the firm concrete table. Cell size at the
+7. Cross-Regime Transfer
+8. Verification and Validation
+9. References

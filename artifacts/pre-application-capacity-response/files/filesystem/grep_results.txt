@@ -1,0 +1,12 @@
+./case_files.txt:1:./Planning/2025-07-02_PreApp_Request_ALN-108.pdf
+./case_files.txt:2:./Planning/2024-10-15_ALN-108_Planning_Study.docx
+./find.txt:1:./Planning/2025-07-02_PreApp_Request_ALN-108.pdf
+./find.txt:3:./Planning/2024-10-15_ALN-108_Planning_Study.docx
+./search_names.txt:1:File name match: ./Planning/2025-07-02_PreApp_Request_ALN-108.pdf for aln-108
+./search_names.txt:2:File name match: ./Planning/2025-07-02_PreApp_Request_ALN-108.pdf for preapp
+./search_names.txt:3:File name match: ./Planning/2024-10-15_ALN-108_Planning_Study.docx for aln-108
+./Correspondence/2025-06-30_Brookfen_Escalation.eml:26:You will by now have received the Alleron Municipal League's letter of 06/20/2025, signed by Executive Director Alden Pryce, escalating this same set of concerns on behalf of the District and thirteen other League members. Brookfen USD is one of the members named in that letter and stands fully behind the requests it contains. This message is not a substitute for the League's letter; it is intended to make the District's individual position, and the specifics of our two sites, unmistakable to your office.
+./Correspondence/2025-06-30_Brookfen_Escalation.eml:34:I would like a written reply — not a call-back, a written reply — by close of business Friday, 07/11/2025. Silence past that date will require the District to raise this matter again through the League and, if necessary, directly with the Commission's Energy Resources Division, whose staff we understand is already tracking this program.
+=== SEARCH FOR Northline ===
+=== SEARCH FOR ALN-108 ===
+=== SEARCH FOR League ===

@@ -1,0 +1,98 @@
+=== verif_reg.txt ===
+Sheet: COVER
+('Thelbridge Review Comment and Verification Register', None)
+('Package A  ·  Birchwood Village Expansion Program', None)
+('Register title', 'Thelbridge Review Comment and Verification Register — Package A')
+('Workbook file', 'Thelbridge_Verification_Register_PkgA.xlsx')
+('Sheets', 'COVER · REGISTER · REVIEWER ASSIGNMENTS · REFERENCE VALUES · SCHEDULE')
+('Program', 'Birchwood Village Expansion Program')
+('Package', 'Package A')
+('Owner', 'Thornbury State University')
+("Owner's Representative", 'Thelbridge Project Management Services')
+('Register owner', "Adrian Vance — Project Engineer (Structural/Geotechnical), Owner's Representative")
+('Primary reviewer', 'Adrian Vance — Thelbridge')
+('Discipline reviewer', 'Rahul Nimkar — Geotechnical Reviewer, Thelbridge')
+('Discipline reviewer', 'Elena Prokopiou — Structural Reviewer, Thelbridge')
+('Discipline reviewer', 'Karen Tarbray — Materials / QA Reviewer, Thelbridge')
+('Discipline reviewer', 'Daniel Moore — Waterproofing / Envelope Reviewer, Thelbridge')
+('Register opened', '05/12/2025')
+('Last updated', '07/15/2026')
+('Total items', 57)
+('Closed items', 47)
+('Open items', 10)
+('Verifications required by', '07/20/2026')
+('Next contractual hold-point', '07/22/2026 — Level-3 concrete placement, Block A/B')
+('Register file identifier', 'Verification Register — Package A')
+('Distribution', 'Owner (Marlbeck); EOR (Nash); AOR (Keil & Draycott); Contractor (Kendrow, Whitfield); Laboratory (Brennard); Thelbridge internal (Vance, Nimkar, Prokopiou, Tarbray, Moore)')
+('Register conventions', None)
+('Dates recorded MM/DD/YYYY. Elevations to one decimal foot. Concrete strength in psi. Densities in pcf. Pile loads in kips. Status field values: Open, Closed, Closed-w-Comment. Thelbridge disposition terms: VERIFIED / VERIFIED WITH COMMENT / NOT VERIFIED (design review); ACCEPTED / REJECTED (materials acceptance). Thelbridge does not use the word "approved" — that word belongs to the EOR.', None)
+Sheet: REGISTER
+('REGISTER 
+
+=== fdr_sf_26_0708.txt ===
+PDF: Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf, Pages: 2
+--- PAGE 1 ---
+Vantree Materials Testing, LLC  ·  3210 Refugee Road, Columbus, OH 43232  ·  (614) 555-0217  ·  vantreetesting.com
+Report No. SF-26-0708Page 1 of 2
+VANTREE MATERIALS TESTING, LLCIndependent Construction Materials Testing Laboratory
+3210 Refugee Road, Columbus, OH 43232
+(614) 555-0217 · vantreetesting.com
+Report No. SF-26-0708
+Date Tested: 07/08/2026
+Date Issued: 07/09/2026
+FIELD DENSITY TEST REPORT
+In-Place Density and Moisture — Compacted Fill (ASTM D6938)
+Project Birchwood Village Expansion — Package A
+Client Thornbury State University — Office of Capital Programs
+Contractor Rowan Bay Constructors, Inc.
+Site 1802 Larchwood Avenue, Columbus, OH 43210
+Area of Work Block A slab-on-grade fill
+Weather Clear, 84 °F
+Field Technician J. Rennick
+Arrival / Departure 07:15 / 11:30
+1. Scope of Observation
+In-place dry density and moisture content testing of engineered fill placed in the Block A slab-on-grade area. Fill was placed by the
+Contractor in approximate 8-inch loose lifts and compacted with a smooth-drum vibratory roller with pneumatic follow-pass. Four (4)
+tests were performed at the elevations and locations tabulated below. Tests were performed at randomly-selected locations within
+the lift under test at the time of the Contractor's request for verification.
+Testing was performed in accordance with ASTM D6938 — Standard Test Methods for In-Place Density and Water Content of Soil
+and Soil-Aggregate by Nuclear Methods (Shallow Depth) — direct transmission mode.
+2. Equipment
+Gauge Troxler Model 3440 Surface Moisture-Density Gauge
+Serial No. 34-047162
+Calibration Date 02/06/2026 (annual factory calibration, on file)
+Standard Count (Density) 2,478
+Standard Count (Moisture) 738
+Probe Depth 6 in
+Count Time 60 seconds per test
+Gauge standardization was performed at the site on 07/08/2026 prior to the first test; results were within manufacturer tolerance of
+the recorded standa
+
+=== spec_summary.txt ===
+Length of spec: 14832
+pile caps, footings, and slabs-on-grade within the Package A limits of work.
+2.   Placement, moisture-conditioning, and compaction of engineered structural fill under
+building foundations and slabs-on-grade.
+1.   ASTM D698 — Standard Test Methods for Laboratory Compaction Characteristics of
+Soil Using Standard Effort (Standard Proctor). Cited for historical borrow characterization
+2.   ASTM D1557 — Standard Test Methods for Laboratory Compaction Characteristics of
+Soil Using Modified Effort (Modified Proctor). Governing laboratory reference for
+(Moisture) Content of Soil and Rock by Mass. Referee method for moisture content
+A.   Structural Fill: Imported or on-site engineered soil placed and compacted in controlled lifts
+beneath building foundations, mat foundations, pile caps, footings, or slabs-on-grade, and
+meeting the material, gradation, and compaction requirements of this Section.
+C.   Lift: A single layer of loose fill placed in preparation for compaction, not exceeding the
+maximum loose lift thickness specified in Part 3.
+D.   Test Location: A single field-density test point at which both dry density and moisture
+whose laboratory maximum dry density and optimum moisture content have been established
+by ASTM D1557 Method C laboratory testing prior to placement, as required by Article 2.1.
+lift-by-lift notification with the Laboratory.
+moisture content used as the acceptance denominators for any test location shall be those
+determined by ASTM D1557 Method C on the material actually placed at that location. Where
+D1557 Method C test shall be performed on the new material before further fill placement is
+2.   Laboratory report of maximum dry density and optimum moisture content per ASTM
+D1557 Method C for each proposed source material.
+3.   Placement and compaction plan identifying lift thickness, compaction equipment, and
+1.   Field density reports per ASTM D6938 identifying test location, lift number, elevation, dry
+density, moisture cont
+

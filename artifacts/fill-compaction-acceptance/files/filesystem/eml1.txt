@@ -1,0 +1,35 @@
+From: Steven Kendrow <skendrow@rowanbay.com>
+To: Adrian Vance <avance@thelbridgepm.com>
+Cc: Rachel Marlbeck <rmarlbeck@thornbury.edu>, Gregory Nash <gnash@callowaybraddock.com>, Marcus Whitfield <mwhitfield@rowanbay.com>, Karen Tarbray <ktarbray@thelbridgepm.com>
+Date: Tue, 14 Jul 2026 16:42:00 -0400
+Subject: Package A — Level-3 Pour Readiness Notification — Placement 0530 on 07/22/2026
+Message-ID: <20260714204200.pour-readiness@rowanbay.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+X-Sent-Date: 07/14/2026
+
+Adrian —
+
+This is our formal pour-readiness notification for the Level-3 placement scheduled for 0530 on 07/22/2026. All test results for materials incorporated into this placement have been reviewed and are compliant. Specifically:
+
+(a) Level-2 concrete 28-day cylinder reports issued 07/06/2026 — five sets, results confirm the mix.
+
+(b) Slab-on-grade fill compaction report SF-26-0708 issued 07/09/2026 — all four tests exceed 95% requirement.
+
+(c) Level-3 rebar lot 2026-0710 delivered 07/10/2026 — mill certificates on file (heats 4L2287, 4L2288, 4L2290, 4L2291), transmittal confirms conformance to ASTM A615/A615M-22 Grade 60.
+
+(d) Pre-pour reinforcement and cover inspection completed 07/13/2026 — all elements comply with clear cover 1½ in per S-201.
+
+Please issue the written verification releasing the hold-point no later than end of business 07/20/2026 so that we can confirm truck schedule with Haldenbrook.
+
+Steven.
+
+--
+Steven Kendrow
+Project Executive
+Rowan Bay Constructors, Inc.
+4400 Alum Creek Drive
+Columbus, OH 43207
+(614) 555-3301
+skendrow@rowanbay.com

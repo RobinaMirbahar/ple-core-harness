@@ -1,0 +1,39 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2312                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _c9a1f7e-20231215 OPENFOAM=2312 version=2312
+Arch   : "LSB;label=32;scalar=64"
+Exec   : snappyHexMesh -overwrite -parallel
+Date   : Oct 09 2025
+Time   : 07:14:22 -0700 (MST)
+Host   : borrego-node-02
+PID    : 48219
+Job    : borrego/41287
+I/O    : uncollated
+Case   : /projects/CFDME-2025-041_Ocotillo_WUI/Case
+nProcs : 32
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Disallowing user-supplied system call operations.
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+// -------------------------------------------------------------------------- //
+// CFDME-2025-041  Ocotillo WUI Wildfire, Phase 1
+// Meshing operator : Renata Ellsworth  <rellsworth@thecfdme.com>
+// Cluster job      : borrego/41287  (32 cores, borrego-node-02)
+// Log start        : 10/09/2025 07:14:22 -0700 (MST -- Tucson)
+// -------------------------------------------------------------------------- //
+
+Source geometry              : OAS-WUI-01_revC.FCStd
+Geometry file hash (SHA-256) : a4f2c8b91d3e5f7a9c1b2d4e6f8a0c2b5d7e9f1a3c5b7d9e1f3a5c7b9d1e3f5a
+Geometry export timestamp    : 2025-10-08 16:42:11 -0700 (received with signed SOW)
+Meshing performed on         : 2025-10-09 (morning)
+
+// Fine grid dx = 0.5 m size
+...

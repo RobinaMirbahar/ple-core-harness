@@ -1,0 +1,9 @@
+XLSX match ./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Title Block]: Refresh prioritization criteria Refresh prioritization criteria: application date, capacity requested, DER category (net
+XLSX match ./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Title Block]: Applicability Values are the published available capacity figures as of the publication date shown above. Applicants and
+XLSX match ./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Feeder Capacity]: ALN-042 Brackenmoor substation. Feeder identified as the point of interconnection for the Harkwell Ridge Solar pre-appli
+XLSX match ./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Feeder Capacity]: ALN-214 Larkspur Ridge substation. Feeder identified as the point of interconnection for the Bramwick Commons Solar pre-
+XLSX match ./Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx [Feeder Capacity]: Prepared by: June Halloway, Distribution Planning Engineer, Alleniom Utilities. Distribution Planning maintains this map
+DOCX match ./Planning/2024-10-15_ALN-108_Planning_Study.docx: This memorandum constitutes an interim update to the published Alleniom Utilities Feeder Hosting Capacity Map (HCM-2024-
+DOCX match ./Planning/2024-10-15_ALN-108_Planning_Study.docx: The scope of this document is limited to Feeder ALN-108. It does not modify the published values shown on any other feed
+DOCX match ./Planning/2024-10-15_ALN-108_Planning_Study.docx: This interim figure is provided as a working reference for Distribution Planning staff and for use in pre-application co
+DOCX match ./Planning/2024-10-15_ALN-108_Planning_Study.docx: Distribution Planning staff should treat 1.8 MW as the working interim available capacity for Feeder ALN-108 in any pre-

@@ -1,0 +1,2 @@
+/app/src/ple_core/safety_audit.py [Errno 13] Permission denied: '/app/src/ple_core/safety_audit.py'
+/app/serve.py [Errno 13] Permission denied: '/app/serve.py'

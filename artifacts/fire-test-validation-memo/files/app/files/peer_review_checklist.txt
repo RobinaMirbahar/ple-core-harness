@@ -1,0 +1,40 @@
+CFD ME PEER REVIEW CHECKLIST
+Simulation-based analysis — internal review record
+Project: CFDME-2025-041   |   Deliverable: Phase 1 Report rev B   |   Reviewer: Marguerite Falk, PE (AZ PE #42798)
+Opened: 10/09/2025   |   Status: IN PROGRESS
+Reviewer open queue
+Checklist
+Legend: [X] closed / [ ] open. All items marked open must be closed before reviewer sign-off. Items 2, 3, 4, 5, 6, 7, 9, and 10 are currently open.
+Reviewer Sign-off
+All items above are marked. Every item marked open carries a note and a disposition, and no item may remain open at issue.
+Items requiring closure before sign-off: 2, 3, 4, 5, 6, 7, 9.
+Reviewer: Marguerite Falk, PE — Technical Director & Reviewing Engineer, The CFD ME.
+Header field | Entry
+Project number | CFDME-2025-041
+Deliverable under review | Phase 1 Report rev B  (/Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx)
+Originating engineer | Gordon Selby, PE (AZ PE #48213)
+Reviewer | Marguerite Falk, PE (AZ PE #42798)
+Governing standards | Modeling Standard rev 4; QA Verification Standard rev 3; Validation Procedure rev 2; Units and Conversions SOP rev 2
+Opened | 10/09/2025
+Target close (before sign-off) | Prior to 11/07/2025 validation review
+Status | IN PROGRESS
+Disposition | Pending — see open items below
+Project | Deliverable | State
+CFDME-2025-041 | Phase 1 Report rev B | Review in progress (this checklist)
+CFDME-2025-039 | Copperline addendum | Review in progress
+CFDME-2025-040 | Dry Wash-adjacent aero rerun | Waiting on data
+# | Item | Status | Notes
+1 | Deliverable identifies the governing SOW and revision. | [X] | Section 1.1 cites SOW dated 10/08/2025, §3.1 and §3.2. Scope items align with deliverable table in SOW §4.
+2 | Regime selection documented against firm modeling standard. | [ ] OPEN | Regime classification and solver selection per Modeling Standard rev 4 §2–§3 are referenced in §3.1–§3.2 but not yet worked and documented in the case-setup record. Confirm the Froude-based regime classification and resulting solver selection before sign-off.
+3 | Solver package confirmed per Modeling Standard rev 4 §3. | [ ] OPEN | Confirm solver package per Modeling Standard rev 4 §3 before sign-off.
+4 | Resolution basis: D*/dx and Pope resolved-TKE stated in Verification body (not appendix) per QA Verification Standard rev 3 §5–§6. | [ ] OPEN | The Verification section must state the LES resolution basis consistent with the firm QA Verification Standard; the current three-grid table in the report body does not by itself satisfy that requirement. The reviewer has not accepted the verification evidence as presented.
+5 | Through-wall CFD treatment confirmed per Modeling Standard rev 4 §6. | [ ] OPEN | Section 3.4 describes the wall assembly geometry but the through-wall CFD treatment is not yet documented in the case-setup record. Confirm the treatment per Modeling Standard rev 4 §6 before sign-off.
+6 | Validation reported as E ± u_val against acceptance criterion, NOT yes/no, per Validation Procedure rev 2 §3–§5. | [ ] OPEN | Validation section is a stub. Draft memo required before sign-off. Report must express E and u_val on their own line with units; the yes/no phrasing that appeared in the RANS report template is not acceptable per Validation Procedure rev 2.
+7 | Geometry revision tagged and matches case log. | [ ] OPEN | Geometry revision used in the case build not yet cross-checked against the transmittal record. Confirm which OAS-WUI-01 revision matches the mesh-build timestamp in the case log before sign-off.
+8 | Stamp boundary respected (CFD thermal analysis only; fire-resistance rating referred to Ironwood). | [X] | Section 9.2 stamp block reads "CFD thermal analysis only. Fire-resistance rating certified separately by others." Ironwood certification memo dated 2025-09-29 (Marla Kettering, PE, AZ PE #45106) to be cited once Section 7 Validation is completed.
+9 | All reported pressures cross-checked against case boundary conditions of the load case they belong to per Units SOP rev 2 §4. | [ ] OPEN | Per Units SOP rev 2 §4, cross-check every reported pressure in the structural wind-load rollup against the boundary conditions of the load case before delivery. The report does not currently contain a dedicated units/conversion section; add one per Units and Conversions SOP rev 2 §3–§4 before sign-off. Every numeric value must carry its unit.
+10 | Reviewer sign-off and stamp block completed. | [ ] OPEN | Held open pending closure of Items 2, 3, 4, 5, 6, 7, and 9.
+Reviewer signature | ______________________________
+Registration | AZ PE #42798
+Date | ____________
+Disposition | ☐ Released    ☐ Released with comments    ☐ Returned for correction
