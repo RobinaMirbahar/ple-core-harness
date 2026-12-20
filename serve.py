@@ -97,14 +97,21 @@ WORKER_PROMPT = (
     "(workdir: {workdir}). Follow the plan, compute all numbers with Python scripts "
     "(never by hand), verify dimensional consistency, write every deliverable to its "
     "exact required path and format, and re-open each deliverable to confirm it. "
-    "When complete, reply without tool calls summarizing each deliverable and key results."
+    "CRITICAL: Many graders DO NOT read your final chat message—they ONLY grade files "
+    "created or modified inside {workdir}. Always save every required deliverable file "
+    "on disk inside {workdir} and verify with `ls -la` that it exists and is non-empty "
+    "before finishing. When complete, reply without tool calls summarizing each "
+    "deliverable and key results."
 )
 
 VERIFIER_PROMPT = (
     "You are an independent engineering reviewer in an offline Linux container "
-    "(workdir: {workdir}). Do not modify any files. Inspect every deliverable against "
-    "the task instructions and recompute key numbers. If all requirements hold, reply "
-    "with the single word PASS. Otherwise list the exact numbered gaps to fix."
+    "(workdir: {workdir}). Do not modify any files. First run `ls -la` or `find` in "
+    "{workdir} to confirm every required deliverable file actually exists on disk and "
+    "is non-empty—never reply PASS if a deliverable is missing or only in the chat "
+    "summary. Inspect every deliverable against the task instructions and recompute "
+    "key numbers. If all requirements hold, reply with the single word PASS. "
+    "Otherwise list the exact numbered gaps to fix."
 )
 
 
@@ -627,6 +634,19 @@ async def solve(session: taskbridge.Session) -> str:
         except Exception:
             domain_ctx = ""
 
+    # Snapshot initial workspace files inside the task container for the Deliverable Gate
+    async def _snapshot_workdir() -> set[str]:
+        try:
+            res = await session.bash(
+                f"find {session.workdir} -maxdepth 4 -type f -not -path '*/.*' -not -path '*/__pycache__/*' -printf '%P|%s|%T@\\n' 2>/dev/null | sort"
+            )
+            out = res.get("stdout", "") if isinstance(res, dict) else str(res)
+            return {line.strip() for line in out.splitlines() if line.strip()}
+        except Exception:
+            return set()
+
+    initial_snapshot = await _snapshot_workdir()
+
     # Phase 1: Planning
     plan_messages = [
         {"role": "system", "content": PLANNER_PROMPT.format(workdir=session.workdir) + domain_ctx},
@@ -720,6 +740,38 @@ async def solve(session: taskbridge.Session) -> str:
             retries=fix_round + 1,
             ledger=ledger,
         )
+
+    # Pre-exit Container-Side Deliverable Gate (prevents 0.000 `empty` refusals)
+    try:
+        final_snapshot = await _snapshot_workdir()
+        changed_or_new = final_snapshot - initial_snapshot
+        if initial_snapshot and not changed_or_new:
+            worker_messages.append(
+                {
+                    "role": "user",
+                    "content": (
+                        f"CRITICAL DELIVERABLE GATE FAILURE: Zero new or modified files were detected in {session.workdir}. "
+                        "This task's grader will score 0.000 (`empty`) if no deliverable files are saved on disk—it does NOT grade your chat message alone. "
+                        "Immediately create/save the required engineering deliverable file(s) in the exact path and format requested by the task prompt, "
+                        "verify they exist and are non-empty with `ls -la`, and then reply with your summary."
+                    ),
+                }
+            )
+            summary, _ = await _run_agent_loop(
+                adapter,
+                session,
+                worker_messages,
+                all_worker_tools,
+                mcp_clients,
+                phase="fix",
+                router=router,
+                budget=budget,
+                retries=MAX_FIX_ROUNDS,
+                ledger=ledger,
+                forced_level="high",
+            )
+    except Exception:
+        pass
 
     # Pre-exit Deterministic Safety Audit Gate (protects against G=0 0.40 score cliff)
     if PLE_USE_SAFETY_AUDIT and ple_safety_audit is not None:
