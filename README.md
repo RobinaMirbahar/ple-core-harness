@@ -60,6 +60,7 @@ Evaluated on the public `google/physical-engineerings-last-exam` dev set via Har
 | `cooling-water-flush-plan` | Mechanical | **0.175** | `ok` | 87.8 min |
 | `backfeed-energization-reply` | Electrical | **0.164** | `ok` | 24.5 min |
 | `pre-application-capacity-response` | Electrical | **0.128** | `ok` | 13.3 min |
+| `les-mesh-resolution` | Mechanical / CFD | **0.122** | `ok` | 16.7 min |
 | `mv-conveyance-study` | Electrical | **0.113** | `ok` | 56.7 min |
 | `solar-witness-test-package` | Electrical | **0.015** | `ok` | 63.4 min |
 
