@@ -6,6 +6,7 @@
 [![Container](https://img.shields.io/badge/Stage%202%20Sandbox-egress%3A%20none-orange)](submission.yaml)
 [![Tests](https://img.shields.io/badge/pytest-14%2F14%20passing-brightgreen)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Technical Report](https://img.shields.io/badge/Paper-PDF%20Technical%20Report-B31B1B)](docs/Robina_Mirbahar_PLE_Core_Paper.pdf)
 
 **PLE-Core** is a Pareto-efficient, single-model engineering agent harness designed for **Physical-Engineering's Last Exam (PLE)** against the official `google-research/ple` WebSocket/Harbor evaluation contract (`taskbridge.py`).
 
@@ -29,6 +30,8 @@ flowchart LR
 
 ### Core Engineering Innovations
 
+![PLE-Core 4-Phase Pareto Architecture](docs/fig3_pareto_architecture.png)
+
 1. **Phase 0 — Zero-LLM Workspace Indexer (`src/ple_core/indexer.py`):** Classifies CAD (`.dxf`), BIM (`.ifc`), PDFs, spreadsheets (`.xlsx`/`.csv`), RFIs, and scripts in `<1s` with zero token cost, emitting a prefix-stable manifest for prompt caching.
 2. **Phase 1 — Bounded Discipline-Aware Planning (`src/ple_core/domain_prompts.py`, `src/ple_core/router.py`):** Auto-detects Mechanical, Electrical, Structural, or Civil tasks, injects domain-specific physical-invariant checklists, and caps planning turns (`MAX_TURNS_BY_PHASE = {"plan": 8, "execute": 100, "verify": 12, "fix": 20}`) to eliminate planner starvation.
 3. **Phase 2 — Code-First Execution & Multimodal Inspection (`src/ple_core/tools/`, `serve.py`):**
@@ -49,6 +52,8 @@ Evaluated on the public `google/physical-engineerings-last-exam` dev set via Har
 
 ### Highlighted Non-Zero Dev Task Scores
 
+![PLE-Core Verified Non-Zero Dev-Set Scores](docs/fig1_dev_scores_by_discipline.png)
+
 | Task ID | Discipline | Score | Status | Runtime |
 | :--- | :--- | :---: | :---: | :---: |
 | `emergency-spillway-check` | Civil / Hydraulic | **0.324** | `ok` | 33.1 min |
@@ -66,6 +71,8 @@ Evaluated on the public `google/physical-engineerings-last-exam` dev set via Har
 
 - **Post-Gate Pair 6 Mean Score:** **`0.196`** (+42% above the **`0.138`** Stage 2 qualification threshold, **2/2 `ok`**, zero `empty` refusals; Batch 3 mean **`0.1389`**), achieved even on `gemini-3.8-flash`.
 - **Key Empirical Ablations:**
+
+![PLE-Core Controlled Ablations](docs/fig2_ablation_impact.png)
   - **Container-Side Deliverable Gate:** Eliminated `empty` refusals on Pair 6 (**2/2 `ok`**, **`0.196`** mean, including `fire-solve-convergence` at **`0.279`**).
   - **Execution Turn Budget (`60 → 100`):** Lifted `cooling-water-flush-plan` from **`0.000` (`empty`) → `0.175` (`ok`)**.
   - **Multimodal `view_image(path)` + Binary `read_file` Guard:** Eliminated 90-turn raw-image read loops (**3.7× wall-clock speedup**).
