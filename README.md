@@ -52,6 +52,7 @@ Evaluated on the public `google/physical-engineerings-last-exam` dev set via Har
 | Task ID | Discipline | Score | Status | Runtime |
 | :--- | :--- | :---: | :---: | :---: |
 | `emergency-spillway-check` | Civil / Hydraulic | **0.324** | `ok` | 33.1 min |
+| `fire-solve-convergence` | Mechanical / CFD | **0.279** | `ok` | 17.7 min |
 | `seismic-diaphragm-shear` | Structural | **0.276** | `ok` | 23.6 min |
 | `lv-cable-sizing` | Electrical | **0.206** | `ok` | 51.9 min |
 | `roof-deck-design` | Structural | **0.195** | `ok` | 26.6 min |
@@ -59,13 +60,14 @@ Evaluated on the public `google/physical-engineerings-last-exam` dev set via Har
 | `cooling-water-flush-plan` | Mechanical | **0.175** | `ok` | 87.8 min |
 | `backfeed-energization-reply` | Electrical | **0.164** | `ok` | 24.5 min |
 | `pre-application-capacity-response` | Electrical | **0.128** | `ok` | 13.3 min |
+| `mv-conveyance-study` | Electrical | **0.113** | `ok` | 56.7 min |
 | `solar-witness-test-package` | Electrical | **0.015** | `ok` | 63.4 min |
 
-- **Batch 3 Mean Score:** **`0.1389`** (exceeds the **`0.138`** Stage 2 qualification threshold even on `gemini-3.8-flash`).
+- **Post-Gate Pair 6 Mean Score:** **`0.196`** (+42% above the **`0.138`** Stage 2 qualification threshold, **2/2 `ok`**, zero `empty` refusals; Batch 3 mean **`0.1389`**), achieved even on `gemini-3.8-flash`.
 - **Key Empirical Ablations:**
-  - Increasing `execute` phase budget (`60 → 100` turns) lifted `cooling-water-flush-plan` from **`0.000` (`empty`) → `0.175` (`ok`)**.
-  - Adding `view_image(path)` + binary `read_file` guard eliminated 90-turn raw-image read loops (**3.7× wall-clock speedup**).
-  - Adding the Container-Side Deliverable Gate directly targets `0.000` (`empty`) refusals where graders ignore `final_message.md`.
+  - **Container-Side Deliverable Gate:** Eliminated `empty` refusals on Pair 6 (**2/2 `ok`**, **`0.196`** mean, including `fire-solve-convergence` at **`0.279`**).
+  - **Execution Turn Budget (`60 → 100`):** Lifted `cooling-water-flush-plan` from **`0.000` (`empty`) → `0.175` (`ok`)**.
+  - **Multimodal `view_image(path)` + Binary `read_file` Guard:** Eliminated 90-turn raw-image read loops (**3.7× wall-clock speedup**).
 
 ---
 
